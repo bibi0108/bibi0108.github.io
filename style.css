@@ -332,6 +332,25 @@ article.post {
   font-weight: 800;
 }
 
+.post-question {
+  margin: 18px 0 0;
+  padding: 12px 16px 13px;
+  background: var(--paper-2);
+  border-left: 2px solid var(--wood);
+  border-radius: 0 10px 10px 0;
+  font-size: 0.98rem;
+  line-height: 1.66;
+  color: var(--ink-soft);
+  letter-spacing: -0.01em;
+  text-wrap: pretty;
+}
+
+.post-question .q-label {
+  color: var(--wood);
+  font-weight: 800;
+  margin-right: 6px;
+}
+
 .post-meta {
   margin: 16px 0 0;
   font-size: 0.84rem;

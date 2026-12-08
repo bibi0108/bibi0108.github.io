@@ -9,8 +9,9 @@
 <meta property="og:title" content="초파리 뇌를 베릴로그로 짜면 어떻게 될까 — 호기심 공구함">
 <meta property="og:description" content="초파리 뇌를 베릴로그로 짜면 어떻게 될까 — 호기심 공구함 8화">
 <meta property="og:site_name" content="호기심 공구함">
+<meta property="og:image" content="https://bibi0108.github.io/assets/img/08-layer-speed.png">
 <meta property="og:url" content="https://bibi0108.github.io/posts/08-fly-brain-verilog.html">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFFDF7' stroke='%23B4744B'/%3E%3Cpath d='M9 21l6-11 5 8 3-4' fill='none' stroke='%23B4744B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -66,6 +67,10 @@
         <p>여기까지 내려와도 손으로 쓴 어셈블리는 없다. intrinsics도 컴파일러가 최종적으로 AVX2 명령어를 뽑아 주는 층이다. 저장소에 .s나 .asm 파일은 하나도 없고, 찾아본 다섯 사례 어디에도 없었다. 명령어 하나하나를 직접 설계하는 일은 다음 절의 회로 설계에서 나온다.</p>
         <p>이 저장소는 논문이 아니다. 개인 저장소다. 초당 8,100만 개 같은 수치는 저자가 README에 적은 자기 측정값이고, 140k 뉴런 전체에서의 실측 시간은 공개돼 있지 않다. 코드 구조(헤더 온리 C++23, CSR, AVX2 분기)는 저장소에서 직접 확인했다.</p>
         <p>규모를 말할 때 조심할 것도 있다. 이 저장소의 시냅스 수치는 50M이고, README 벤치마크 표에는 7M 시냅스로 잰 항목이 섞여 있다. 5천만은 커넥톰 원본의 화학 시냅스 수이고, LIF 모델이 뉴런 쌍 단위로 묶으면 약 1,500만 개가 된다(FPGAFly 비교표 기준). 층마다 어느 숫자를 쓰는지 확인하지 않으면 비교가 어긋난다.</p>
+        <figure>
+          <img src="../assets/img/08-layer-speed.png" alt="땅을 네 층으로 파 내려가며, 윗층에는 발자국을 남기고 기어가는 거북이와 25.93초, 둘째 층에는 속도선을 끄는 고속열차와 5.77초, 셋째 층에는 상자 여덟 개를 한 묶음으로 동여맨 짐과 8개씩, 맨 아래층에는 작은 칩과 86.83밀리초가 있고, 네 층 끝을 MEMORY라고 적힌 돌벽이 막고 서 있다" loading="lazy">
+          <figcaption>파이썬에서 FPGA까지 네 층으로 내려가는 초파리 뇌 시뮬레이션과 메모리 벽.</figcaption>
+        </figure>
         <h2>4) Verilog로 구운 뇌</h2>
         <p>FPGAFly는 Verilog로 짠 회로다. 수컷 초파리의 뇌와 복신경삭을 담은 MaleCNS v1.0, 뉴런 166,700개와 연결 2,560만 개를 Gowin GW5AST-LV138 한 장에 올렸다. Sipeed Tang Mega 138K Pro 보드다. 0.1ms 스텝을 80MHz로 돌리면 스텝마다 8,000 사이클이 나온다. 뉴런 166,700개는 6레인짜리 연산 유닛 7개에 나뉘어 시간분할로 돈다. 한 행이 42뉴런이다. 입력은 16×16 MNIST 이미지를 시각 입력 뉴런 3,335개에 펄스로 바꿔 넣는다.</p>
         <p>결과부터 보면, MNIST 이미지 2,000창을 100ms 예산 안에 전부 끝냈다. 평균 86.83ms, 최악 93.05ms다. 100ms짜리 생물학적 시간보다 짧다. 분류 정확도는 86.91%, 자원은 LUT 39.2k, 레지스터 49.1k, BSRAM 270개, DSP 136개를 썼다. 2,000창의 스파이크 수와 점수는 소프트웨어 모델과 전부 일치했다.</p>
@@ -78,6 +83,10 @@
         <p>여기에도 모델의 성질을 썼다. 모든 시냅스 지연이 18스텝(1.8ms)으로 같고 불응기가 22스텝이다. 불응기가 지연보다 길기 때문에 뉴런 하나가 동시에 큐에 넣을 수 있는 디스크립터는 최대 하나다. 스파이크마다 64비트 디스크립터 하나만 소스 ID 순서로 큐에 넣고 만기 시점에 펼친다. 피크 큐가 195.2MiB에서 1.27MiB로 줄었고(95.6~96.5%), 외부 메모리 트래픽은 54.5~57.9% 줄었다. 결과는 비트 단위로 같았다.</p>
         <p>비교표도 있다. 140k 뉴런 FlyWire 뇌를 Loihi 2로 돌리려면 12칩이 필요하다(F. Wang 등 2025). Brian2 소프트웨어는 같은 뇌에서 실시간의 4.4~14배가 걸린다. FPGAFly는 1칩으로 166.7k 뉴런 중추신경계를 실시간 안쪽에서 돌렸다.</p>
         <p>논문에는 한계도 적혀 있다. 합성 입력 28개 조건 중 5개가 100ms를 넘겼다. 흰 화면이 계속 들어오면 평균 108.12ms, 흰 창이 섞이면 최대 117.03ms까지 밀렸다. 다음 검은 창에서는 바로 회복했다.</p>
+        <figure>
+          <img src="../assets/img/08-fpgafly-block.png" alt="왼쪽에서는 뉴런이 가득 담긴 41비트 상자를 166,700개 옆에서 두 손으로 접어 24비트 블록으로 만들고 칩 홈에 넣는다. 오른쪽에서는 스파이크 불꽃을 64비트 딱지로 접어 대기 줄에 꽂고, 18스텝 화살표 끝에서 다시 펼친다" loading="lazy">
+          <figcaption>166,700개 뉴런 상태를 41비트에서 24비트로 접어 칩에 넣고, 스파이크는 64비트 딱지로 접어 18스텝 뒤 펼치는 구조.</figcaption>
+        </figure>
         <h2>5) 몸체까지 붙인 기계 초파리</h2>
         <p>지금까지는 뉴런이 켜지는 것만 봤다. 초파리는 그 신호로 걷고 먹는다.</p>
         <p>FlyGym은 실제 성체 암컷 초파리를 micro-CT로 스캔해 만든 몸체 모델이다. 겹눈 시각, 더듬이 후각, 다리 접착, 관절각과 접촉력까지 붙어 있고 뇌와 복신경삭의 2단 제어 구조를 쓸 수 있다. 2026년 FlyGym 2.x로 넘어오면서 CPU에서 약 10배, GPU에서 약 250배 빨라졌다(실시간의 약 50배).</p>
@@ -89,6 +98,10 @@
         <p>언어를 바꿔서 얻은 것도 있다. C++과 SIMD는 몇 배를 벌었고, 하드웨어는 12칩을 1칩으로 접었다. 가장 큰 도약은 회로를 새로 짠 데서 나왔다.</p>
         <p>그리고 어셈블리는 없었다. 찾아본 다섯 사례 어디에도 손으로 쓴 .s나 .asm 파일은 없다. 제일 낮은 층은 Verilog였고, 거기서 이긴 것은 비트를 아끼면서 동역학을 지키는 인코딩이었다.</p>
         <p>뇌를 병렬 하드웨어라고 부르는 말은 이제 익숙하다. 그 하드웨어를 흉내 내려면 결국 메모리를 얼마나 아끼느냐로 돌아온다. 다음에 시뮬레이터를 고를 때는 코어 수보다 메모리를 먼저 보게 될 것 같다.</p>
+        <figure>
+          <img src="../assets/img/08-virtual-fly.png" alt="격자 바닥 위에서 초파리가 초록색 설탕 방울에 다리를 뻗고, 그 위로 여러 색 점으로 그려진 3D 뇌가 떠 있는 장면" loading="lazy">
+          <figcaption>MuJoCo 위 가상 초파리(NeuroMechFly)와 3D 뇌 시뮬레이션 — 출처: ollyblu/drosophila-connectome-sim, MIT</figcaption>
+        </figure>
         <h2>참고한 논문</h2>
         <ul class="refs">
           <li>Dorkenwald, S. 등 (2024), "Neuronal wiring diagram of an adult brain", Nature 634, 124–138, <a href="https://doi.org/10.1038/s41586-024-07558-y" target="_blank" rel="noopener">https://doi.org/10.1038/s41586-024-07558-y</a></li>

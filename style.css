@@ -203,6 +203,10 @@ a { color: inherit; }
   transform: translateY(-1px);
 }
 
+.card.no-thumb {
+  grid-template-columns: 1fr;
+}
+
 .card-thumb {
   position: relative;
   background: var(--paper-3);

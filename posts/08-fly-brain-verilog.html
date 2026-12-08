@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>초파리 뇌를 베릴로그로 짜면 어떻게 될까 (어셈블리까지 내려간 사람은 없었다) — 호기심 공구함</title>
+<meta name="description" content="초파리 뇌를 베릴로그로 짜면 어떻게 될까 — 호기심 공구함 8화">
+<meta property="og:type" content="article">
+<meta property="og:title" content="초파리 뇌를 베릴로그로 짜면 어떻게 될까 (어셈블리까지 내려간 사람은 없었다) — 호기심 공구함">
+<meta property="og:description" content="초파리 뇌를 베릴로그로 짜면 어떻게 될까 — 호기심 공구함 8화">
+<meta property="og:site_name" content="호기심 공구함">
+<meta property="og:url" content="https://bibi0108.github.io/posts/08-fly-brain-verilog.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFFDF7' stroke='%23B4744B'/%3E%3Cpath d='M9 21l6-11 5 8 3-4' fill='none' stroke='%23B4744B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark">호기심꽂이</span> 호기심 공구함</a>
+    <nav class="head-links">
+      <a href="https://blog.naver.com/bibi0108" target="_blank" rel="noopener">네이버 블로그 ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="post-wrap">
+    <p class="crumbs"><a href="../index.html">← 호기심 공구함</a> / 8화 · 호기심꽂이</p>
+    <article class="post">
+      <header class="post-head">
+        <div class="post-ep"><span class="tag">8화 · 호기심꽂이</span><span class="card-date">2026. 12. 8.</span></div>
+        <h1>초파리 뇌를 베릴로그로 짜면 어떻게 될까 (어셈블리까지 내려간 사람은 없었다)</h1>
+        <p class="post-question"><span class="q-label">Q.</span> 베릴로그나 C언어, 어셈블리 등 기계 친화적인 언어로 뇌신호를 모델링하면 어떨까?</p>
+        <p class="post-meta"><span>김은모</span></p>
+      </header>
+      <div class="post-body">
+        <p>전기전자공학부 수업과 뇌인지과학 수업을 같이 들으면 같은 말이 두 번 나온다. 컴퓨터구조에서 배운 플로우 차트, 메모리 계층, 스레드가 다음 교시에는 뉴런과 시냅스, 신경 회로라는 이름으로 다시 나온다. 그때마다 뇌를 회로로 그려 보고 싶어진다.</p>
+        <p>그런데 정작 내가 뇌를 돌릴 때 쓰는 건 파이썬이다. 뇌는 원래 수많은 소자가 동시에 도는 하드웨어인데, 그걸 인터프리터 위에서 0.1ms씩 한 스텝씩 돌리고 있다. C로 내려가면 빨라질까. 벡터 명령어를 쓰면? 아예 베릴로그로 회로를 구워 버리면?</p>
+        <p>찾아보니 초파리 뇌 전체 커넥톰이 공개돼 있었고, 사람들이 이미 그 위에서 각 층을 다 시도해 봤다. 파이썬과 C++로 돌린 기록, 벡터 명령어까지 쓴 C++, FPGA 한 장에 올린 Verilog, 그 뇌를 몸에 붙인 사례까지.</p>
+        <p>코드와 논문을 하나씩 열어 숫자를 확인했다. 층마다 빨라지는 폭은 달랐고, 끝까지 따라온 것은 메모리였다.</p>
+        <h2>1) 초파리 뇌 하나에 뉴런 13만 9천 개, 시냅스 5천만 개</h2>
+        <p>2024년에 성체 암컷 초파리 뇌의 커넥톰이 통째로 공개됐다. 뉴런과 시냅스를 하나하나 그린 배선도다. FlyWire라는 이 지도에는 뉴런 139,255개와 화학 시냅스 5천만 개가 들어 있다(Dorkenwald 등 2024).</p>
+        <p>같은 해에 이 지도 위에서 계산하는 모델도 나왔다. Shiu 등(2024)은 커넥톰에 신경전달물질 종류까지 얹어 전뇌 모델을 만들었다. 뉴런 모델은 LIF다. 막전위가 역치를 넘으면 스파이크를 한 번 내고 초기화되는 가장 단순한 형태다. 모델에 실제로 들어간 뉴런은 127,400개, 모델이 스스로 정할 수 있는 값은 시냅스 세기 W_syn 하나뿐이다. 뉴런마다 다른 것은 연결뿐이라는 전제로 세운 모델이다.</p>
+        <p>이 모델이 맞히는 것부터 봤다. 당을 감지하는 뉴런을 10Hz로 자극하면 45개가 반응하고, 200Hz로 올리면 455개가 따라 켜졌다. SEZ 세포형 106개를 골라 시험했을 때는 MN9 활성화 예측 정확도가 90%를 넘었다. 50Hz 자극에서 양성 예측 11개 중 10개를 맞혔고, 음성 95개 중 반응한 것은 4개뿐이었다.</p>
+        <p>커넥톰 가중치를 섞으면 이 예측이 무너진다. MN9가 켜질 것이라고 본 100번 가운데 실제로 켜진 것은 1번이었다. 예측이 실제 연결에서 나온다는 증거다.</p>
+        <p>이 모델이 맞히는 것은 뉴런 수만이 아니다. 당이나 물을 감지하는 뉴런을 켜면 먹이 섭취를 시작하게 하는 뉴런들이 실제 실험과 비슷하게 나왔고, 먹이 영역의 뉴런을 켜서 나온 운동 뉴런 예측은 광유전학 실험으로 확인했다. 더듬이 그루밍 회로도 같은 방식으로 맞혔다.</p>
+        <p>여기까지는 뇌과학 이야기다. 내가 궁금한 것은 그 아래다. 이 모델의 코드는 파이썬으로 짜여 있고, README에는 C++ code generation 지침을 따라 설치하라고 적혀 있다. Brian2는 기본 모드에서 0.1ms 스텝 루프를 파이썬이 돌리기 때문이다. 수치 적분과 시냅스 전파만 컴파일된 모듈에 맡기고, 스텝을 넘기는 일은 인터프리터가 한다. 10초를 시뮬레이션하는 데 스텝이 10만 번이고, 그 10만 번마다 파이썬이 개입한다.</p>
+        <p>set_device에 'cpp_standalone'을 넣으면 네트워크 루프 전체가 C++로 생성되고 컴파일된다. 파이썬으로 쓴 뇌 모델의 밑단은 이미 C++로 내려가 있다. 그 아래를 더 내려가면 무엇이 달라지는가. 같은 뇌와 같은 파라미터, 같은 스파이크 출력으로 여섯 개 백엔드를 나란히 돌린 저장소가 있어서 숫자를 직접 계산했다.</p>
+        <h2>2) C++와 GPU를 붙여 보니</h2>
+        <p>fly-brain은 FlyWire v783 데이터로 Brian2 CPU, Brian2CUDA, PyTorch, NEST GPU, GeNN, Brian2GeNN을 같은 조건에서 돌린 저장소다. Brian2 CPU의 스파이크를 기준으로 삼고, 다른 백엔드가 같은 출력을 내는지도 따로 비교한다. 1,200행짜리 실측 CSV가 올라와 있어서 10초 시뮬레이션, 1회 실행, 5회 평균을 뽑았다. 아래 숫자는 모델을 읽고 컴파일하는 시간을 뺀, 순수 시뮬레이션 시간이다.</p>
+        <p>가장 빠른 GeNN이 5.77초로 실시간보다 1.7배 빨랐다. NEST GPU는 10.56초로 실시간과 거의 같았고, Brian2GeNN 19.23초, Brian2 CPU 25.93초, Brian2CUDA 44.98초, PyTorch는 100.33초가 걸렸다.</p>
+        <p>GPU를 쓴다고 다 빨라지지는 않았다. Brian2CUDA는 CPU로 돌린 Brian2보다 1.7배 느렸고, PyTorch는 10초를 돌리는 데 100초를 썼다. 스파이크로 도는 뇌는 한 스텝에 켜지는 뉴런이 아주 적다. Brian2 CPU로 10초를 돌린 실행에서 스파이크는 17만 개, 스파이크를 낸 뉴런은 434개였다. 127,400개 중 0.3%다. 스텝 하나에 평균 1.7개가 켜진다. GPU 스레드 수천 개를 채우기에는 일이 너무 적다. 그 적은 일을 10만 번 반복한다. 내가 읽기에는 커널을 띄우는 비용이 계산보다 커지는 쪽이다.</p>
+        <p>GeNN이 제일 빨랐던 데는 이유가 있다. GeNN은 네트워크 구조에 맞춰 CUDA 코드를 생성하는 도구다. 같은 GPU를 쓰는 Brian2CUDA는 브라이언2의 실행 모델을 CUDA로 옮긴다. 같은 GPU에서도 이 차이로 5.77초와 44.98초가 벌어졌다.</p>
+        <p>숫자의 기준도 봐야 한다. 위 값은 로딩과 컴파일을 뺀 시뮬레이션 시간만 잰 값이다. 같은 CSV에서 준비 시간까지 더하면 GeNN 21.98초, NEST GPU 16.06초, Brian2 29.76초, PyTorch 101.57초가 된다. 10초짜리 실행에서는 준비 시간이 순위를 뒤집는다. GeNN은 시뮬레이션만 5.77초였지만 준비에 16초가 붙는다. 짧게 한 번 돌려 보는 실험이라면 NEST GPU가 가장 빠르다.</p>
+        <p>측정 환경은 이렇다. RTX 4070에 WSL2를 올린 한 대에서 잰 값이고, CPU 모델은 공개돼 있지 않다. 0.1초짜리 아주 짧은 실행에서는 빌드 시간이 지배해서 실시간 대비 8배까지 벌어졌다.</p>
+        <p>스파이크는 스텝당 평균 1.7개인데, 상태 갱신은 매 스텝 127,400개를 한다. 계산의 대부분이 켜지지 않은 뉴런의 상태를 다시 쓰는 일이다. 이 일은 코어를 늘려도 그대로다. 메모리를 얼마나 빨리 읽고 쓸 수 있는지에 걸린다. FPGA 절에서 마주친 것도 이 상태 메모리다.</p>
+        <h2>3) 벡터 명령어까지 내려간 C++</h2>
+        <p>fwmc는 프레임워크 없이 C++23로만 짠 시뮬레이터다. FlyWire 약 140k 뉴런과 약 50M 시냅스를 읽어 이지케비치 동역학을 돌린다. 기본 경로가 이지케비치라서 원 질문의 LIF와는 다른 모델이다.</p>
+        <p>연결은 CSR(compressed sparse row)이라는 압축 행렬로 굳혀 행 단위로 훑는다. 저장소 문서에 메모리 표가 있다. 뉴런 140k의 상태 배열이 약 8MB, 시냅스 50M의 CSR 테이블이 약 450MB다. 뉴런 상태가 8MB인데 연결이 450MB다. 계산보다 먼저 메모리로 올려야 하는 양이 56배 크다.</p>
+        <p>인텔 CPU의 벡터 명령어 묶음인 AVX2를 코드에서 직접 부르는 intrinsics도 들어 있다. 256비트 float 벡터 하나에 뉴런 8개를 담아 한 번에 계산하고, 곱셈과 덧셈을 한 명령으로 처리하는 FMA도 쓴다. README 벤치마크에서 코어 1개, MSVC Release 기준 10k 뉴런에서 초당 약 8,700만 개, 140k 뉴런에서 초당 약 8,100만 개를 처리했다.</p>
+        <p>이 속도로 140k 뉴런을 0.1ms 스텝으로 100초 돌리면 뉴런 업데이트가 1,400억 번이다. 초당 8,100만 개로 나누면 코어 1개에서 29분이다. 시냅스 전파와 학습 규칙은 빼고 센 값이라 실제로는 더 걸린다.</p>
+        <p>여기까지 내려와도 손으로 쓴 어셈블리는 없다. intrinsics도 컴파일러가 최종적으로 AVX2 명령어를 뽑아 주는 층이다. 저장소에 .s나 .asm 파일은 하나도 없고, 찾아본 다섯 사례 어디에도 없었다. 명령어 하나하나를 직접 설계하는 일은 다음 절의 회로 설계에서 나온다.</p>
+        <p>이 저장소는 논문이 아니다. 개인 저장소다. 초당 8,100만 개 같은 수치는 저자가 README에 적은 자기 측정값이고, 140k 뉴런 전체에서의 실측 시간은 공개돼 있지 않다. 코드 구조(헤더 온리 C++23, CSR, AVX2 분기)는 저장소에서 직접 확인했다.</p>
+        <p>규모를 말할 때 조심할 것도 있다. 이 저장소의 시냅스 수치는 50M이고, README 벤치마크 표에는 7M 시냅스로 잰 항목이 섞여 있다. 5천만은 커넥톰 원본의 화학 시냅스 수이고, LIF 모델이 뉴런 쌍 단위로 묶으면 약 1,500만 개가 된다(FPGAFly 비교표 기준). 층마다 어느 숫자를 쓰는지 확인하지 않으면 비교가 어긋난다.</p>
+        <h2>4) Verilog로 구운 뇌</h2>
+        <p>FPGAFly는 Verilog로 짠 회로다. 수컷 초파리의 뇌와 복신경삭을 담은 MaleCNS v1.0, 뉴런 166,700개와 연결 2,560만 개를 Gowin GW5AST-LV138 한 장에 올렸다. Sipeed Tang Mega 138K Pro 보드다. 0.1ms 스텝을 80MHz로 돌리면 스텝마다 8,000 사이클이 나온다. 뉴런 166,700개는 6레인짜리 연산 유닛 7개에 나뉘어 시간분할로 돈다. 한 행이 42뉴런이다. 입력은 16×16 MNIST 이미지를 시각 입력 뉴런 3,335개에 펄스로 바꿔 넣는다.</p>
+        <p>결과부터 보면, MNIST 이미지 2,000창을 100ms 예산 안에 전부 끝냈다. 평균 86.83ms, 최악 93.05ms다. 100ms짜리 생물학적 시간보다 짧다. 분류 정확도는 86.91%, 자원은 LUT 39.2k, 레지스터 49.1k, BSRAM 270개, DSP 136개를 썼다. 2,000창의 스파이크 수와 점수는 소프트웨어 모델과 전부 일치했다.</p>
+        <p>논문은 첫 문단에서 "Memory is the primary bottleneck"이라고 밝힌다. 뉴런 하나의 상태는 막전위 u 18비트, 시냅스 상태 g 18비트, 불응기 카운터 5비트를 합쳐 41비트다. 166,700개를 곱하면 6.83Mbit인데 이 보드의 온칩 BSRAM(블록 메모리)은 6.27Mbit다. 0.56Mbit가 모자란다.</p>
+        <p>칩 밖에 두는 선택지도 막힌다. 0.1ms마다 모든 뉴런의 상태를 갱신해야 하는데 그 트래픽이 약 17GB/s다. 보드의 DDR3 컨트롤러 상한이 2.56GB/s이니 6.7배 부족하다.</p>
+        <p>해법은 비트를 줄이는 것이었다. 불응기 상태의 뉴런은 u와 g가 둘 다 0이라는 점을 이용해, 정상 상태와 불응기, 범위를 벗어난 양자화 상태를 24비트 코드워드 하나에 함께 담았다. BSRAM이 438개에서 270개로 줄었고, LUT 1,245개를 더 썼다. MNIST 예측 10,000개 가운데 바뀐 것은 0개였다.</p>
+        <p>공짜는 아니다. 범위를 벗어난 상태를 8 단위로 양자화하니까 스파이크 시점이 정확히 맞는 비율은 42.17%까지 떨어진다. 그 대신 집단 상관도 0.9904~0.9995, 발화율 오차 0.07~0.23Hz로 회로 수준의 동역학은 지켰다.</p>
+        <p>비트를 줄이는 방법이 아무거나 통하지는 않았다. 필드를 따로 줄인 24비트 버전은 배선이 실패했고, 스파이크를 62.6% 억제하면서 예측 987개를 바꿨다. 29비트 버전은 80MHz 타이밍을 못 맞췄다. 세 가지 상태를 한 코드워드에 담는 방식만 통했다.</p>
+        <p>두 번째 병목은 팬아웃이다. 초파리 연결은 꼬리가 두껍다. 한 뉴런이 최대 11,200개 뉴런에 붙는다. 스파이크마다 시냅스별 레코드를 큐에 넣으면 큐가 터진다.</p>
+        <p>여기에도 모델의 성질을 썼다. 모든 시냅스 지연이 18스텝(1.8ms)으로 같고 불응기가 22스텝이다. 불응기가 지연보다 길기 때문에 뉴런 하나가 동시에 큐에 넣을 수 있는 디스크립터는 최대 하나다. 스파이크마다 64비트 디스크립터 하나만 소스 ID 순서로 큐에 넣고 만기 시점에 펼친다. 피크 큐가 195.2MiB에서 1.27MiB로 줄었고(95.6~96.5%), 외부 메모리 트래픽은 54.5~57.9% 줄었다. 결과는 비트 단위로 같았다.</p>
+        <p>비교표도 있다. 140k 뉴런 FlyWire 뇌를 Loihi 2로 돌리려면 12칩이 필요하다(F. Wang 등 2025). Brian2 소프트웨어는 같은 뇌에서 실시간의 4.4~14배가 걸린다. FPGAFly는 1칩으로 166.7k 뉴런 중추신경계를 실시간 안쪽에서 돌렸다.</p>
+        <p>논문에는 한계도 적혀 있다. 합성 입력 28개 조건 중 5개가 100ms를 넘겼다. 흰 화면이 계속 들어오면 평균 108.12ms, 흰 창이 섞이면 최대 117.03ms까지 밀렸다. 다음 검은 창에서는 바로 회복했다.</p>
+        <h2>5) 몸체까지 붙인 기계 초파리</h2>
+        <p>지금까지는 뉴런이 켜지는 것만 봤다. 초파리는 그 신호로 걷고 먹는다.</p>
+        <p>FlyGym은 실제 성체 암컷 초파리를 micro-CT로 스캔해 만든 몸체 모델이다. 겹눈 시각, 더듬이 후각, 다리 접착, 관절각과 접촉력까지 붙어 있고 뇌와 복신경삭의 2단 제어 구조를 쓸 수 있다. 2026년 FlyGym 2.x로 넘어오면서 CPU에서 약 10배, GPU에서 약 250배 빨라졌다(실시간의 약 50배).</p>
+        <p>뇌를 실제로 몸에 물린 사례도 있다. ollyblu/drosophila-connectome-sim은 Shiu 모델을 PyTorch로 다시 짜서 원본보다 25~40배 빠르게 돌렸고, 상관계수는 r=0.9998이었다. 이 코드로 약 440개의 가상 실험을 하고, 7,098개 뉴런으로 가지치기한 부분망을 MuJoCo 위의 NeuroMechFly 몸체에 연결했다. 이 초파리는 설탕을 먹고, 쓴맛에서 물러나고, 더듬이에 먼지가 닿으면 그루밍하고, 다가오는 공을 보고 도망간다. CPU만으로 실시간의 0.5~0.9배 속도로 돈다.</p>
+        <p>재현 과정에서 나온 관찰이 하나 있다. Brian2는 불응기(2.2ms) 중에 도착한 시냅스 입력을 늦추지 않고 버린다. 그런데 이 규칙이 모델 방정식에도 논문에도 없다. 이걸 넣지 않으면 MN9가 30% 과발화한다. 자유 파라미터 W_syn을 ±30% 흔들면 MN9의 역치가 20Hz에서 100Hz 위로 뛴다.</p>
+        <p>논문에 없는 규칙 하나가 결과의 30%를 정하고, 파라미터 30%가 역치를 다섯 배로 옮긴다. 이 모델을 회로로 옮기면 그 규칙도 회로에 넣어야 한다.</p>
+        <p>파이썬에서 C++로, 다시 벡터 명령어로, 다시 Verilog로 내려가면서 표현이 달라졌다. 숫자는 float64에서 float32를 거쳐 18비트 고정소수점이 됐다. 연결은 포인터와 해시맵에서 CSR 배열로, 다시 소스 디스크립터와 지연 큐로 옮겨 갔다. 시간은 파이썬 루프에서 이벤트 큐와 하드웨어 파이프라인으로 넘어갔다.</p>
+        <p>그런데 층마다 다시 나타나는 것이 하나 있다. 메모리다. 5천만 시냅스는 어느 층에서도 계산량보다 저장 공간을 먼저 요구한다. FPGA는 뉴런 상태를 온칩에 밀어 넣고 연결을 DDR3로 밀어냈고, 그 교환비가 17GB/s와 2.56GB/s였다.</p>
+        <p>언어를 바꿔서 얻은 것도 있다. C++과 SIMD는 몇 배를 벌었고, 하드웨어는 12칩을 1칩으로 접었다. 가장 큰 도약은 회로를 새로 짠 데서 나왔다.</p>
+        <p>그리고 어셈블리는 없었다. 찾아본 다섯 사례 어디에도 손으로 쓴 .s나 .asm 파일은 없다. 제일 낮은 층은 Verilog였고, 거기서 이긴 것은 비트를 아끼면서 동역학을 지키는 인코딩이었다.</p>
+        <p>뇌를 병렬 하드웨어라고 부르는 말은 이제 익숙하다. 그 하드웨어를 흉내 내려면 결국 메모리를 얼마나 아끼느냐로 돌아온다. 다음에 시뮬레이터를 고를 때는 코어 수보다 메모리를 먼저 보게 될 것 같다.</p>
+        <h2>참고한 논문</h2>
+        <ul class="refs">
+          <li>Dorkenwald, S. 등 (2024), "Neuronal wiring diagram of an adult brain", Nature 634, 124–138, <a href="https://doi.org/10.1038/s41586-024-07558-y" target="_blank" rel="noopener">https://doi.org/10.1038/s41586-024-07558-y</a></li>
+          <li>Shiu, P. K. 등 (2024), "A Drosophila computational brain model reveals sensorimotor processing", Nature 634, 210–219, <a href="https://doi.org/10.1038/s41586-024-07763-9" target="_blank" rel="noopener">https://doi.org/10.1038/s41586-024-07763-9</a></li>
+          <li>초파리 전뇌 LIF 모델 코드: <a href="https://github.com/philshiu/Drosophila_brain_model" target="_blank" rel="noopener">https://github.com/philshiu/Drosophila_brain_model</a></li>
+          <li>여섯 백엔드 벤치마크: <a href="https://github.com/eonsystemspbc/fly-brain" target="_blank" rel="noopener">https://github.com/eonsystemspbc/fly-brain</a></li>
+          <li>C++23 + AVX2 시뮬레이터: <a href="https://github.com/stanbot8/fwmc" target="_blank" rel="noopener">https://github.com/stanbot8/fwmc</a></li>
+          <li>Ye Ziyang (2026), "FPGAFly: A 166.7k-Neuron Fruit-Fly Connectome on One FPGA via Deferred Spike Expansion and Shared-Codeword States", arXiv:2610.38118, <a href="https://arxiv.org/abs/2610.38118" target="_blank" rel="noopener">https://arxiv.org/abs/2610.38118</a></li>
+          <li>FPGAFly RTL: <a href="https://github.com/ZiyangYE/FPGAFLY_ISCAS2027" target="_blank" rel="noopener">https://github.com/ZiyangYE/FPGAFLY_ISCAS2027</a></li>
+          <li>MaleCNS v1.0 커넥톰: <a href="https://male-cns.janelia.org/download/" target="_blank" rel="noopener">https://male-cns.janelia.org/download/</a></li>
+          <li>Wang, F., Theilman, B. H., Rothganger, F., Severa, W., Vineyard, C. M., &amp; Aimone, J. B. (2025), "Neuromorphic Simulation of Drosophila Melanogaster Brain Connectome on Loihi 2", arXiv:2508.16792, <a href="https://arxiv.org/abs/2508.16792" target="_blank" rel="noopener">https://arxiv.org/abs/2508.16792</a></li>
+          <li>FlyGym / NeuroMechFly v2: <a href="https://github.com/NeLy-EPFL/flygym" target="_blank" rel="noopener">https://github.com/NeLy-EPFL/flygym</a>, <a href="https://neuromechfly.org/" target="_blank" rel="noopener">https://neuromechfly.org/</a></li>
+          <li>Lobato-Ríos, V. 등 (2024), "NeuroMechFly v2: simulating embodied sensorimotor control in adult Drosophila", Nature Methods, <a href="https://doi.org/10.1038/s41592-024-02497-y" target="_blank" rel="noopener">https://doi.org/10.1038/s41592-024-02497-y</a></li>
+          <li>뇌를 몸에 연결한 사례: <a href="https://github.com/ollyblu/drosophila-connectome-sim" target="_blank" rel="noopener">https://github.com/ollyblu/drosophila-connectome-sim</a></li>
+        </ul>
+      </div>
+      <nav class="post-end">
+        <a class="prev" href="07-meaning-of-life.html">← 7화 · 삶의 의미를 찾는 두 종류의 사람</a>
+      </nav>
+    </article>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>호기심 공구함 · 김은모</span>
+    <span><a href="https://blog.naver.com/bibi0108" target="_blank" rel="noopener">네이버 블로그</a> · <a href="https://github.com/bibi0108" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

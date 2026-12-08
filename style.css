@@ -623,6 +623,9 @@ article.post {
 .block-grid > li.w3 { grid-column: span 3; }
 .block-grid > li.w6 { grid-column: span 6; }
 
+/* 필터를 걸면 한 주제만 남으므로 폭을 고르게 맞춰 읽는 순서를 지킨다 */
+.block-grid.is-filtered > li { grid-column: span 2; }
+
 .cat-eng { --cat: #C08A6A; --cat-bg: #F5E7DB; --cat-ink: #8B5A3A; }
 .cat-brain { --cat: #86ADA7; --cat-bg: #E1EDEA; --cat-ink: #3E645F; }
 .cat-lang { --cat: #B79AA6; --cat-bg: #F1E5EA; --cat-ink: #77545F; }
@@ -761,7 +764,8 @@ article.post {
   }
 
   .block-grid > li.w2,
-  .block-grid > li.w3 { grid-column: span 1; }
+  .block-grid > li.w3,
+  .block-grid.is-filtered > li { grid-column: span 1; }
 
   .block-grid > li.w6 { grid-column: span 2; }
 
@@ -783,7 +787,8 @@ article.post {
 
   .block-grid > li.w2,
   .block-grid > li.w3,
-  .block-grid > li.w6 { grid-column: span 1; }
+  .block-grid > li.w6,
+  .block-grid.is-filtered > li { grid-column: span 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {

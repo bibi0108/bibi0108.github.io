@@ -518,6 +518,10 @@ article.post {
   opacity: 0.7;
 }
 
+.filter[aria-pressed="true"] .n {
+  opacity: 0.9;
+}
+
 .filter-sep {
   flex: 1;
 }

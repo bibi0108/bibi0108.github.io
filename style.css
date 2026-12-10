@@ -267,6 +267,18 @@ a { color: inherit; }
   line-height: 1.75;
 }
 
+/* 카드에 붙는 실제 글의 질문 */
+.card-q .q-mark {
+  color: var(--wood);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  margin-right: 3px;
+}
+
+.card-q {
+  text-wrap: pretty;
+}
+
 /* ---------- about strip ---------- */
 
 .strip {
@@ -804,7 +816,12 @@ article.post {
 @media (max-width: 760px) {
   body { font-size: 16.5px; line-height: 1.82; }
 
-  .hero { padding: 44px 0 30px; }
+  .hero { padding: 38px 0 24px; }
+  .hero .subtitle { margin-top: 12px; font-size: 0.98rem; }
+  .rule { margin-top: 22px; }
+
+  .shelf { padding: 4px 0 20px; }
+  .shelf-head { margin: 16px 0 15px; }
 
   .card {
     grid-template-columns: 1fr;
@@ -813,14 +830,15 @@ article.post {
   .card-thumb {
     border-right: 0;
     border-bottom: 1px solid var(--line);
-    height: 190px;
+    height: 172px;
   }
 
   .card-thumb img { height: 100%; }
 
-  .card-body { padding: 18px 18px 20px; }
-
+  .card-body { padding: 16px 18px 18px; }
+  .card-top { margin-bottom: 8px; }
   .card h3 { font-size: 1.08rem; }
+  .card p { font-size: 0.92rem; line-height: 1.7; }
 
   .head-links { gap: 12px; font-size: 0.8rem; }
 
@@ -837,8 +855,20 @@ article.post {
   .brand { font-size: 0.97rem; gap: 6px; }
   .brand .brand-mark { display: none; }
   .head-links { font-size: 0.78rem; gap: 10px; }
-  .hero h1 { font-size: 2rem; }
-  .card-thumb { height: 168px; }
+
+  .hero { padding: 26px 0 18px; }
+  .hero .eyebrow { margin-bottom: 9px; font-size: 0.72rem; }
+  .hero h1 { font-size: 1.9rem; }
+  .hero .subtitle { margin-top: 10px; font-size: 0.94rem; }
+  .rule { margin-top: 16px; }
+
+  .shelf { padding-top: 0; }
+  .shelf-head { margin: 13px 0 13px; }
+
+  .card-thumb { height: 152px; }
+  .card-body { padding: 14px 16px 16px; }
+  .card h3 { font-size: 1.02rem; margin-bottom: 6px; }
+  .card p { font-size: 0.9rem; line-height: 1.68; }
 }
 
 @media (max-width: 760px) {

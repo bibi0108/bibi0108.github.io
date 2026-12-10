@@ -830,7 +830,7 @@ article.post {
   .card-thumb {
     border-right: 0;
     border-bottom: 1px solid var(--line);
-    height: 172px;
+    height: 182px;
   }
 
   .card-thumb img { height: 100%; }
@@ -856,16 +856,16 @@ article.post {
   .brand .brand-mark { display: none; }
   .head-links { font-size: 0.78rem; gap: 10px; }
 
-  .hero { padding: 26px 0 18px; }
+  .hero { padding: 30px 0 20px; }
   .hero .eyebrow { margin-bottom: 9px; font-size: 0.72rem; }
   .hero h1 { font-size: 1.9rem; }
-  .hero .subtitle { margin-top: 10px; font-size: 0.94rem; }
-  .rule { margin-top: 16px; }
+  .hero .subtitle { margin-top: 10px; font-size: 0.95rem; }
+  .rule { margin-top: 18px; }
 
   .shelf { padding-top: 0; }
-  .shelf-head { margin: 13px 0 13px; }
+  .shelf-head { margin: 14px 0 14px; }
 
-  .card-thumb { height: 152px; }
+  .card-thumb { height: 176px; }
   .card-body { padding: 14px 16px 16px; }
   .card h3 { font-size: 1.02rem; margin-bottom: 6px; }
   .card p { font-size: 0.9rem; line-height: 1.68; }

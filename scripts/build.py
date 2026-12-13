@@ -3,10 +3,15 @@
 
 Standard library only (Python 3.9+). No third-party packages, no install step.
 
-    python3 scripts/build.py              # write index.html, blocks.html, posts/*.html
+    python3 scripts/build.py              # write index.html, blocks.html, posts/*.html,
+                                          # sitemap.xml
     python3 scripts/build.py --check      # build to a temp dir and fail if the
-                                          # committed HTML differs
+                                          # committed files differ
     python3 scripts/build.py --out DIR    # write somewhere else
+
+The sitemap is generated too: the home page (dated by the newest post), the
+question-block page (dated by ``blocks.json``'s ``lastmod``/``date`` when it has
+one, otherwise by the newest post its blocks link to), and every post.
 
 Sources
     content/posts/*.json   one file per post: metadata, body blocks, reference ids
@@ -364,11 +369,53 @@ class Site:
         )
         return self.renderer.render("blocks.html", ctx)
 
+    # ---------------------------------------------------------------- sitemap
+    @staticmethod
+    def post_lastmod(post: dict) -> str:
+        return post.get("lastmod") or post["date"]
+
+    def blocks_lastmod(self, latest: str) -> str:
+        """When the question-block page last changed.
+
+        ``content/blocks.json`` may carry its own ``lastmod`` (or ``date``);
+        without one, the page is dated by the newest post its blocks link to,
+        since that is what changes when a post is added.
+        """
+        explicit = self.blocks.get("lastmod") or self.blocks.get("date")
+        if explicit:
+            return explicit
+        by_href = {"posts/%s.html" % post["slug"]: post for post in self.posts}
+        linked = [by_href[item["href"]] for item in self.blocks["items"] if item.get("href") in by_href]
+        if not linked:
+            return latest
+        return max(self.post_lastmod(post) for post in linked)
+
+    def sitemap(self) -> str:
+        latest = max(self.post_lastmod(post) for post in self.posts) if self.posts else ""
+        entries = [
+            (BASE_URL + "/", latest),
+            (BASE_URL + "/blocks.html", self.blocks_lastmod(latest)),
+        ] + [
+            ("%s/posts/%s.html" % (BASE_URL, post["slug"]), self.post_lastmod(post))
+            for post in self.posts
+        ]
+        lines = [
+            '<?xml version="1.0" encoding="UTF-8"?>',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        ]
+        lines += [
+            "  <url><loc>%s</loc><lastmod>%s</lastmod></url>" % (esc(loc), esc(lastmod))
+            for loc, lastmod in entries
+        ]
+        lines.append("</urlset>")
+        return "\n".join(lines) + "\n"
+
     # ------------------------------------------------------------------ build
     def outputs(self) -> dict[str, str]:
         files = {"index.html": self.index_page(), "blocks.html": self.blocks_page()}
         for post in self.posts:
             files["posts/%s.html" % post["slug"]] = self.post_page(post)
+        files["sitemap.xml"] = self.sitemap()
         return files
 
     def validate(self) -> list[str]:

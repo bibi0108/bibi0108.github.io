@@ -77,6 +77,8 @@ def collect(reference_dir: Path, files: dict[str, str]) -> list[str]:
     problems: list[str] = []
     rows = []
     for name in sorted(files):
+        if not name.endswith(".html"):
+            continue  # the reference copy holds pages only; sitemap.xml is build output too
         ref_path = reference_dir / name
         if not ref_path.exists():
             problems.append("%s: missing in the reference copy" % name)

@@ -1,0 +1,452 @@
+#!/usr/bin/env python3
+"""Build the deployed HTML for bibi0108.github.io from content, data and templates.
+
+Standard library only (Python 3.9+). No third-party packages, no install step.
+
+    python3 scripts/build.py              # write index.html, blocks.html, posts/*.html
+    python3 scripts/build.py --check      # build to a temp dir and fail if the
+                                          # committed HTML differs
+    python3 scripts/build.py --out DIR    # write somewhere else
+
+Sources
+    content/posts/*.json   one file per post: metadata, body blocks, reference ids
+    content/index.json     home page copy
+    content/blocks.json    question-block page copy and blocks
+    data/references.json   the shared reference database, keyed by id
+    templates/             page shells and partials
+
+Templates use ``{{name}}`` for a value and ``{{> partial}}`` to include
+``templates/partials/<partial>.html``. Nothing else is interpreted, so braces in
+body HTML or math are left untouched.
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import re
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+SITE = "호기심 공구함"
+SERIES = "호기심꽂이"
+AUTHOR = "김은모"
+BASE_URL = "https://bibi0108.github.io"
+KATEX_CSS = (
+    '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">'
+)
+KATEX_SCRIPTS = (
+    '<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>\n'
+    '<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"\n'
+    '  onload="renderMathInElement(document.body,{delimiters:[{left:\'$$\',right:\'$$\',display:true},'
+    "{left:'\\\\(',right:'\\\\)',display:false}],throwOnError:false});\"></script>\n"
+)
+PRETENDARD = (
+    "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/"
+    "variable/pretendardvariable-dynamic-subset.min.css"
+)
+
+
+def esc(value: str) -> str:
+    """Escape text for HTML content or attributes (quotes included)."""
+    return html.escape(value, quote=True).replace("\u00a0", "&nbsp;")
+
+
+def esc_text(value: str) -> str:
+    """Escape a citation string, leaving quotes as typographic characters."""
+    return html.escape(value, quote=False).replace("\u00a0", "&nbsp;")
+
+
+def date_label(iso: str) -> str:
+    year, month, day = iso.split("-")
+    return "%s. %d. %d." % (year, int(month), int(day))
+
+
+def read_json(path: Path):
+    with path.open(encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+class Renderer:
+    def __init__(self, root: Path):
+        self.dir = root / "templates"
+        self._cache: dict[str, str] = {}
+
+    def read(self, name: str) -> str:
+        if name not in self._cache:
+            self._cache[name] = (self.dir / name).read_text(encoding="utf-8")
+        return self._cache[name]
+
+    def render(self, name: str, ctx: dict) -> str:
+        text = self.read(name)
+        text = re.sub(
+            r"\{\{>\s*([\w./-]+)\s*\}\}",
+            lambda m: self.render("partials/%s.html" % m.group(1), ctx).rstrip("\n"),
+            text,
+        )
+        return re.sub(r"\{\{\s*([\w.]+)\s*\}\}", lambda m: str(ctx.get(m.group(1), "")), text)
+
+
+class Site:
+    def __init__(self, root: Path = ROOT):
+        self.root = root
+        self.renderer = Renderer(root)
+        self.refs = read_json(root / "data" / "references.json")["references"]
+        self.posts = sorted(
+            (read_json(p) for p in sorted((root / "content" / "posts").glob("*.json"))),
+            key=lambda post: post["id"],
+        )
+        self.index = read_json(root / "content" / "index.json")
+        self.blocks = read_json(root / "content" / "blocks.json")
+
+    # ---------------------------------------------------------------- helpers
+    def page_head(self, *, title, description, og_title, og_description, og_type, og_image, url, css, math=False):
+        return {
+            "page_title": title,
+            "description": description,
+            "og_type": og_type,
+            "og_title": og_title,
+            "og_description": og_description,
+            "og_image": og_image,
+            "url": url,
+            "site": SITE,
+            "css": css,
+            "katex_css": KATEX_CSS + "\n" if math else "",
+        }
+
+    @staticmethod
+    def nav_links(*links) -> str:
+        out = []
+        for href, label, current, external in links:
+            attr = ' class="is-current" aria-current="page"' if current else ""
+            if external:
+                attr += ' target="_blank" rel="noopener"'
+            out.append('      <a href="%s"%s>%s</a>' % (esc(href), attr, label))
+        return "\n".join(out) + "\n"
+
+    def reference_html(self, ref_id: str) -> str:
+        ref = self.refs[ref_id]
+        text = esc_text(ref["text"])
+        for i, url in enumerate(ref.get("links") or []):
+            anchor = '<a href="%s" target="_blank" rel="noopener">%s</a>' % (esc(url), esc(url))
+            text = text.replace("{%d}" % i, anchor)
+        return text
+
+    def references_block(self, post: dict) -> list[str]:
+        refs = post["references"]
+        if not refs or not refs["ids"]:
+            return []
+        lines = [
+            '        <details class="refs-toggle">',
+            "          <summary>%s</summary>" % esc(refs["summary"]),
+            '          <ul class="refs">',
+        ]
+        lines += ["          <li>%s</li>" % self.reference_html(rid) for rid in refs["ids"]]
+        lines.append("          </ul>")
+        if refs.get("note"):
+            lines.append('          <p class="refs-note">%s</p>' % esc(refs["note"]))
+        lines.append("        </details>")
+        return lines
+
+    def body_lines(self, post: dict) -> list[str]:
+        lines: list[str] = []
+        for block in post["content"]:
+            kind = block["type"]
+            if kind == "heading":
+                lines.append("        <h2>%s</h2>" % esc(block["text"]))
+            elif kind == "paragraph":
+                lines.append("        <p>%s</p>" % block["html"])
+            elif kind == "figure":
+                img = '<img src="%s" alt="%s" loading="%s">' % (
+                    block["src"],
+                    block["alt"],
+                    block.get("loading") or "lazy",
+                )
+                if block.get("caption"):
+                    lines += [
+                        "        <figure>",
+                        "          " + img,
+                        "          <figcaption>%s</figcaption>" % block["caption"],
+                        "        </figure>",
+                    ]
+                else:
+                    lines.append("        <figure>" + img + "</figure>")
+            else:
+                raise SystemExit("unknown block type %r in %s" % (kind, post["slug"]))
+        lines += self.references_block(post)
+        return lines
+
+    def post_nav(self, post: dict) -> str:
+        by_id = {p["id"]: p for p in self.posts}
+        by_slug = {p["slug"]: p for p in self.posts}
+        out = []
+        # explicit links win; otherwise step to the neighbouring episode
+        links = post.get("nav") or {}
+        prev = by_slug.get(links["prev"]) if links.get("prev") else (
+            None if "prev" in links else by_id.get(post["id"] - 1)
+        )
+        nxt = by_slug.get(links["next"]) if links.get("next") else (
+            None if "next" in links else by_id.get(post["id"] + 1)
+        )
+        if prev:
+            out.append(
+                '        <a class="prev" href="%s.html">← %d화 · %s</a>'
+                % (prev["slug"], prev["id"], esc(prev["nav_title"]))
+            )
+        if nxt:
+            out.append(
+                '        <a class="next" href="%s.html">%d화 · %s →</a>'
+                % (nxt["slug"], nxt["id"], esc(nxt["nav_title"]))
+            )
+        return "\n".join(out) + "\n"
+
+    # ------------------------------------------------------------------ pages
+    def post_page(self, post: dict) -> str:
+        title = esc(post["title"]) + " — " + SITE
+        description = "%s %d화" % (title, post["id"])
+        naver = (
+            '<span>·</span><a href="%s" target="_blank" rel="noopener">네이버 블로그 원문 보기 ↗</a>'
+            % esc(post["naver_url"])
+            if post.get("naver_url")
+            else ""
+        )
+        ctx = self.page_head(
+            title=title,
+            description=description,
+            og_title=title,
+            og_description=description,
+            og_type="article",
+            og_image="%s/%s" % (BASE_URL, post["og_image"]),
+            url="%s/posts/%s.html" % (BASE_URL, post["slug"]),
+            css="../style.css",
+            math=post.get("math", False),
+        )
+        ctx.update(
+            {
+                "brand_href": "../index.html",
+                "nav_links": self.nav_links(
+                    ("../blocks.html", "질문 블록", False, False),
+                    ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
+                ),
+                "footer_extra": "",
+                "ep_label": "%d화 · %s" % (post["id"], post.get("series", SERIES)),
+                "date_label": date_label(post["date"]),
+                "title": esc(post["title"]),
+                "question": esc(post["question"]),
+                "naver_meta": naver,
+                "content": "\n".join(self.body_lines(post)) + "\n",
+                "nav": self.post_nav(post),
+                "scripts": KATEX_SCRIPTS if post.get("math", False) else "",
+            }
+        )
+        return self.renderer.render("post.html", ctx)
+
+    def card_html(self, post: dict) -> str:
+        home = post["home"]
+        style = home.get("style")
+        card = {
+            "slug": post["slug"],
+            "image": home["image"],
+            "alt": home["alt"],
+            "style": ' style="%s"' % esc(style) if style else "",
+            "episode": "%d화" % post["id"],
+            "date_label": date_label(post["date"]),
+            "title": esc_text(post["title"]),
+            "question": esc(post["question"]),
+        }
+        return self.renderer.render("partials/card.html", card).rstrip("\n")
+
+    def index_page(self) -> str:
+        data = self.index
+        home_posts = sorted(
+            (p for p in self.posts if p.get("home") and p["home"].get("image")),
+            key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
+        )
+        ctx = self.page_head(
+            title="%s — %s의 %s" % (SITE, AUTHOR, SERIES),
+            description=esc(data["description"]),
+            og_title="%s — %s의 %s" % (SITE, AUTHOR, SERIES),
+            og_description=esc(data["og_description"]),
+            og_type="website",
+            og_image="%s/%s" % (BASE_URL, data["og_image"]),
+            url="%s/" % BASE_URL,
+            css="style.css",
+        )
+        strip = "\n".join("        <p>%s</p>" % para for para in data["strip_paragraphs"])
+        ctx.update(
+            {
+                "brand_href": "index.html",
+                "nav_links": self.nav_links(
+                    ("index.html", "본편", True, False),
+                    ("blocks.html", "질문 블록", False, False),
+                    ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
+                ),
+                "footer_extra": "",
+                "eyebrow": esc(data["eyebrow"]),
+                "heading": esc(data["heading"]),
+                "subtitle": esc(data["subtitle"]),
+                "post_count": len(home_posts),
+                "cards": "\n\n".join(self.card_html(p) for p in home_posts),
+                "strip_label": esc(data["strip_label"]),
+                "strip": strip,
+            }
+        )
+        return self.renderer.render("index.html", ctx)
+
+    def filter_buttons(self) -> str:
+        labels = {f["filter"]: f["label"] for f in self.blocks["filters"]}
+        out = []
+        for f in self.blocks["filters"]:
+            ctx = {
+                "class": " " + f["class"] if f.get("class") else "",
+                "filter": f["filter"],
+                "pressed": "true" if f["filter"] == "all" else "false",
+                "dot": "" if f["filter"] == "all" else '<span class="dot" aria-hidden="true"></span>',
+                "label": esc(f["label"]),
+                "count": f["count"],
+            }
+            out.append(self.renderer.render("partials/filter_button.html", ctx).rstrip("\n"))
+        del labels
+        return "\n".join(out) + "\n"
+
+    def block_cards(self) -> str:
+        labels = {f["filter"]: f["label"] for f in self.blocks["filters"]}
+        out = []
+        for item in self.blocks["items"]:
+            ctx = {
+                "weight": item["weight"],
+                "category": item["category"],
+                "category_label": labels[item["category"]],
+                "href": item["href"],
+                "episode": esc(item["episode"]),
+                "state": esc(item["state"]),
+                "title": item["title_html"],
+                "body": item["body_html"],
+            }
+            out.append(self.renderer.render("partials/block_card.html", ctx).rstrip("\n"))
+        return "\n\n".join(out)
+
+    def blocks_page(self) -> str:
+        data = self.blocks
+        total = len(data["items"])
+        ctx = self.page_head(
+            title="질문 블록 — " + SITE,
+            description=esc(data["description"]),
+            og_title="질문 블록 — " + SITE,
+            og_description=esc(data["og_description"]),
+            og_type="website",
+            og_image="%s/%s" % (BASE_URL, data["og_image"]),
+            url="%s/blocks.html" % BASE_URL,
+            css="style.css",
+        )
+        ctx.update(
+            {
+                "brand_href": "index.html",
+                "nav_links": self.nav_links(
+                    ("index.html", "본편", False, False),
+                    ("blocks.html", "질문 블록", True, False),
+                    ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
+                ),
+                "footer_extra": "    <span>© 2026 김은모 (bibi0108)</span>\n",
+                "eyebrow": esc(data["eyebrow"]),
+                "heading": esc(data["heading"]),
+                "subtitle": esc(data["subtitle"]),
+                "hero_note": esc(data["hero_note"]),
+                "filters": self.filter_buttons(),
+                "total": total,
+                "blocks": self.block_cards(),
+                "note": esc(data["note"]),
+            }
+        )
+        return self.renderer.render("blocks.html", ctx)
+
+    # ------------------------------------------------------------------ build
+    def outputs(self) -> dict[str, str]:
+        files = {"index.html": self.index_page(), "blocks.html": self.blocks_page()}
+        for post in self.posts:
+            files["posts/%s.html" % post["slug"]] = self.post_page(post)
+        return files
+
+    def validate(self) -> list[str]:
+        problems = []
+        ids = [p["id"] for p in self.posts]
+        if ids != sorted(set(ids)):
+            problems.append("post ids are not unique/contiguous: %s" % ids)
+        slugs = [p["slug"] for p in self.posts]
+        if len(set(slugs)) != len(slugs):
+            problems.append("duplicate post slugs")
+        known = set(self.refs)
+        for post in self.posts:
+            for rid in (post.get("references") or {}).get("ids", []):
+                if rid not in known:
+                    problems.append("%s cites unknown reference id %r" % (post["slug"], rid))
+            for block in post["content"]:
+                if block["type"] == "figure":
+                    path = self.root / block["src"].replace("../", "")
+                    if not path.exists():
+                        problems.append("%s: missing image %s" % (post["slug"], block["src"]))
+            if post.get("home") and post["home"].get("image"):
+                path = self.root / post["home"]["image"]
+                if not path.exists():
+                    problems.append("%s: missing home image %s" % (post["slug"], post["home"]["image"]))
+        orders = [(p["home"].get("order"), p["slug"]) for p in self.posts if p.get("home")]
+        if len({order for order, _ in orders}) != len(orders):
+            problems.append("two posts share the same home.order: %s" % sorted(orders))
+        return problems
+
+
+def write_all(files: dict[str, str], out: Path) -> None:
+    for name, content in files.items():
+        target = out / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with target.open("w", encoding="utf-8", newline="\n") as handle:
+            handle.write(content)
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--out", help="write the generated site here instead of the repository root")
+    parser.add_argument("--check", action="store_true", help="verify the committed HTML matches the sources")
+    args = parser.parse_args(argv)
+
+    site = Site()
+    problems = site.validate()
+    if problems:
+        print("data problems:")
+        for problem in problems:
+            print("  -", problem)
+        return 2
+
+    files = site.outputs()
+
+    if args.check:
+        bad = []
+        with tempfile.TemporaryDirectory() as tmp:
+            write_all(files, Path(tmp))
+            for name, content in files.items():
+                built = (Path(tmp) / name).read_text(encoding="utf-8")
+                committed = (ROOT / name).read_text(encoding="utf-8") if (ROOT / name).exists() else None
+                if committed != built:
+                    bad.append(name)
+        if bad:
+            print("stale: these files are not what the sources produce:")
+            for name in bad:
+                print("  -", name)
+            return 1
+        print("ok: %d pages match the sources" % len(files))
+        return 0
+
+    out = Path(args.out) if args.out else ROOT
+    write_all(files, out)
+    print("wrote %d pages to %s" % (len(files), out))
+    for name in files:
+        print("  -", name)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

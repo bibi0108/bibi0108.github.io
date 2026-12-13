@@ -1,0 +1,27 @@
+{{> head}}
+<body>
+
+{{> header}}
+
+<main>
+  <div class="post-wrap">
+    <p class="crumbs"><a href="../index.html">← 호기심 공구함</a> / {{ep_label}}</p>
+    <article class="post">
+      <header class="post-head">
+        <div class="post-ep"><span class="tag">{{ep_label}}</span><span class="card-date">{{date_label}}</span></div>
+        <h1>{{title}}</h1>
+        <p class="post-question"><span class="q-label">Q.</span> {{question}}</p>
+        <p class="post-meta"><span>김은모</span>{{naver_meta}}</p>
+      </header>
+      <div class="post-body">
+{{content}}      </div>
+      <nav class="post-end">
+{{nav}}      </nav>
+    </article>
+  </div>
+</main>
+
+{{> footer}}
+
+{{scripts}}</body>
+</html>

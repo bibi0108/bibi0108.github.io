@@ -1,0 +1,42 @@
+{{> head}}
+<body>
+
+{{> header}}
+
+<main>
+  <div class="wrap">
+
+    <section class="hero">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1>{{heading}}</h1>
+      <p class="subtitle">{{subtitle}}</p>
+      <p class="hero-note">{{hero_note}}</p>
+      <div class="rule" role="presentation"></div>
+    </section>
+
+    <section class="shelf">
+
+      <div class="filters" role="group" aria-label="주제 필터">
+{{filters}}        <span class="filter-sep"></span>
+        <span class="filter-count" id="block-count" aria-live="polite">{{total}}개 보는 중</span>
+      </div>
+
+      <ul class="block-grid">
+
+{{blocks}}
+
+      </ul>
+
+      <p class="blocks-note">{{note}}</p>
+
+    </section>
+
+  </div>
+</main>
+
+{{> footer}}
+
+{{> block_filter_script}}
+
+</body>
+</html>

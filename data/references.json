@@ -1,0 +1,1381 @@
+{
+  "references": {
+    "cowan-2001": {
+      "text": "작업기억 4칸 법칙: Nelson Cowan (2001), \"The magical number 4 in short-term memory\", Behavioral and Brain Sciences",
+      "links": [],
+      "year": 2001,
+      "html": "작업기억 4칸 법칙: Nelson Cowan (2001), &quot;The magical number 4 in short-term memory&quot;, Behavioral and Brain Sciences"
+    },
+    "mcclelland-1995": {
+      "text": "해마와 신피질의 역할 분담(상보적 학습 시스템): J. L. McClelland, B. L. McNaughton & R. C. O'Reilly (1995), Psychological Review",
+      "links": [],
+      "year": 1995,
+      "html": "해마와 신피질의 역할 분담(상보적 학습 시스템): J. L. McClelland, B. L. McNaughton &amp; R. C. O&#x27;Reilly (1995), Psychological Review"
+    },
+    "nader-2000": {
+      "text": "꺼낼 때마다 다시 쓰이는 기억(재구성): Karim Nader, Glenn E. Schafe & Joseph E. Le Doux (2000), Nature",
+      "links": [],
+      "year": 2000,
+      "html": "꺼낼 때마다 다시 쓰이는 기억(재구성): Karim Nader, Glenn E. Schafe &amp; Joseph E. Le Doux (2000), Nature"
+    },
+    "yang-2024": {
+      "text": "최신 기억 공고화 연구: Wannan Yang et al. (2024), \"Selection of experience for memory by hippocampal sharp wave ripples\", Science / Heath L. Robinson et al. (2025), \"Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep\", Neuron",
+      "links": [],
+      "year": 2024,
+      "html": "최신 기억 공고화 연구: Wannan Yang et al. (2024), &quot;Selection of experience for memory by hippocampal sharp wave ripples&quot;, Science / Heath L. Robinson et al. (2025), &quot;Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep&quot;, Neuron"
+    },
+    "김정운-2026": {
+      "text": "김정운, 『말하지 않고 말하기』(21세기북스, 2026)",
+      "links": [],
+      "year": 2026,
+      "html": "김정운, 『말하지 않고 말하기』(21세기북스, 2026)"
+    },
+    "sacks-1974": {
+      "text": "Harvey Sacks, Emanuel Schegloff & Gail Jefferson (1974), \"A Simplest Systematics for the Organization of Turn-Taking in Conversation\", Language",
+      "links": [],
+      "year": 1974,
+      "html": "Harvey Sacks, Emanuel Schegloff &amp; Gail Jefferson (1974), &quot;A Simplest Systematics for the Organization of Turn-Taking in Conversation&quot;, Language"
+    },
+    "levinson-2015": {
+      "text": "Stephen C. Levinson & Francisco Torreira (2015), \"Timing in turn-taking and its implications for processing models of language\", Frontiers in Psychology",
+      "links": [],
+      "year": 2015,
+      "html": "Stephen C. Levinson &amp; Francisco Torreira (2015), &quot;Timing in turn-taking and its implications for processing models of language&quot;, Frontiers in Psychology"
+    },
+    "castellucci-2022": {
+      "text": "Gregg A. Castellucci et al. (2022), \"A speech planning network for interactive language use\", Nature",
+      "links": [],
+      "year": 2022,
+      "html": "Gregg A. Castellucci et al. (2022), &quot;A speech planning network for interactive language use&quot;, Nature"
+    },
+    "bgels-2018": {
+      "text": "Sara Bögels, Marisa Casillas & Stephen C. Levinson (2018), \"Planning versus comprehension in turn-taking: Fast responders show reduced anticipatory processing of the question\", Neuropsychologia",
+      "links": [],
+      "year": 2018,
+      "html": "Sara Bögels, Marisa Casillas &amp; Stephen C. Levinson (2018), &quot;Planning versus comprehension in turn-taking: Fast responders show reduced anticipatory processing of the question&quot;, Neuropsychologia"
+    },
+    "stivers-2009": {
+      "text": "Tanya Stivers et al. (2009), \"Universals and cultural variation in turn-taking in conversation\", PNAS",
+      "links": [],
+      "year": 2009,
+      "html": "Tanya Stivers et al. (2009), &quot;Universals and cultural variation in turn-taking in conversation&quot;, PNAS"
+    },
+    "harlow-1958": {
+      "text": "Harry F. Harlow (1958), \"The Nature of Love\", American Psychologist",
+      "links": [],
+      "year": 1958,
+      "html": "Harry F. Harlow (1958), &quot;The Nature of Love&quot;, American Psychologist"
+    },
+    "melzack-1965": {
+      "text": "Ronald Melzack & Patrick D. Wall (1965), \"Pain Mechanisms: A New Theory\", Science",
+      "links": [],
+      "year": 1965,
+      "html": "Ronald Melzack &amp; Patrick D. Wall (1965), &quot;Pain Mechanisms: A New Theory&quot;, Science"
+    },
+    "mehrabian-1971": {
+      "text": "Mehrabian, A. (1971), Silent Messages, Wadsworth.",
+      "links": [],
+      "year": 1971,
+      "html": "Mehrabian, A. (1971), Silent Messages, Wadsworth."
+    },
+    "johnson-1989": {
+      "text": "Johnson, J. S. & Newport, E. L. (1989), \"Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language\", Cognitive Psychology 21(1)",
+      "links": [],
+      "year": 1989,
+      "html": "Johnson, J. S. &amp; Newport, E. L. (1989), &quot;Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language&quot;, Cognitive Psychology 21(1)"
+    },
+    "birdsong-2001": {
+      "text": "Birdsong, D. & Molis, M. (2001), \"On the evidence for maturational constraints in second-language acquisition\", Journal of Memory and Language 44(2)",
+      "links": [],
+      "year": 2001,
+      "html": "Birdsong, D. &amp; Molis, M. (2001), &quot;On the evidence for maturational constraints in second-language acquisition&quot;, Journal of Memory and Language 44(2)"
+    },
+    "hartshorne-2018": {
+      "text": "Hartshorne, J. K., Tenenbaum, J. B. & Pinker, S. (2018), \"A critical period for second language acquisition: Evidence from 2/3 million English speakers\", Cognition 177",
+      "links": [],
+      "year": 2018,
+      "html": "Hartshorne, J. K., Tenenbaum, J. B. &amp; Pinker, S. (2018), &quot;A critical period for second language acquisition: Evidence from 2/3 million English speakers&quot;, Cognition 177"
+    },
+    "knudsen-2004": {
+      "text": "Knudsen, E. I. (2004), \"Sensitive periods in the development of the brain and behavior\", Journal of Cognitive Neuroscience 16(8)",
+      "links": [],
+      "year": 2004,
+      "html": "Knudsen, E. I. (2004), &quot;Sensitive periods in the development of the brain and behavior&quot;, Journal of Cognitive Neuroscience 16(8)"
+    },
+    "oyama-1976": {
+      "text": "Oyama, S. (1976), \"A sensitive period for the acquisition of a nonnative phonological system\", Journal of Psycholinguistic Research 5(3)",
+      "links": [],
+      "year": 1976,
+      "html": "Oyama, S. (1976), &quot;A sensitive period for the acquisition of a nonnative phonological system&quot;, Journal of Psycholinguistic Research 5(3)"
+    },
+    "flege-1999": {
+      "text": "Flege, J. E., Yeni-Komshian, G. H. & Liu, S. (1999), \"Age constraints on second-language acquisition\", Journal of Memory and Language 41(1)",
+      "links": [],
+      "year": 1999,
+      "html": "Flege, J. E., Yeni-Komshian, G. H. &amp; Liu, S. (1999), &quot;Age constraints on second-language acquisition&quot;, Journal of Memory and Language 41(1)"
+    },
+    "granena-2013": {
+      "text": "Granena, G. & Long, M. H. (2013), \"Age of onset, length of residence, language aptitude, and ultimate L2 attainment in three linguistic domains\", Second Language Research 29(3)",
+      "links": [],
+      "year": 2013,
+      "html": "Granena, G. &amp; Long, M. H. (2013), &quot;Age of onset, length of residence, language aptitude, and ultimate L2 attainment in three linguistic domains&quot;, Second Language Research 29(3)"
+    },
+    "huang-2011": {
+      "text": "Huang, B. H. & Jun, S.-A. (2011), \"The effect of age on the acquisition of second language prosody\", Language and Speech 54(3)",
+      "links": [],
+      "year": 2011,
+      "html": "Huang, B. H. &amp; Jun, S.-A. (2011), &quot;The effect of age on the acquisition of second language prosody&quot;, Language and Speech 54(3)"
+    },
+    "weber-fox-1996": {
+      "text": "Weber-Fox, C. M. & Neville, H. J. (1996), \"Maturational constraints on functional specializations for language processing: ERP and behavioral evidence in bilingual speakers\", Journal of Cognitive Neuroscience 8(3)",
+      "links": [],
+      "year": 1996,
+      "html": "Weber-Fox, C. M. &amp; Neville, H. J. (1996), &quot;Maturational constraints on functional specializations for language processing: ERP and behavioral evidence in bilingual speakers&quot;, Journal of Cognitive Neuroscience 8(3)"
+    },
+    "winkler-1999": {
+      "text": "Winkler, I. et al. (1999), \"Brain responses reveal the learning of foreign language phonemes\", Psychophysiology 36(5)",
+      "links": [],
+      "year": 1999,
+      "html": "Winkler, I. et al. (1999), &quot;Brain responses reveal the learning of foreign language phonemes&quot;, Psychophysiology 36(5)"
+    },
+    "thierry-2007": {
+      "text": "Thierry, G. & Wu, Y. J. (2007), \"Brain potentials reveal unconscious translation during foreign-language comprehension\", PNAS 104(30)",
+      "links": [],
+      "year": 2007,
+      "html": "Thierry, G. &amp; Wu, Y. J. (2007), &quot;Brain potentials reveal unconscious translation during foreign-language comprehension&quot;, PNAS 104(30)"
+    },
+    "abutalebi-2007": {
+      "text": "Abutalebi, J. & Green, D. (2007), \"Bilingual language production: The neurocognition of language representation and control\", Journal of Neurolinguistics 20(3)",
+      "links": [],
+      "year": 2007,
+      "html": "Abutalebi, J. &amp; Green, D. (2007), &quot;Bilingual language production: The neurocognition of language representation and control&quot;, Journal of Neurolinguistics 20(3)"
+    },
+    "osterhout-2008": {
+      "text": "Osterhout, L. et al. (2008), \"Second-language learning and changes in the brain\", Journal of Neurolinguistics 21(6)",
+      "links": [],
+      "year": 2008,
+      "html": "Osterhout, L. et al. (2008), &quot;Second-language learning and changes in the brain&quot;, Journal of Neurolinguistics 21(6)"
+    },
+    "bowden-2013": {
+      "text": "Bowden, H. W., Steinhauer, K., Sanz, C. & Ullman, M. T. (2013), \"Native-like brain processing of syntax can be attained by university foreign language learners\", Neuropsychologia 51(13)",
+      "links": [],
+      "year": 2013,
+      "html": "Bowden, H. W., Steinhauer, K., Sanz, C. &amp; Ullman, M. T. (2013), &quot;Native-like brain processing of syntax can be attained by university foreign language learners&quot;, Neuropsychologia 51(13)"
+    },
+    "mrtensson-2012": {
+      "text": "Mårtensson, J. et al. (2012), \"Growth of language-related brain areas after foreign language learning\", NeuroImage 63(1)",
+      "links": [],
+      "year": 2012,
+      "html": "Mårtensson, J. et al. (2012), &quot;Growth of language-related brain areas after foreign language learning&quot;, NeuroImage 63(1)"
+    },
+    "wei-2024": {
+      "text": "Wei, X. et al. (2024), \"White matter plasticity during second language learning within and across hemispheres\", PNAS 121(2)",
+      "links": [],
+      "year": 2024,
+      "html": "Wei, X. et al. (2024), &quot;White matter plasticity during second language learning within and across hemispheres&quot;, PNAS 121(2)"
+    },
+    "pliatsikas-2020": {
+      "text": "Pliatsikas, C. (2020), \"Understanding structural plasticity in the bilingual brain: The Dynamic Restructuring Model\", Bilingualism: Language and Cognition 23(2)",
+      "links": [],
+      "year": 2020,
+      "html": "Pliatsikas, C. (2020), &quot;Understanding structural plasticity in the bilingual brain: The Dynamic Restructuring Model&quot;, Bilingualism: Language and Cognition 23(2)"
+    },
+    "nycz-2015": {
+      "text": "Nycz, J. (2015), \"Second dialect acquisition: A sociophonetic perspective\", Language and Linguistics Compass 9(11)",
+      "links": [],
+      "year": 2015,
+      "html": "Nycz, J. (2015), &quot;Second dialect acquisition: A sociophonetic perspective&quot;, Language and Linguistics Compass 9(11)"
+    },
+    "evans-2007": {
+      "text": "Evans, B. G. & Iverson, P. (2007), \"Plasticity in vowel perception and production: A study of accent change in young adults\", Journal of the Acoustical Society of America 121(6)",
+      "links": [],
+      "year": 2007,
+      "html": "Evans, B. G. &amp; Iverson, P. (2007), &quot;Plasticity in vowel perception and production: A study of accent change in young adults&quot;, Journal of the Acoustical Society of America 121(6)"
+    },
+    "friederici-2011": {
+      "text": "Friederici, A. D. (2011), \"The brain basis of language processing: From structure to function\", Physiological Reviews 91(4)",
+      "links": [],
+      "year": 2011,
+      "html": "Friederici, A. D. (2011), &quot;The brain basis of language processing: From structure to function&quot;, Physiological Reviews 91(4)"
+    },
+    "ross-2008": {
+      "text": "Ross, E. D. & Monnot, M. (2008), \"Neurology of affective prosody and its functional-anatomic organization in right hemisphere\", Brain and Language 104(1)",
+      "links": [],
+      "year": 2008,
+      "html": "Ross, E. D. &amp; Monnot, M. (2008), &quot;Neurology of affective prosody and its functional-anatomic organization in right hemisphere&quot;, Brain and Language 104(1)"
+    },
+    "antoniou-2016": {
+      "text": "Antoniou, K., Grohmann, K. K., Kambanaros, M. & Katsos, N. (2016), \"The effect of childhood bilectalism and multilingualism on executive control\", Cognition 149",
+      "links": [],
+      "year": 2016,
+      "html": "Antoniou, K., Grohmann, K. K., Kambanaros, M. &amp; Katsos, N. (2016), &quot;The effect of childhood bilectalism and multilingualism on executive control&quot;, Cognition 149"
+    },
+    "kirk-2014": {
+      "text": "Kirk, N. W., Fiala, L., Scott-Brown, K. C. & Kempe, V. (2014), \"No evidence for reduced Simon cost in elderly bilinguals and bidialectals\", Journal of Cognitive Psychology 26(6)",
+      "links": [],
+      "year": 2014,
+      "html": "Kirk, N. W., Fiala, L., Scott-Brown, K. C. &amp; Kempe, V. (2014), &quot;No evidence for reduced Simon cost in elderly bilinguals and bidialectals&quot;, Journal of Cognitive Psychology 26(6)"
+    },
+    "김지혜-2025": {
+      "text": "김지혜 (2025), 「인칭대명사 '우리'의 단수적 용법 — 수, 격의 체계의 관점에서」, 국어학 114, 265–286",
+      "links": [],
+      "year": 2025,
+      "html": "김지혜 (2025), 「인칭대명사 &#x27;우리&#x27;의 단수적 용법 — 수, 격의 체계의 관점에서」, 국어학 114, 265–286"
+    },
+    "이한규-2025": {
+      "text": "이한규·김태호 (2025), \"The pronouns wuli 'we' and nam 'other(s)' in Korean: A sociocultural and pragmatic approach\", 언어과학연구 113, 43–56",
+      "links": [],
+      "year": 2025,
+      "html": "이한규·김태호 (2025), &quot;The pronouns wuli &#x27;we&#x27; and nam &#x27;other(s)&#x27; in Korean: A sociocultural and pragmatic approach&quot;, 언어과학연구 113, 43–56"
+    },
+    "김준걸-2020": {
+      "text": "김준걸 (2020), 「'내'의 공손한 표현으로서의 '우리'」, 철학적 분석 43, 91–114",
+      "links": [],
+      "year": 2020,
+      "html": "김준걸 (2020), 「&#x27;내&#x27;의 공손한 표현으로서의 &#x27;우리&#x27;」, 철학적 분석 43, 91–114"
+    },
+    "이순연-2025": {
+      "text": "이순연·황선영 (2025), 「감사와 사과가 공존하는 상황에서 한국인과 일본인의 화행 실현 양상 연구」, 한국어교육 36(3), 183–202",
+      "links": [],
+      "year": 2025,
+      "html": "이순연·황선영 (2025), 「감사와 사과가 공존하는 상황에서 한국인과 일본인의 화행 실현 양상 연구」, 한국어교육 36(3), 183–202"
+    },
+    "diegoli-2022": {
+      "text": "Diegoli, M. (2022), \"'Sorry for your consideration': The (in)adequacy of English speech act labels in describing 'apologies' and 'thanks' in Japanese\", Intercultural Pragmatics 19(5), 621–645",
+      "links": [],
+      "year": 2022,
+      "html": "Diegoli, M. (2022), &quot;&#x27;Sorry for your consideration&#x27;: The (in)adequacy of English speech act labels in describing &#x27;apologies&#x27; and &#x27;thanks&#x27; in Japanese&quot;, Intercultural Pragmatics 19(5), 621–645"
+    },
+    "fausey-2010": {
+      "text": "Fausey, C. M., Long, B. L., Inamori, A. & Boroditsky, L. (2010), \"Constructing agency: the role of language\", Frontiers in Psychology 1:162",
+      "links": [],
+      "year": 2010,
+      "html": "Fausey, C. M., Long, B. L., Inamori, A. &amp; Boroditsky, L. (2010), &quot;Constructing agency: the role of language&quot;, Frontiers in Psychology 1:162"
+    },
+    "fausey-2011": {
+      "text": "Fausey, C. M. & Boroditsky, L. (2011), \"Who dunnit? Cross-linguistic differences in eye-witness memory\", Psychonomic Bulletin & Review 18(1), 150–157",
+      "links": [],
+      "year": 2011,
+      "html": "Fausey, C. M. &amp; Boroditsky, L. (2011), &quot;Who dunnit? Cross-linguistic differences in eye-witness memory&quot;, Psychonomic Bulletin &amp; Review 18(1), 150–157"
+    },
+    "winawer-2007": {
+      "text": "Winawer, J., Witthoft, N., Frank, M. C., Wu, L., Wade, A. R. & Boroditsky, L. (2007), \"Russian blues reveal effects of language on color discrimination\", PNAS 104(19), 7780–7785",
+      "links": [],
+      "year": 2007,
+      "html": "Winawer, J., Witthoft, N., Frank, M. C., Wu, L., Wade, A. R. &amp; Boroditsky, L. (2007), &quot;Russian blues reveal effects of language on color discrimination&quot;, PNAS 104(19), 7780–7785"
+    },
+    "he-2020": {
+      "text": "He, T.-S., Riyanto, Y. E., Tanaka, S. C. & Yamada, K. (2020), \"Pronoun drop and prosocial behavior: experimental evidence from Japan\", Journal of the Economic Science Association 6(1), 13–25",
+      "links": [],
+      "year": 2020,
+      "html": "He, T.-S., Riyanto, Y. E., Tanaka, S. C. &amp; Yamada, K. (2020), &quot;Pronoun drop and prosocial behavior: experimental evidence from Japan&quot;, Journal of the Economic Science Association 6(1), 13–25"
+    },
+    "kwon-2024": {
+      "text": "Kwon, N. & Sturt, P. (2024), \"When social hierarchy matters grammatically: Investigation of the processing of honorifics in Korean\", Cognition 251, 105912",
+      "links": [],
+      "year": 2024,
+      "html": "Kwon, N. &amp; Sturt, P. (2024), &quot;When social hierarchy matters grammatically: Investigation of the processing of honorifics in Korean&quot;, Cognition 251, 105912"
+    },
+    "jeong-2026": {
+      "text": "Jeong, S., Lee, S., Kiaer, J., Jang, J., Brown, L. & Kim, K. (2026), \"An ERP study on the pragmatic processing of Korean honorifics and politeness\", Korean Linguistics 21(2), 193–225",
+      "links": [],
+      "year": 2026,
+      "html": "Jeong, S., Lee, S., Kiaer, J., Jang, J., Brown, L. &amp; Kim, K. (2026), &quot;An ERP study on the pragmatic processing of Korean honorifics and politeness&quot;, Korean Linguistics 21(2), 193–225"
+    },
+    "zhu-2007": {
+      "text": "Zhu, Y., Zhang, L., Fan, J. & Han, S. (2007), \"Neural basis of cultural influence on self-representation\", NeuroImage 34(3), 1310–1316",
+      "links": [],
+      "year": 2007,
+      "html": "Zhu, Y., Zhang, L., Fan, J. &amp; Han, S. (2007), &quot;Neural basis of cultural influence on self-representation&quot;, NeuroImage 34(3), 1310–1316"
+    },
+    "ng-2010": {
+      "text": "Ng, S. H., Han, S., Mao, L. & Lai, J. C. L. (2010), \"Dynamic bicultural brains: fMRI study of their flexible neural representation of self and significant others in response to culture primes\", Asian Journal of Social Psychology 13(2), 83–91",
+      "links": [],
+      "year": 2010,
+      "html": "Ng, S. H., Han, S., Mao, L. &amp; Lai, J. C. L. (2010), &quot;Dynamic bicultural brains: fMRI study of their flexible neural representation of self and significant others in response to culture primes&quot;, Asian Journal of Social Psychology 13(2), 83–91"
+    },
+    "mu-2015": {
+      "text": "Mu, Y., Kitayama, S., Han, S. & Gelfand, M. J. (2015), \"How culture gets embrained: Cultural differences in event-related potentials of social norm violations\", PNAS 112(50), 15348–15353",
+      "links": [],
+      "year": 2015,
+      "html": "Mu, Y., Kitayama, S., Han, S. &amp; Gelfand, M. J. (2015), &quot;How culture gets embrained: Cultural differences in event-related potentials of social norm violations&quot;, PNAS 112(50), 15348–15353"
+    },
+    "hu-2025": {
+      "text": "Hu, Z., Casaponsa, A., Zhang, Y., Jończyk, R., Wu, Y. J., Gao, S. & Thierry, G. (2025), \"Foreign cultural norms are better accepted in the second language\", Annals of the New York Academy of Sciences 1551(1), 257–269",
+      "links": [],
+      "year": 2025,
+      "html": "Hu, Z., Casaponsa, A., Zhang, Y., Jończyk, R., Wu, Y. J., Gao, S. &amp; Thierry, G. (2025), &quot;Foreign cultural norms are better accepted in the second language&quot;, Annals of the New York Academy of Sciences 1551(1), 257–269"
+    },
+    "strang-2014": {
+      "text": "Strang, S., Utikal, V., Fischbacher, U., Weber, B. & Falk, A. (2014), \"Neural correlates of receiving an apology and active forgiveness: an fMRI study\", PLOS ONE 9(2), e87654",
+      "links": [],
+      "year": 2014,
+      "html": "Strang, S., Utikal, V., Fischbacher, U., Weber, B. &amp; Falk, A. (2014), &quot;Neural correlates of receiving an apology and active forgiveness: an fMRI study&quot;, PLOS ONE 9(2), e87654"
+    },
+    "toussaint-2022": {
+      "text": "Toussaint, L. L., Lee, J. A., Hyun, M.-H., Shields, G. S. & Slavich, G. M. (2022), \"Forgiveness, rumination, and depression in the United States and Korea: A cross-cultural mediation study\", Journal of Clinical Psychology 79(1), 143–157",
+      "links": [],
+      "year": 2022,
+      "html": "Toussaint, L. L., Lee, J. A., Hyun, M.-H., Shields, G. S. &amp; Slavich, G. M. (2022), &quot;Forgiveness, rumination, and depression in the United States and Korea: A cross-cultural mediation study&quot;, Journal of Clinical Psychology 79(1), 143–157"
+    },
+    "joo-2019": {
+      "text": "Joo, M., Terzino, K. A., Cross, S. E., Yamaguchi, N. & Ohbuchi, K. (2019), \"How Does Culture Shape Conceptions of Forgiveness? Evidence From Japan and the United States\", Journal of Cross-Cultural Psychology 50(5), 676–702",
+      "links": [],
+      "year": 2019,
+      "html": "Joo, M., Terzino, K. A., Cross, S. E., Yamaguchi, N. &amp; Ohbuchi, K. (2019), &quot;How Does Culture Shape Conceptions of Forgiveness? Evidence From Japan and the United States&quot;, Journal of Cross-Cultural Psychology 50(5), 676–702"
+    },
+    "김기범-2006": {
+      "text": "김기범·임효진 (2006), 「대인관계 용서의 심리적 과정 탐색: 공감과 사과가 용서에 미치는 영향 분석」, 한국심리학회지: 사회 및 성격 20(2), 19–33",
+      "links": [],
+      "year": 2006,
+      "html": "김기범·임효진 (2006), 「대인관계 용서의 심리적 과정 탐색: 공감과 사과가 용서에 미치는 영향 분석」, 한국심리학회지: 사회 및 성격 20(2), 19–33"
+    },
+    "farrer-2002": {
+      "text": "Farrer, C. & Frith, C. D. (2002), \"Experiencing oneself vs another person as being the cause of an action: the neural correlates of the experience of agency\", NeuroImage 15(3), 596–603",
+      "links": [],
+      "year": 2002,
+      "html": "Farrer, C. &amp; Frith, C. D. (2002), &quot;Experiencing oneself vs another person as being the cause of an action: the neural correlates of the experience of agency&quot;, NeuroImage 15(3), 596–603"
+    },
+    "zito-2020": {
+      "text": "Zito, G. A., Wiest, R. & Aybek, S. (2020), \"Neural correlates of sense of agency in motor control: A neuroimaging meta-analysis\", PLOS ONE 15(6), e0234321",
+      "links": [],
+      "year": 2020,
+      "html": "Zito, G. A., Wiest, R. &amp; Aybek, S. (2020), &quot;Neural correlates of sense of agency in motor control: A neuroimaging meta-analysis&quot;, PLOS ONE 15(6), e0234321"
+    },
+    "kestemont-2015": {
+      "text": "Kestemont, J., Ma, N., Baetens, K., Clément, N., Van Overwalle, F. & Vandekerckhove, M. (2015), \"Neural correlates of attributing causes to the self, another person and the situation\", Social Cognitive and Affective Neuroscience 10(1), 114–121",
+      "links": [],
+      "year": 2015,
+      "html": "Kestemont, J., Ma, N., Baetens, K., Clément, N., Van Overwalle, F. &amp; Vandekerckhove, M. (2015), &quot;Neural correlates of attributing causes to the self, another person and the situation&quot;, Social Cognitive and Affective Neuroscience 10(1), 114–121"
+    },
+    "fedorenko-2024": {
+      "text": "Fedorenko, E., Piantadosi, S. T. & Gibson, E. (2024), \"Language is primarily a tool for communication rather than thought\", Nature 630(8017), 575–586",
+      "links": [],
+      "year": 2024,
+      "html": "Fedorenko, E., Piantadosi, S. T. &amp; Gibson, E. (2024), &quot;Language is primarily a tool for communication rather than thought&quot;, Nature 630(8017), 575–586"
+    },
+    "nelson-2001": {
+      "text": "Nelson, G., Hoon, M. A., Chandrashekar, J., Zhang, Y., Ryba, N. J. P., & Zuker, C. S. (2001), \"Mammalian sweet taste receptors\", Cell 106(3), 381–390, {0}",
+      "links": [
+        "https://doi.org/10.1016/S0092-8674(01)00451-2"
+      ],
+      "year": 2001,
+      "html": "Nelson, G., Hoon, M. A., Chandrashekar, J., Zhang, Y., Ryba, N. J. P., &amp; Zuker, C. S. (2001), \"Mammalian sweet taste receptors\", Cell 106(3), 381–390, <a href=\"https://doi.org/10.1016/S0092-8674(01)00451-2\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/S0092-8674(01)00451-2</a>"
+    },
+    "nelson-2002": {
+      "text": "Nelson, G., Chandrashekar, J., Hoon, M. A., Feng, L., Zhao, G., Ryba, N. J. P., & Zuker, C. S. (2002), \"An amino-acid taste receptor\", Nature 416, 199–202, {0}",
+      "links": [
+        "https://doi.org/10.1038/nature726"
+      ],
+      "year": 2002,
+      "html": "Nelson, G., Chandrashekar, J., Hoon, M. A., Feng, L., Zhao, G., Ryba, N. J. P., &amp; Zuker, C. S. (2002), \"An amino-acid taste receptor\", Nature 416, 199–202, <a href=\"https://doi.org/10.1038/nature726\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/nature726</a>"
+    },
+    "li-2002": {
+      "text": "Li, X., Staszewski, L., Xu, H., Durick, K., Zoller, M., & Adler, E. (2002), \"Human receptors for sweet and umami taste\", PNAS 99(7), 4692–4696, {0}",
+      "links": [
+        "https://doi.org/10.1073/pnas.072090199"
+      ],
+      "year": 2002,
+      "html": "Li, X., Staszewski, L., Xu, H., Durick, K., Zoller, M., &amp; Adler, E. (2002), \"Human receptors for sweet and umami taste\", PNAS 99(7), 4692–4696, <a href=\"https://doi.org/10.1073/pnas.072090199\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1073/pnas.072090199</a>"
+    },
+    "zhao-2003": {
+      "text": "Zhao, G. Q., Zhang, Y., Hoon, M. A., Chandrashekar, J., Erlenbach, I., Ryba, N. J. P., & Zuker, C. S. (2003), \"The receptors for mammalian sweet and umami taste\", Cell 115(3), 255–266, {0}",
+      "links": [
+        "https://doi.org/10.1016/S0092-8674(03)00844-4"
+      ],
+      "year": 2003,
+      "html": "Zhao, G. Q., Zhang, Y., Hoon, M. A., Chandrashekar, J., Erlenbach, I., Ryba, N. J. P., &amp; Zuker, C. S. (2003), \"The receptors for mammalian sweet and umami taste\", Cell 115(3), 255–266, <a href=\"https://doi.org/10.1016/S0092-8674(03)00844-4\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/S0092-8674(03)00844-4</a>"
+    },
+    "xu-2004": {
+      "text": "Xu, H., Staszewski, L., Tang, H., Adler, E., Zoller, M., & Li, X. (2004), \"Different functional roles of T1R subunits in the heteromeric taste receptors\", PNAS 101(39), 14258–14263, {0}",
+      "links": [
+        "https://doi.org/10.1073/pnas.0404384101"
+      ],
+      "year": 2004,
+      "html": "Xu, H., Staszewski, L., Tang, H., Adler, E., Zoller, M., &amp; Li, X. (2004), \"Different functional roles of T1R subunits in the heteromeric taste receptors\", PNAS 101(39), 14258–14263, <a href=\"https://doi.org/10.1073/pnas.0404384101\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1073/pnas.0404384101</a>"
+    },
+    "galindo-cuspinera-2006": {
+      "text": "Galindo-Cuspinera, V., & Breslin, P. A. S. (2006), \"Liaison of sweet and savory\", Chemical Senses 31(3), 221",
+      "links": [],
+      "year": 2006,
+      "html": "Galindo-Cuspinera, V., &amp; Breslin, P. A. S. (2006), \"Liaison of sweet and savory\", Chemical Senses 31(3), 221"
+    },
+    "kuhn-2004": {
+      "text": "Kuhn, C., Bufe, B., Winnig, M., Hofmann, T., Frank, O., Behrens, M., Lewtschenko, T., Slack, J. P., Ward, C. D., & Meyerhof, W. (2004), \"Bitter taste receptors for saccharin and acesulfame K\", Journal of Neuroscience 24(45), 10260–10265, {0}",
+      "links": [
+        "https://doi.org/10.1523/JNEUROSCI.1225-04.2004"
+      ],
+      "year": 2004,
+      "html": "Kuhn, C., Bufe, B., Winnig, M., Hofmann, T., Frank, O., Behrens, M., Lewtschenko, T., Slack, J. P., Ward, C. D., &amp; Meyerhof, W. (2004), \"Bitter taste receptors for saccharin and acesulfame K\", Journal of Neuroscience 24(45), 10260–10265, <a href=\"https://doi.org/10.1523/JNEUROSCI.1225-04.2004\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1523/JNEUROSCI.1225-04.2004</a>"
+    },
+    "hellfritsch-2012": {
+      "text": "Hellfritsch, C., Brockhoff, A., Stähler, F., Meyerhof, W., & Hofmann, T. (2012), \"Human psychometric and taste receptor responses to steviol glycosides\", Journal of Agricultural and Food Chemistry 60(27), 6782–6793, {0}",
+      "links": [
+        "https://doi.org/10.1021/jf301297n"
+      ],
+      "year": 2012,
+      "html": "Hellfritsch, C., Brockhoff, A., Stähler, F., Meyerhof, W., &amp; Hofmann, T. (2012), \"Human psychometric and taste receptor responses to steviol glycosides\", Journal of Agricultural and Food Chemistry 60(27), 6782–6793, <a href=\"https://doi.org/10.1021/jf301297n\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1021/jf301297n</a>"
+    },
+    "roudnitzky-2011": {
+      "text": "Roudnitzky, N., Bufe, B., Thalmann, S., Kühn, C., Gunn, H. C., Xing, C. 등 (2011), \"Genomic, genetic and functional dissection of bitter taste responses to artificial sweeteners\", Human Molecular Genetics 20(17), {0}",
+      "links": [
+        "https://doi.org/10.1093/hmg/ddr252"
+      ],
+      "year": 2011,
+      "html": "Roudnitzky, N., Bufe, B., Thalmann, S., Kühn, C., Gunn, H. C., Xing, C. 등 (2011), \"Genomic, genetic and functional dissection of bitter taste responses to artificial sweeteners\", Human Molecular Genetics 20(17), <a href=\"https://doi.org/10.1093/hmg/ddr252\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1093/hmg/ddr252</a>"
+    },
+    "nuemket-2017": {
+      "text": "Nuemket, N., Yasui, N., Kusakabe, Y., Nomura, Y., Atsumi, N. 등 (2017), \"Structural basis for perception of diverse chemical substances by T1r taste receptors\", Nature Communications 8, 15530, {0}",
+      "links": [
+        "https://doi.org/10.1038/ncomms15530"
+      ],
+      "year": 2017,
+      "html": "Nuemket, N., Yasui, N., Kusakabe, Y., Nomura, Y., Atsumi, N. 등 (2017), \"Structural basis for perception of diverse chemical substances by T1r taste receptors\", Nature Communications 8, 15530, <a href=\"https://doi.org/10.1038/ncomms15530\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/ncomms15530</a>"
+    },
+    "watanabe-1990": {
+      "text": "Watanabe, K., Lan, H.-L., Yamaguchi, K., & Konosu, S. (1990), \"Role of extractive components of scallop in its characteristic taste development (Taste-active components of scallop Part II)\", Nippon Shokuhin Kogyo Gakkaishi 37(6), 439–445",
+      "links": [],
+      "year": 1990,
+      "html": "Watanabe, K., Lan, H.-L., Yamaguchi, K., &amp; Konosu, S. (1990), \"Role of extractive components of scallop in its characteristic taste development (Taste-active components of scallop Part II)\", Nippon Shokuhin Kogyo Gakkaishi 37(6), 439–445"
+    },
+    "chen-2021": {
+      "text": "Chen, L., Zeng, W., Rong, Y., & Lou, B. (2021), \"Characterisation of taste-active compositions, umami attributes and aroma compounds in Chinese shrimp\", International Journal of Food Science & Technology 56(12), 6311",
+      "links": [],
+      "year": 2021,
+      "html": "Chen, L., Zeng, W., Rong, Y., &amp; Lou, B. (2021), \"Characterisation of taste-active compositions, umami attributes and aroma compounds in Chinese shrimp\", International Journal of Food Science &amp; Technology 56(12), 6311"
+    },
+    "lugaz-2002": {
+      "text": "Lugaz, O., Pillias, A.-M., & Faurion, A. (2002), \"A new specific ageusia: Some humans cannot taste L-glutamate\", Chemical Senses 27(2), 105–115, {0}",
+      "links": [
+        "https://doi.org/10.1093/chemse/27.2.105"
+      ],
+      "year": 2002,
+      "html": "Lugaz, O., Pillias, A.-M., &amp; Faurion, A. (2002), \"A new specific ageusia: Some humans cannot taste L-glutamate\", Chemical Senses 27(2), 105–115, <a href=\"https://doi.org/10.1093/chemse/27.2.105\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1093/chemse/27.2.105</a>"
+    },
+    "chen-2009": {
+      "text": "Chen, Q.-Y., Alarcon, S., Tharp, A., Ahmed, O. M., Estrella, N. L., Greene, T. A., Rucker, J., & Breslin, P. A. S. (2009), \"Perceptual variation in umami taste and polymorphisms in TAS1R taste receptor genes\", American Journal of Clinical Nutrition 90(3), 770S–779S, {0}",
+      "links": [
+        "https://doi.org/10.3945/ajcn.2009.27462N"
+      ],
+      "year": 2009,
+      "html": "Chen, Q.-Y., Alarcon, S., Tharp, A., Ahmed, O. M., Estrella, N. L., Greene, T. A., Rucker, J., &amp; Breslin, P. A. S. (2009), \"Perceptual variation in umami taste and polymorphisms in TAS1R taste receptor genes\", American Journal of Clinical Nutrition 90(3), 770S–779S, <a href=\"https://doi.org/10.3945/ajcn.2009.27462N\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3945/ajcn.2009.27462N</a>"
+    },
+    "kim-2003": {
+      "text": "Kim, U.-K., Jorgenson, E., Coon, H., Leppert, M., Risch, N., & Drayna, D. (2003), \"Positional cloning of the human quantitative trait locus underlying taste sensitivity to phenylthiocarbamide\", Science 299(5610), 1221–1225, {0}",
+      "links": [
+        "https://doi.org/10.1126/science.1080190"
+      ],
+      "year": 2003,
+      "html": "Kim, U.-K., Jorgenson, E., Coon, H., Leppert, M., Risch, N., &amp; Drayna, D. (2003), \"Positional cloning of the human quantitative trait locus underlying taste sensitivity to phenylthiocarbamide\", Science 299(5610), 1221–1225, <a href=\"https://doi.org/10.1126/science.1080190\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1126/science.1080190</a>"
+    },
+    "prinster-2017": {
+      "text": "Prinster, A., Cantone, E., Verlezza, V., Magliulo, M., Sarnelli, G. 등 (2017), \"Cortical representation of different taste modalities on the gustatory cortex: A pilot study\", PLOS ONE 12(12), e0190164, {0}",
+      "links": [
+        "https://doi.org/10.1371/journal.pone.0190164"
+      ],
+      "year": 2017,
+      "html": "Prinster, A., Cantone, E., Verlezza, V., Magliulo, M., Sarnelli, G. 등 (2017), \"Cortical representation of different taste modalities on the gustatory cortex: A pilot study\", PLOS ONE 12(12), e0190164, <a href=\"https://doi.org/10.1371/journal.pone.0190164\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1371/journal.pone.0190164</a>"
+    },
+    "zhang-2021": {
+      "text": "Zhang, D., Wang, X., Wang, Y., Nguchu, B. A., Jiang, Z., Shi, C. 등 (2021), \"Overlapping representation of basic tastes in the human gustatory cortex\", bioRxiv 프리프린트, {0}",
+      "links": [
+        "https://doi.org/10.1101/2021.10.31.466657"
+      ],
+      "year": 2021,
+      "html": "Zhang, D., Wang, X., Wang, Y., Nguchu, B. A., Jiang, Z., Shi, C. 등 (2021), \"Overlapping representation of basic tastes in the human gustatory cortex\", bioRxiv 프리프린트, <a href=\"https://doi.org/10.1101/2021.10.31.466657\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1101/2021.10.31.466657</a>"
+    },
+    "formaker-2004": {
+      "text": "Formaker, B. K. 등 (2004), \"Responses of the rat chorda tympani nerve to glutamate-sucrose mixtures\", Chemical Senses 29(6), {0}",
+      "links": [
+        "https://doi.org/10.1093/chemse/bjh049"
+      ],
+      "year": 2004,
+      "html": "Formaker, B. K. 등 (2004), \"Responses of the rat chorda tympani nerve to glutamate-sucrose mixtures\", Chemical Senses 29(6), <a href=\"https://doi.org/10.1093/chemse/bjh049\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1093/chemse/bjh049</a>"
+    },
+    "omahony-1986": {
+      "text": "O'Mahony, M., & Ishii, R. (1986), \"A comparison of English and Japanese taste languages: Taste descriptive methodology, codability and the umami taste\", British Journal of Psychology 77(2), {0}",
+      "links": [
+        "https://doi.org/10.1111/j.2044-8295.1986.tb01991.x"
+      ],
+      "year": 1986,
+      "html": "O'Mahony, M., &amp; Ishii, R. (1986), \"A comparison of English and Japanese taste languages: Taste descriptive methodology, codability and the umami taste\", British Journal of Psychology 77(2), <a href=\"https://doi.org/10.1111/j.2044-8295.1986.tb01991.x\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/j.2044-8295.1986.tb01991.x</a>"
+    },
+    "cecchini-2019": {
+      "text": "Cecchini, M. P., Knaapila, A., Hoffmann, E., Boschi, F., Hummel, T., & Iannilli, E. (2019), \"A cross-cultural survey of umami familiarity in European countries\", Food Quality and Preference 74, 172–178, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.foodqual.2019.01.017"
+      ],
+      "year": 2019,
+      "html": "Cecchini, M. P., Knaapila, A., Hoffmann, E., Boschi, F., Hummel, T., &amp; Iannilli, E. (2019), \"A cross-cultural survey of umami familiarity in European countries\", Food Quality and Preference 74, 172–178, <a href=\"https://doi.org/10.1016/j.foodqual.2019.01.017\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.foodqual.2019.01.017</a>"
+    },
+    "osawa-2014": {
+      "text": "Osawa, Y., & Ellen, R. F. (2014), \"The cultural cognition of taste term conflation\", The Senses and Society 9(1), {0}",
+      "links": [
+        "https://doi.org/10.2752/174589314X13834112761083"
+      ],
+      "year": 2014,
+      "html": "Osawa, Y., &amp; Ellen, R. F. (2014), \"The cultural cognition of taste term conflation\", The Senses and Society 9(1), <a href=\"https://doi.org/10.2752/174589314X13834112761083\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.2752/174589314X13834112761083</a>"
+    },
+    "홍혜경-1990": {
+      "text": "홍혜경·이현덕·이철호 (1990), 「MSG의 맛 표현 용어와 다른 기본 맛과의 상호작용」, 한국식품문화학회지 5(4), 425",
+      "links": [],
+      "year": 1990,
+      "html": "홍혜경·이현덕·이철호 (1990), 「MSG의 맛 표현 용어와 다른 기본 맛과의 상호작용」, 한국식품문화학회지 5(4), 425"
+    },
+    "mueller-2011": {
+      "text": "Mueller, C. A., Pintscher, K., & Renner, B. (2011), \"Clinical test of gustatory function including umami taste\", Annals of Otology, Rhinology & Laryngology 120(6), {0}",
+      "links": [
+        "https://doi.org/10.1177/000348941112000602"
+      ],
+      "year": 2011,
+      "html": "Mueller, C. A., Pintscher, K., &amp; Renner, B. (2011), \"Clinical test of gustatory function including umami taste\", Annals of Otology, Rhinology &amp; Laryngology 120(6), <a href=\"https://doi.org/10.1177/000348941112000602\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/000348941112000602</a>"
+    },
+    "yasumatsu-2015": {
+      "text": "Yasumatsu, K., Manabe, T., Yoshida, R., Iwatsuki, K., Uneyama, H. 등 (2015), \"Involvement of multiple taste receptors in umami taste: analysis of gustatory nerve responses in metabotropic glutamate receptor 4 knockout mice\", Journal of Physiology 593(4)",
+      "links": [],
+      "year": 2015,
+      "html": "Yasumatsu, K., Manabe, T., Yoshida, R., Iwatsuki, K., Uneyama, H. 등 (2015), \"Involvement of multiple taste receptors in umami taste: analysis of gustatory nerve responses in metabotropic glutamate receptor 4 knockout mice\", Journal of Physiology 593(4)"
+    },
+    "treesukosol-2011": {
+      "text": "Treesukosol, Y., Smith, K. R., & Spector, A. C. (2011), \"The functional role of the T1R family of receptors in sweet taste and feeding\", Physiology & Behavior 105(1), 14–26",
+      "links": [],
+      "year": 2011,
+      "html": "Treesukosol, Y., Smith, K. R., &amp; Spector, A. C. (2011), \"The functional role of the T1R family of receptors in sweet taste and feeding\", Physiology &amp; Behavior 105(1), 14–26"
+    },
+    "araujo-2003": {
+      "text": "de Araujo, I. E. T., Kringelbach, M. L., Rolls, E. T., & Hobden, P. (2003), \"Representation of umami taste in the human brain\", Journal of Neurophysiology 90(1), 313–319, {0}",
+      "links": [
+        "https://doi.org/10.1152/jn.00669.2002"
+      ],
+      "year": 2003,
+      "html": "de Araujo, I. E. T., Kringelbach, M. L., Rolls, E. T., &amp; Hobden, P. (2003), \"Representation of umami taste in the human brain\", Journal of Neurophysiology 90(1), 313–319, <a href=\"https://doi.org/10.1152/jn.00669.2002\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1152/jn.00669.2002</a>"
+    },
+    "mccabe-2007": {
+      "text": "McCabe, C., & Rolls, E. T. (2007), \"Umami: a delicious flavor formed by convergence of taste and olfactory pathways in the human brain\", European Journal of Neuroscience 25(6), 1855–1864, {0}",
+      "links": [
+        "https://doi.org/10.1111/j.1460-9568.2007.05445.x"
+      ],
+      "year": 2007,
+      "html": "McCabe, C., &amp; Rolls, E. T. (2007), \"Umami: a delicious flavor formed by convergence of taste and olfactory pathways in the human brain\", European Journal of Neuroscience 25(6), 1855–1864, <a href=\"https://doi.org/10.1111/j.1460-9568.2007.05445.x\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/j.1460-9568.2007.05445.x</a>"
+    },
+    "rolls-2009": {
+      "text": "Rolls, E. T. (2009), \"Functional neuroimaging of umami taste: what makes umami pleasant?\", American Journal of Clinical Nutrition 90(3), 804S–813S, {0}",
+      "links": [
+        "https://doi.org/10.3945/ajcn.2009.27462C"
+      ],
+      "year": 2009,
+      "html": "Rolls, E. T. (2009), \"Functional neuroimaging of umami taste: what makes umami pleasant?\", American Journal of Clinical Nutrition 90(3), 804S–813S, <a href=\"https://doi.org/10.3945/ajcn.2009.27462C\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3945/ajcn.2009.27462C</a>"
+    },
+    "diepeveen-2022": {
+      "text": "Diepeveen, J., Moerdijk-Poortvliet, T. C. W., & van der Leij, F. R. (2022), \"Molecular insights into human taste perception and umami tastants: A review\", Journal of Food Science 87(4)",
+      "links": [],
+      "year": 2022,
+      "html": "Diepeveen, J., Moerdijk-Poortvliet, T. C. W., &amp; van der Leij, F. R. (2022), \"Molecular insights into human taste perception and umami tastants: A review\", Journal of Food Science 87(4)"
+    },
+    "yasuura-2015": {
+      "text": "Yasuura, M., & Toko, K. (2015), \"Review of development of sweetness sensor\", IEEJ Transactions on Sensors and Micromachines 135(2), 51, {0}",
+      "links": [
+        "https://doi.org/10.1541/ieejsmas.135.51"
+      ],
+      "year": 2015,
+      "html": "Yasuura, M., &amp; Toko, K. (2015), \"Review of development of sweetness sensor\", IEEJ Transactions on Sensors and Micromachines 135(2), 51, <a href=\"https://doi.org/10.1541/ieejsmas.135.51\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1541/ieejsmas.135.51</a>"
+    },
+    "song-2014": {
+      "text": "Song, H. S., Jin, H. J., Ahn, S. R., Kim, D., Lee, S. H., Kim, U. K., Simons, C. T., Hong, S., & Park, T. H. (2014), \"Bioelectronic tongue using heterodimeric human taste receptor for the discrimination of sweeteners with human-like performance\", ACS Nano 8(10), 9781–9789, {0}",
+      "links": [
+        "https://doi.org/10.1021/nn502926x"
+      ],
+      "year": 2014,
+      "html": "Song, H. S., Jin, H. J., Ahn, S. R., Kim, D., Lee, S. H., Kim, U. K., Simons, C. T., Hong, S., &amp; Park, T. H. (2014), \"Bioelectronic tongue using heterodimeric human taste receptor for the discrimination of sweeteners with human-like performance\", ACS Nano 8(10), 9781–9789, <a href=\"https://doi.org/10.1021/nn502926x\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1021/nn502926x</a>"
+    },
+    "ahn-2016": {
+      "text": "Ahn, S. R., An, J. H., Song, H. S., Park, J. W., Lee, S. H., Kim, J. H. 등 (2016), \"Duplex bioelectronic tongue for sensing umami and sweet tastes based on human taste receptor nanovesicles\", ACS Nano 10, {0}",
+      "links": [
+        "https://doi.org/10.1021/acsnano.6b02547"
+      ],
+      "year": 2016,
+      "html": "Ahn, S. R., An, J. H., Song, H. S., Park, J. W., Lee, S. H., Kim, J. H. 등 (2016), \"Duplex bioelectronic tongue for sensing umami and sweet tastes based on human taste receptor nanovesicles\", ACS Nano 10, <a href=\"https://doi.org/10.1021/acsnano.6b02547\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1021/acsnano.6b02547</a>"
+    },
+    "jeong-2022": {
+      "text": "Jeong, J.-Y., Cha, Y. K., Ahn, S. R., Shin, J., Choi, Y., Park, T. H., & Hong, S. (2022), \"Ultrasensitive bioelectronic tongue based on the Venus flytrap domain of a human sweet taste receptor\", ACS Applied Materials & Interfaces 14(2), 2478–2487, {0}",
+      "links": [
+        "https://doi.org/10.1021/acsami.1c17349"
+      ],
+      "year": 2022,
+      "html": "Jeong, J.-Y., Cha, Y. K., Ahn, S. R., Shin, J., Choi, Y., Park, T. H., &amp; Hong, S. (2022), \"Ultrasensitive bioelectronic tongue based on the Venus flytrap domain of a human sweet taste receptor\", ACS Applied Materials &amp; Interfaces 14(2), 2478–2487, <a href=\"https://doi.org/10.1021/acsami.1c17349\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1021/acsami.1c17349</a>"
+    },
+    "ranasinghe-2016": {
+      "text": "Ranasinghe, N., & Do, E. Y.-L. (2016), \"Virtual sweet: Simulating sweet sensation using thermal stimulation on the tip of the tongue\", Adjunct Proceedings of the 29th ACM Symposium on User Interface Software and Technology, 127–128, {0}",
+      "links": [
+        "https://doi.org/10.1145/2984751.2985729"
+      ],
+      "year": 2016,
+      "html": "Ranasinghe, N., &amp; Do, E. Y.-L. (2016), \"Virtual sweet: Simulating sweet sensation using thermal stimulation on the tip of the tongue\", Adjunct Proceedings of the 29th ACM Symposium on User Interface Software and Technology, 127–128, <a href=\"https://doi.org/10.1145/2984751.2985729\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1145/2984751.2985729</a>"
+    },
+    "karunanayaka-2018": {
+      "text": "Karunanayaka, K. T., Johari, N., Hariri, S., Camelia, H., Bielawski, K. S., & Cheok, A. D. (2018), \"New thermal taste actuation technology for future multisensory virtual reality and internet\", IEEE Transactions on Visualization and Computer Graphics 24(4), {0}",
+      "links": [
+        "https://doi.org/10.1109/TVCG.2018.2794073"
+      ],
+      "year": 2018,
+      "html": "Karunanayaka, K. T., Johari, N., Hariri, S., Camelia, H., Bielawski, K. S., &amp; Cheok, A. D. (2018), \"New thermal taste actuation technology for future multisensory virtual reality and internet\", IEEE Transactions on Visualization and Computer Graphics 24(4), <a href=\"https://doi.org/10.1109/TVCG.2018.2794073\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1109/TVCG.2018.2794073</a>"
+    },
+    "talavera-2005": {
+      "text": "Talavera, K., Yasumatsu, K., Voets, T., Droogmans, G., Shigemura, N., Ninomiya, Y., Margolskee, R. F., & Nilius, B. (2005), \"Heat activation of TRPM5 underlies thermal sensitivity of sweet taste\", Nature 438, 1022–1025, {0}",
+      "links": [
+        "https://doi.org/10.1038/nature04248"
+      ],
+      "year": 2005,
+      "html": "Talavera, K., Yasumatsu, K., Voets, T., Droogmans, G., Shigemura, N., Ninomiya, Y., Margolskee, R. F., &amp; Nilius, B. (2005), \"Heat activation of TRPM5 underlies thermal sensitivity of sweet taste\", Nature 438, 1022–1025, <a href=\"https://doi.org/10.1038/nature04248\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/nature04248</a>"
+    },
+    "zhang-2019": {
+      "text": "Zhang, L., Wang, X., Huang, G.-B., Liu, T., & Tan, X. (2019), \"Taste recognition in E-tongue using local discriminant preservation projection\", IEEE Transactions on Cybernetics 49(3), 947–960, {0}",
+      "links": [
+        "https://doi.org/10.1109/TCYB.2018.2789889"
+      ],
+      "year": 2019,
+      "html": "Zhang, L., Wang, X., Huang, G.-B., Liu, T., &amp; Tan, X. (2019), \"Taste recognition in E-tongue using local discriminant preservation projection\", IEEE Transactions on Cybernetics 49(3), 947–960, <a href=\"https://doi.org/10.1109/TCYB.2018.2789889\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1109/TCYB.2018.2789889</a>"
+    },
+    "sun-2025": {
+      "text": "Sun, Y., Zhang, S., Bao, T., Jiang, Z., Huang, W., Xu, X. 등 (2025), \"Comprehensive new insights into sweet taste transmission mechanisms and detection methods\", Foods 14(13), 2397, {0}",
+      "links": [
+        "https://doi.org/10.3390/foods14132397"
+      ],
+      "year": 2025,
+      "html": "Sun, Y., Zhang, S., Bao, T., Jiang, Z., Huang, W., Xu, X. 등 (2025), \"Comprehensive new insights into sweet taste transmission mechanisms and detection methods\", Foods 14(13), 2397, <a href=\"https://doi.org/10.3390/foods14132397\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3390/foods14132397</a>"
+    },
+    "steger-2006": {
+      "text": "Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006), \"The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life\", Journal of Counseling Psychology 53(1), 80–93, {0}",
+      "links": [
+        "https://doi.org/10.1037/0022-0167.53.1.80"
+      ],
+      "year": 2006,
+      "html": "Steger, M. F., Frazier, P., Oishi, S., &amp; Kaler, M. (2006), \"The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life\", Journal of Counseling Psychology 53(1), 80–93, <a href=\"https://doi.org/10.1037/0022-0167.53.1.80\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/0022-0167.53.1.80</a>"
+    },
+    "steger-2008": {
+      "text": "Steger, M. F., Kashdan, T. B., Sullivan, B. A., & Lorentz, D. (2008), \"Understanding the search for meaning in life: Personality, cognitive style, and the dynamic between seeking and experiencing meaning\", Journal of Personality 76(2), 199–228, {0}",
+      "links": [
+        "https://pubmed.ncbi.nlm.nih.gov/18331281/"
+      ],
+      "year": 2008,
+      "html": "Steger, M. F., Kashdan, T. B., Sullivan, B. A., &amp; Lorentz, D. (2008), \"Understanding the search for meaning in life: Personality, cognitive style, and the dynamic between seeking and experiencing meaning\", Journal of Personality 76(2), 199–228, <a href=\"https://pubmed.ncbi.nlm.nih.gov/18331281/\" target=\"_blank\" rel=\"noopener\">https://pubmed.ncbi.nlm.nih.gov/18331281/</a>"
+    },
+    "li-2021": {
+      "text": "Li, J.-B., Dou, K., & Liang, Y. (2021), \"The relationship between presence of meaning, search for meaning, and subjective well-being: A three-level meta-analysis based on the Meaning in Life Questionnaire\", Journal of Happiness Studies 22(1), 467–489, {0}",
+      "links": [
+        "https://doi.org/10.1007/s10902-020-00230-y"
+      ],
+      "year": 2021,
+      "html": "Li, J.-B., Dou, K., &amp; Liang, Y. (2021), \"The relationship between presence of meaning, search for meaning, and subjective well-being: A three-level meta-analysis based on the Meaning in Life Questionnaire\", Journal of Happiness Studies 22(1), 467–489, <a href=\"https://doi.org/10.1007/s10902-020-00230-y\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/s10902-020-00230-y</a>"
+    },
+    "camkiran-2018": {
+      "text": "Camkiran, S. (2018), \"An Investigation of the Relationship Between Self-Transcendence, Meaning in Life, and Life Satisfaction: A Cross-Sectional Study\", 석사학위논문, Utrecht University, {0}",
+      "links": [
+        "https://studenttheses.uu.nl/handle/20.500.12932/30072"
+      ],
+      "year": 2018,
+      "html": "Camkiran, S. (2018), \"An Investigation of the Relationship Between Self-Transcendence, Meaning in Life, and Life Satisfaction: A Cross-Sectional Study\", 석사학위논문, Utrecht University, <a href=\"https://studenttheses.uu.nl/handle/20.500.12932/30072\" target=\"_blank\" rel=\"noopener\">https://studenttheses.uu.nl/handle/20.500.12932/30072</a>"
+    },
+    "abu-raiya-2021": {
+      "text": "Abu-Raiya, H., Sasson, T., & Russo-Netzer, P. (2021), \"Presence of meaning, search for meaning, religiousness, satisfaction with life and depressive symptoms among a diverse Israeli sample\", International Journal of Psychology 56(2), 276–285, {0}",
+      "links": [
+        "https://doi.org/10.1002/ijop.12709"
+      ],
+      "year": 2021,
+      "html": "Abu-Raiya, H., Sasson, T., &amp; Russo-Netzer, P. (2021), \"Presence of meaning, search for meaning, religiousness, satisfaction with life and depressive symptoms among a diverse Israeli sample\", International Journal of Psychology 56(2), 276–285, <a href=\"https://doi.org/10.1002/ijop.12709\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1002/ijop.12709</a>"
+    },
+    "kozerska-2025": {
+      "text": "Kozerska, A. (2025), \"The presence and search for meaning in life in late adulthood. The meaning of cosmic gerotranscendence\", Aging & Mental Health 29(8), 2029–2036, {0}",
+      "links": [
+        "https://doi.org/10.1080/13607863.2025.2514060"
+      ],
+      "year": 2025,
+      "html": "Kozerska, A. (2025), \"The presence and search for meaning in life in late adulthood. The meaning of cosmic gerotranscendence\", Aging &amp; Mental Health 29(8), 2029–2036, <a href=\"https://doi.org/10.1080/13607863.2025.2514060\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1080/13607863.2025.2514060</a>"
+    },
+    "waytz-2015": {
+      "text": "Waytz, A., Hershfield, H. E., & Tamir, D. I. (2015), \"Mental simulation and meaning in life\", Journal of Personality and Social Psychology 108(2), 336–355, {0}",
+      "links": [
+        "https://doi.org/10.1037/a0038322"
+      ],
+      "year": 2015,
+      "html": "Waytz, A., Hershfield, H. E., &amp; Tamir, D. I. (2015), \"Mental simulation and meaning in life\", Journal of Personality and Social Psychology 108(2), 336–355, <a href=\"https://doi.org/10.1037/a0038322\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/a0038322</a>"
+    },
+    "mwilambwe-tshilobo-2019": {
+      "text": "Mwilambwe-Tshilobo, L., Ge, T., Chong, M., Ferguson, M. A., & Misic, B. (2019), \"Loneliness and meaning in life are reflected in the intrinsic network architecture of the brain\", Social Cognitive and Affective Neuroscience 14(4), 423–438, {0}",
+      "links": [
+        "https://academic.oup.com/scan/article/14/4/423/5423022"
+      ],
+      "year": 2019,
+      "html": "Mwilambwe-Tshilobo, L., Ge, T., Chong, M., Ferguson, M. A., &amp; Misic, B. (2019), \"Loneliness and meaning in life are reflected in the intrinsic network architecture of the brain\", Social Cognitive and Affective Neuroscience 14(4), 423–438, <a href=\"https://academic.oup.com/scan/article/14/4/423/5423022\" target=\"_blank\" rel=\"noopener\">https://academic.oup.com/scan/article/14/4/423/5423022</a>"
+    },
+    "cloninger-1993": {
+      "text": "Cloninger, C. R., Svrakic, D. M., & Przybeck, T. R. (1993), \"A psychobiological model of temperament and character\", Archives of General Psychiatry 50(12), 975–990, {0}",
+      "links": [
+        "https://medfam.fmposgrado.unam.mx/wp-content/uploads/2021/06/a_psychobiological_model_of_temperament_and_character_1993.pdf"
+      ],
+      "year": 1993,
+      "html": "Cloninger, C. R., Svrakic, D. M., &amp; Przybeck, T. R. (1993), \"A psychobiological model of temperament and character\", Archives of General Psychiatry 50(12), 975–990, <a href=\"https://medfam.fmposgrado.unam.mx/wp-content/uploads/2021/06/a_psychobiological_model_of_temperament_and_character_1993.pdf\" target=\"_blank\" rel=\"noopener\">https://medfam.fmposgrado.unam.mx/wp-content/uploads/2021/06/a_psychobiological_model_of_temperament_and_character_1993.pdf</a>"
+    },
+    "saarinen-2022": {
+      "text": "Saarinen, A. 등 (2022), \"Magical thinking in individuals with high polygenic risk for schizophrenia but no non-affective psychoses\", Molecular Psychiatry, {0}",
+      "links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9708578/"
+      ],
+      "year": 2022,
+      "html": "Saarinen, A. 등 (2022), \"Magical thinking in individuals with high polygenic risk for schizophrenia but no non-affective psychoses\", Molecular Psychiatry, <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9708578/\" target=\"_blank\" rel=\"noopener\">https://pmc.ncbi.nlm.nih.gov/articles/PMC9708578/</a>"
+    },
+    "steen-2023": {
+      "text": "Steen, A., Braam, A., Berghuis, H., & Glas, G. (2023), \"Meaning in life in personality disorder: An empirical approach considering self-direction, self-transcendence and spiritual/religious worldviews\", Journal of Spirituality in Mental Health 25(3), 202–217, {0}",
+      "links": [
+        "https://doi.org/10.1080/19349637.2023.2199172"
+      ],
+      "year": 2023,
+      "html": "Steen, A., Braam, A., Berghuis, H., &amp; Glas, G. (2023), \"Meaning in life in personality disorder: An empirical approach considering self-direction, self-transcendence and spiritual/religious worldviews\", Journal of Spirituality in Mental Health 25(3), 202–217, <a href=\"https://doi.org/10.1080/19349637.2023.2199172\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1080/19349637.2023.2199172</a>"
+    },
+    "kzlrmak-2015": {
+      "text": "Kızılırmak, Ö. (2015), \"The Investigation of Meaning in Life of The Young Adults According to Spirituality and Personality Traits\", 석사학위논문, Gazi University, {0}",
+      "links": [
+        "https://avesis.gazi.edu.tr/yonetilen-tez/df238926-5da3-4ae9-a112-f85b608132c4/genc-yetiskinlerde-yasamda-anlamin-maneviyat-ve-kisilik-ozellikleri-acisindan-incelenmesi"
+      ],
+      "year": 2015,
+      "html": "Kızılırmak, Ö. (2015), \"The Investigation of Meaning in Life of The Young Adults According to Spirituality and Personality Traits\", 석사학위논문, Gazi University, <a href=\"https://avesis.gazi.edu.tr/yonetilen-tez/df238926-5da3-4ae9-a112-f85b608132c4/genc-yetiskinlerde-yasamda-anlamin-maneviyat-ve-kisilik-ozellikleri-acisindan-incelenmesi\" target=\"_blank\" rel=\"noopener\">https://avesis.gazi.edu.tr/yonetilen-tez/df238926-5da3-4ae9-a112-f85b608132c4/genc-yetiskinlerde-yasamda-anlamin-maneviyat-ve-kisilik-ozellikleri-acisindan-incelenmesi</a>"
+    },
+    "cloninger-2011": {
+      "text": "Cloninger, C. R., & Zohar, A. H. (2011), \"Personality and the perception of health and happiness\", Journal of Affective Disorders 128(1–2), 24–32, {0}",
+      "links": [
+        "https://www.ruppin.ac.il/media/wcipiykk/%D7%9E%D7%90%D7%9E%D7%A8-5.pdf"
+      ],
+      "year": 2011,
+      "html": "Cloninger, C. R., &amp; Zohar, A. H. (2011), \"Personality and the perception of health and happiness\", Journal of Affective Disorders 128(1–2), 24–32, <a href=\"https://www.ruppin.ac.il/media/wcipiykk/%D7%9E%D7%90%D7%9E%D7%A8-5.pdf\" target=\"_blank\" rel=\"noopener\">https://www.ruppin.ac.il/media/wcipiykk/%D7%9E%D7%90%D7%9E%D7%A8-5.pdf</a>"
+    },
+    "macdonald-2002": {
+      "text": "MacDonald, D. A., & Holland, D. (2002), \"Examination of the psychometric properties of the temperament and character inventory self-transcendence dimension\", Personality and Individual Differences 32(6), 1013–1027, {0}",
+      "links": [
+        "https://doi.org/10.1016/S0191-8869(01)00107-6"
+      ],
+      "year": 2002,
+      "html": "MacDonald, D. A., &amp; Holland, D. (2002), \"Examination of the psychometric properties of the temperament and character inventory self-transcendence dimension\", Personality and Individual Differences 32(6), 1013–1027, <a href=\"https://doi.org/10.1016/S0191-8869(01)00107-6\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/S0191-8869(01)00107-6</a>"
+    },
+    "sugiura-2022": {
+      "text": "Sugiura, M. (2022), \"Adaptability, supernaturalness, and the neurocognitive basis of the self-transcendence trait\", Frontiers in Behavioral Neuroscience 16, 943809, {0}",
+      "links": [
+        "https://doi.org/10.3389/fnbeh.2022.943809"
+      ],
+      "year": 2022,
+      "html": "Sugiura, M. (2022), \"Adaptability, supernaturalness, and the neurocognitive basis of the self-transcendence trait\", Frontiers in Behavioral Neuroscience 16, 943809, <a href=\"https://doi.org/10.3389/fnbeh.2022.943809\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3389/fnbeh.2022.943809</a>"
+    },
+    "koutsoumpis-2020": {
+      "text": "Koutsoumpis, A. (2020), \"The relation between paranormal beliefs and psychological traits: The case of Astrology — Brief report\", PsyArXiv 프리프린트, {0}",
+      "links": [
+        "https://doi.org/10.31234/osf.io/xn7wd"
+      ],
+      "year": 2020,
+      "html": "Koutsoumpis, A. (2020), \"The relation between paranormal beliefs and psychological traits: The case of Astrology — Brief report\", PsyArXiv 프리프린트, <a href=\"https://doi.org/10.31234/osf.io/xn7wd\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.31234/osf.io/xn7wd</a>"
+    },
+    "groth-marnat-1998": {
+      "text": "Groth-Marnat, G., & Pegden, J. A. (1998), \"Personality correlates of paranormal belief: Locus of control and sensation seeking\", Social Behavior and Personality 26(3), 291–296, {0}",
+      "links": [
+        "https://doi.org/10.2224/sbp.1998.26.3.291"
+      ],
+      "year": 1998,
+      "html": "Groth-Marnat, G., &amp; Pegden, J. A. (1998), \"Personality correlates of paranormal belief: Locus of control and sensation seeking\", Social Behavior and Personality 26(3), 291–296, <a href=\"https://doi.org/10.2224/sbp.1998.26.3.291\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.2224/sbp.1998.26.3.291</a>"
+    },
+    "박은경-2008": {
+      "text": "박은경 (2008), 「점복(占卜)에 대한 태도 척도 개발과 점복에 대한 태도에 따른 심리적 특성」, 석사학위논문, 성신여자대학교, {0}",
+      "links": [
+        "https://repository.sungshin.ac.kr/handle/2025.oak/5873"
+      ],
+      "year": 2008,
+      "html": "박은경 (2008), 「점복(占卜)에 대한 태도 척도 개발과 점복에 대한 태도에 따른 심리적 특성」, 석사학위논문, 성신여자대학교, <a href=\"https://repository.sungshin.ac.kr/handle/2025.oak/5873\" target=\"_blank\" rel=\"noopener\">https://repository.sungshin.ac.kr/handle/2025.oak/5873</a>"
+    },
+    "김철민-2002": {
+      "text": "김철민 (2002), 「운명 소비행동에 대한 탐색적 연구: 운명관의 내용과 구조를 중심으로」, 한국심리학회지: 소비자·광고 3(2), 75–89, {0}",
+      "links": [
+        "https://www.accesson.kr/kscap/assets/pdf/15017/journal-3-2-75.pdf"
+      ],
+      "year": 2002,
+      "html": "김철민 (2002), 「운명 소비행동에 대한 탐색적 연구: 운명관의 내용과 구조를 중심으로」, 한국심리학회지: 소비자·광고 3(2), 75–89, <a href=\"https://www.accesson.kr/kscap/assets/pdf/15017/journal-3-2-75.pdf\" target=\"_blank\" rel=\"noopener\">https://www.accesson.kr/kscap/assets/pdf/15017/journal-3-2-75.pdf</a>"
+    },
+    "김지영-2005": {
+      "text": "김지영·김기범 (2005), 「한국인의 자기신세 조망양식으로서 팔자(八字)의 이야기 분석과 통제신념과의 관계 분석」, 한국심리학회지: 문화 및 사회문제 11(1), 85–108, {0}",
+      "links": [
+        "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001135660"
+      ],
+      "year": 2005,
+      "html": "김지영·김기범 (2005), 「한국인의 자기신세 조망양식으로서 팔자(八字)의 이야기 분석과 통제신념과의 관계 분석」, 한국심리학회지: 문화 및 사회문제 11(1), 85–108, <a href=\"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001135660\" target=\"_blank\" rel=\"noopener\">https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001135660</a>"
+    },
+    "sandmann-2015": {
+      "text": "Sandmann, T. (2015), \"Intuition, Kontrolle und der Glaube an die Astrologie\", Zeitschrift für Anomalistik 15(3), 281–302, {0}",
+      "links": [
+        "https://www.anomalistik.de/images/pdf/zfa/zfa2015_3_281_sandmann.pdf"
+      ],
+      "year": 2015,
+      "html": "Sandmann, T. (2015), \"Intuition, Kontrolle und der Glaube an die Astrologie\", Zeitschrift für Anomalistik 15(3), 281–302, <a href=\"https://www.anomalistik.de/images/pdf/zfa/zfa2015_3_281_sandmann.pdf\" target=\"_blank\" rel=\"noopener\">https://www.anomalistik.de/images/pdf/zfa/zfa2015_3_281_sandmann.pdf</a>"
+    },
+    "lindeman-2018": {
+      "text": "Lindeman, M., & Pennycook, G. (2018), \"Towards understanding intuition and reason in paranormal beliefs\", 원문 PDF, {0}",
+      "links": [
+        "https://helda.helsinki.fi/server/api/core/bitstreams/e28930c0-e8ab-4700-abdd-cad5139b97fc/content"
+      ],
+      "year": 2018,
+      "html": "Lindeman, M., &amp; Pennycook, G. (2018), \"Towards understanding intuition and reason in paranormal beliefs\", 원문 PDF, <a href=\"https://helda.helsinki.fi/server/api/core/bitstreams/e28930c0-e8ab-4700-abdd-cad5139b97fc/content\" target=\"_blank\" rel=\"noopener\">https://helda.helsinki.fi/server/api/core/bitstreams/e28930c0-e8ab-4700-abdd-cad5139b97fc/content</a>"
+    },
+    "kay-2009": {
+      "text": "Kay, A. C., Whitson, J. A., Gaucher, D., & Galinsky, A. D. (2009), \"Compensatory control: Achieving order through the mind, our institutions, and the heavens\", Current Directions in Psychological Science 18(5), 264–268, {0}",
+      "links": [
+        "https://doi.org/10.1111/j.1467-8721.2009.01649.x"
+      ],
+      "year": 2009,
+      "html": "Kay, A. C., Whitson, J. A., Gaucher, D., &amp; Galinsky, A. D. (2009), \"Compensatory control: Achieving order through the mind, our institutions, and the heavens\", Current Directions in Psychological Science 18(5), 264–268, <a href=\"https://doi.org/10.1111/j.1467-8721.2009.01649.x\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/j.1467-8721.2009.01649.x</a>"
+    },
+    "whitson-2008": {
+      "text": "Whitson, J. A., & Galinsky, A. D. (2008), \"Lacking control increases illusory pattern perception\", Science 322(5898), 115–117, {0}",
+      "links": [
+        "https://doi.org/10.1126/science.1159845"
+      ],
+      "year": 2008,
+      "html": "Whitson, J. A., &amp; Galinsky, A. D. (2008), \"Lacking control increases illusory pattern perception\", Science 322(5898), 115–117, <a href=\"https://doi.org/10.1126/science.1159845\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1126/science.1159845</a>"
+    },
+    "kay-2008": {
+      "text": "Kay, A. C., Gaucher, D., Napier, J. L., Callan, M. J., & Laurin, K. (2008), \"God and the government: Testing a compensatory control mechanism for the support of external systems\", Journal of Personality and Social Psychology 95(1), 18–35, {0}",
+      "links": [
+        "https://doi.org/10.1037/0022-3514.95.1.18"
+      ],
+      "year": 2008,
+      "html": "Kay, A. C., Gaucher, D., Napier, J. L., Callan, M. J., &amp; Laurin, K. (2008), \"God and the government: Testing a compensatory control mechanism for the support of external systems\", Journal of Personality and Social Psychology 95(1), 18–35, <a href=\"https://doi.org/10.1037/0022-3514.95.1.18\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/0022-3514.95.1.18</a>"
+    },
+    "farias-2013": {
+      "text": "Farias, M., Newheiser, A.-K., Kahane, G., & de Toledo, Z. (2013), \"Scientific faith: Belief in science increases in the face of stress and existential anxiety\", Journal of Experimental Social Psychology 49(6), 1210–1213, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.jesp.2013.05.008"
+      ],
+      "year": 2013,
+      "html": "Farias, M., Newheiser, A.-K., Kahane, G., &amp; de Toledo, Z. (2013), \"Scientific faith: Belief in science increases in the face of stress and existential anxiety\", Journal of Experimental Social Psychology 49(6), 1210–1213, <a href=\"https://doi.org/10.1016/j.jesp.2013.05.008\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.jesp.2013.05.008</a>"
+    },
+    "burke-2010": {
+      "text": "Burke, B. L., Martens, A., & Faucher, E. H. (2010), \"Two decades of terror management theory: A meta-analysis of mortality salience research\", Personality and Social Psychology Review 14(2), 155–195, {0}",
+      "links": [
+        "https://doi.org/10.1177/1088868309352321"
+      ],
+      "year": 2010,
+      "html": "Burke, B. L., Martens, A., &amp; Faucher, E. H. (2010), \"Two decades of terror management theory: A meta-analysis of mortality salience research\", Personality and Social Psychology Review 14(2), 155–195, <a href=\"https://doi.org/10.1177/1088868309352321\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/1088868309352321</a>"
+    },
+    "marchlewska-2017": {
+      "text": "Marchlewska, M., Cichocka, A., & Kossowska, M. (2017), \"Addicted to answers: Need for cognitive closure and the endorsement of conspiracy beliefs\", European Journal of Social Psychology 48(2), 109–117, {0}",
+      "links": [
+        "https://doi.org/10.1002/ejsp.2308"
+      ],
+      "year": 2017,
+      "html": "Marchlewska, M., Cichocka, A., &amp; Kossowska, M. (2017), \"Addicted to answers: Need for cognitive closure and the endorsement of conspiracy beliefs\", European Journal of Social Psychology 48(2), 109–117, <a href=\"https://doi.org/10.1002/ejsp.2308\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1002/ejsp.2308</a>"
+    },
+    "gligori-2021": {
+      "text": "Gligorić, V. 등 (2021), \"The usual suspects: How psychological motives and thinking styles predict the endorsement of well-known and COVID-19 conspiracy beliefs\", Applied Cognitive Psychology 35(5), 1171–1181, {0}",
+      "links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212084/"
+      ],
+      "year": 2021,
+      "html": "Gligorić, V. 등 (2021), \"The usual suspects: How psychological motives and thinking styles predict the endorsement of well-known and COVID-19 conspiracy beliefs\", Applied Cognitive Psychology 35(5), 1171–1181, <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8212084/\" target=\"_blank\" rel=\"noopener\">https://pmc.ncbi.nlm.nih.gov/articles/PMC8212084/</a>"
+    },
+    "biddlestone-2025": {
+      "text": "Biddlestone, M. 등 (2025), \"Reasons to believe: A systematic review and meta-analytic synthesis of the motives associated with conspiracy beliefs\", Psychological Bulletin, {0}",
+      "links": [
+        "https://doi.org/10.1037/bul0000463"
+      ],
+      "year": 2025,
+      "html": "Biddlestone, M. 등 (2025), \"Reasons to believe: A systematic review and meta-analytic synthesis of the motives associated with conspiracy beliefs\", Psychological Bulletin, <a href=\"https://doi.org/10.1037/bul0000463\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/bul0000463</a>"
+    },
+    "bowes-2023": {
+      "text": "Bowes, S. M. 등 (2023), \"The conspiratorial mind: A meta-analytic review of motivational and personological correlates\", Psychological Bulletin 149(9–10), {0}",
+      "links": [
+        "https://www.apa.org/pubs/journals/releases/bul-bul0000392.pdf"
+      ],
+      "year": 2023,
+      "html": "Bowes, S. M. 등 (2023), \"The conspiratorial mind: A meta-analytic review of motivational and personological correlates\", Psychological Bulletin 149(9–10), <a href=\"https://www.apa.org/pubs/journals/releases/bul-bul0000392.pdf\" target=\"_blank\" rel=\"noopener\">https://www.apa.org/pubs/journals/releases/bul-bul0000392.pdf</a>"
+    },
+    "frenken-2022": {
+      "text": "Frenken, M., & Imhoff, R. (2022), \"Malevolent intentions and secret coordination: Dissecting cognitive processes in conspiracy beliefs via diffusion modeling\", Journal of Experimental Social Psychology 103, 104383, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.jesp.2022.104383"
+      ],
+      "year": 2022,
+      "html": "Frenken, M., &amp; Imhoff, R. (2022), \"Malevolent intentions and secret coordination: Dissecting cognitive processes in conspiracy beliefs via diffusion modeling\", Journal of Experimental Social Psychology 103, 104383, <a href=\"https://doi.org/10.1016/j.jesp.2022.104383\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.jesp.2022.104383</a>"
+    },
+    "batson-1991": {
+      "text": "Batson, C. D., & Schoenrade, P. (1991), \"Measuring religion as quest: 2) Reliability concerns\", Journal for the Scientific Study of Religion 30(4), 430–447, {0}",
+      "links": [
+        "https://doi.org/10.2307/1387278"
+      ],
+      "year": 1991,
+      "html": "Batson, C. D., &amp; Schoenrade, P. (1991), \"Measuring religion as quest: 2) Reliability concerns\", Journal for the Scientific Study of Religion 30(4), 430–447, <a href=\"https://doi.org/10.2307/1387278\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.2307/1387278</a>"
+    },
+    "saucier-2006": {
+      "text": "Saucier, G., & Skrzypińska, K. (2006), \"Spiritual but not religious? Evidence for two independent dispositions\", Journal of Personality 74(5), 1257–1292, {0}",
+      "links": [
+        "https://pages.uoregon.edu/gsaucier/Saucier_Skrzypinska_2006.pdf"
+      ],
+      "year": 2006,
+      "html": "Saucier, G., &amp; Skrzypińska, K. (2006), \"Spiritual but not religious? Evidence for two independent dispositions\", Journal of Personality 74(5), 1257–1292, <a href=\"https://pages.uoregon.edu/gsaucier/Saucier_Skrzypinska_2006.pdf\" target=\"_blank\" rel=\"noopener\">https://pages.uoregon.edu/gsaucier/Saucier_Skrzypinska_2006.pdf</a>"
+    },
+    "krok-2015": {
+      "text": "Krok, D. (2015), \"Striving for significance: The relationships between religiousness, spirituality, and meaning in life\", European Journal for the Critical Study of Religion 18(2), 233–257, {0}",
+      "links": [
+        "https://journal.equinoxpub.com/EJCSR/article/view/3305"
+      ],
+      "year": 2015,
+      "html": "Krok, D. (2015), \"Striving for significance: The relationships between religiousness, spirituality, and meaning in life\", European Journal for the Critical Study of Religion 18(2), 233–257, <a href=\"https://journal.equinoxpub.com/EJCSR/article/view/3305\" target=\"_blank\" rel=\"noopener\">https://journal.equinoxpub.com/EJCSR/article/view/3305</a>"
+    },
+    "dorkenwald-2024": {
+      "text": "Dorkenwald, S. 등 (2024), \"Neuronal wiring diagram of an adult brain\", Nature 634, 124–138, {0}",
+      "links": [
+        "https://doi.org/10.1038/s41586-024-07558-y"
+      ],
+      "year": 2024,
+      "html": "Dorkenwald, S. 등 (2024), \"Neuronal wiring diagram of an adult brain\", Nature 634, 124–138, <a href=\"https://doi.org/10.1038/s41586-024-07558-y\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/s41586-024-07558-y</a>"
+    },
+    "shiu-2024": {
+      "text": "Shiu, P. K. 등 (2024), \"A Drosophila computational brain model reveals sensorimotor processing\", Nature 634, 210–219, {0}",
+      "links": [
+        "https://doi.org/10.1038/s41586-024-07763-9"
+      ],
+      "year": 2024,
+      "html": "Shiu, P. K. 등 (2024), \"A Drosophila computational brain model reveals sensorimotor processing\", Nature 634, 210–219, <a href=\"https://doi.org/10.1038/s41586-024-07763-9\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/s41586-024-07763-9</a>"
+    },
+    "philshiu-code": {
+      "text": "초파리 전뇌 LIF 모델 코드: {0}",
+      "links": [
+        "https://github.com/philshiu/Drosophila_brain_model"
+      ],
+      "year": null,
+      "html": "초파리 전뇌 LIF 모델 코드: <a href=\"https://github.com/philshiu/Drosophila_brain_model\" target=\"_blank\" rel=\"noopener\">https://github.com/philshiu/Drosophila_brain_model</a>"
+    },
+    "eonsystemspbc-code": {
+      "text": "여섯 백엔드 벤치마크: {0}",
+      "links": [
+        "https://github.com/eonsystemspbc/fly-brain"
+      ],
+      "year": null,
+      "html": "여섯 백엔드 벤치마크: <a href=\"https://github.com/eonsystemspbc/fly-brain\" target=\"_blank\" rel=\"noopener\">https://github.com/eonsystemspbc/fly-brain</a>"
+    },
+    "stanbot8-code": {
+      "text": "C++23 + AVX2 시뮬레이터: {0}",
+      "links": [
+        "https://github.com/stanbot8/fwmc"
+      ],
+      "year": null,
+      "html": "C++23 + AVX2 시뮬레이터: <a href=\"https://github.com/stanbot8/fwmc\" target=\"_blank\" rel=\"noopener\">https://github.com/stanbot8/fwmc</a>"
+    },
+    "ziyang-2026": {
+      "text": "Ye Ziyang (2026), \"FPGAFly: A 166.7k-Neuron Fruit-Fly Connectome on One FPGA via Deferred Spike Expansion and Shared-Codeword States\", arXiv:2610.38118, {0}",
+      "links": [
+        "https://arxiv.org/abs/2610.38118"
+      ],
+      "year": 2026,
+      "html": "Ye Ziyang (2026), \"FPGAFly: A 166.7k-Neuron Fruit-Fly Connectome on One FPGA via Deferred Spike Expansion and Shared-Codeword States\", arXiv:2610.38118, <a href=\"https://arxiv.org/abs/2610.38118\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2610.38118</a>"
+    },
+    "ziyangye-code": {
+      "text": "FPGAFly RTL: {0}",
+      "links": [
+        "https://github.com/ZiyangYE/FPGAFLY_ISCAS2027"
+      ],
+      "year": null,
+      "html": "FPGAFly RTL: <a href=\"https://github.com/ZiyangYE/FPGAFLY_ISCAS2027\" target=\"_blank\" rel=\"noopener\">https://github.com/ZiyangYE/FPGAFLY_ISCAS2027</a>"
+    },
+    "male-cns-link": {
+      "text": "MaleCNS v1.0 커넥톰: {0}",
+      "links": [
+        "https://male-cns.janelia.org/download/"
+      ],
+      "year": null,
+      "html": "MaleCNS v1.0 커넥톰: <a href=\"https://male-cns.janelia.org/download/\" target=\"_blank\" rel=\"noopener\">https://male-cns.janelia.org/download/</a>"
+    },
+    "wang-2025": {
+      "text": "Wang, F., Theilman, B. H., Rothganger, F., Severa, W., Vineyard, C. M., & Aimone, J. B. (2025), \"Neuromorphic Simulation of Drosophila Melanogaster Brain Connectome on Loihi 2\", arXiv:2508.16792, {0}",
+      "links": [
+        "https://arxiv.org/abs/2508.16792"
+      ],
+      "year": 2025,
+      "html": "Wang, F., Theilman, B. H., Rothganger, F., Severa, W., Vineyard, C. M., &amp; Aimone, J. B. (2025), \"Neuromorphic Simulation of Drosophila Melanogaster Brain Connectome on Loihi 2\", arXiv:2508.16792, <a href=\"https://arxiv.org/abs/2508.16792\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2508.16792</a>"
+    },
+    "nely-epfl-code": {
+      "text": "FlyGym / NeuroMechFly v2: {0}, {1}",
+      "links": [
+        "https://github.com/NeLy-EPFL/flygym",
+        "https://neuromechfly.org/"
+      ],
+      "year": null,
+      "html": "FlyGym / NeuroMechFly v2: <a href=\"https://github.com/NeLy-EPFL/flygym\" target=\"_blank\" rel=\"noopener\">https://github.com/NeLy-EPFL/flygym</a>, <a href=\"https://neuromechfly.org/\" target=\"_blank\" rel=\"noopener\">https://neuromechfly.org/</a>"
+    },
+    "wang-chen-2024": {
+      "text": "Wang-Chen, S. 등 (2024), \"NeuroMechFly v2: simulating embodied sensorimotor control in adult Drosophila\", Nature Methods 21(12), 2353–2362, {0}",
+      "links": [
+        "https://doi.org/10.1038/s41592-024-02497-y"
+      ],
+      "year": 2024,
+      "html": "Wang-Chen, S. 등 (2024), \"NeuroMechFly v2: simulating embodied sensorimotor control in adult Drosophila\", Nature Methods 21(12), 2353–2362, <a href=\"https://doi.org/10.1038/s41592-024-02497-y\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/s41592-024-02497-y</a>"
+    },
+    "ollyblu-code": {
+      "text": "뇌를 몸에 연결한 사례: {0}",
+      "links": [
+        "https://github.com/ollyblu/drosophila-connectome-sim"
+      ],
+      "year": null,
+      "html": "뇌를 몸에 연결한 사례: <a href=\"https://github.com/ollyblu/drosophila-connectome-sim\" target=\"_blank\" rel=\"noopener\">https://github.com/ollyblu/drosophila-connectome-sim</a>"
+    },
+    "society-2018": {
+      "text": "Headache Classification Committee of the International Headache Society (2018), \"The International Classification of Headache Disorders, 3rd edition (ICHD-3)\", Cephalalgia 38(1), 1–211. 4.6 External-pressure headache, 4.6.1 External-compression headache, 4.6.2 External-traction headache, {0}",
+      "links": [
+        "https://ichd-3.org/other-primary-headache-disorders/4-6-external-pressure-headache/"
+      ],
+      "year": 2018,
+      "html": "Headache Classification Committee of the International Headache Society (2018), \"The International Classification of Headache Disorders, 3rd edition (ICHD-3)\", Cephalalgia 38(1), 1–211. 4.6 External-pressure headache, 4.6.1 External-compression headache, 4.6.2 External-traction headache, <a href=\"https://ichd-3.org/other-primary-headache-disorders/4-6-external-pressure-headache/\" target=\"_blank\" rel=\"noopener\">https://ichd-3.org/other-primary-headache-disorders/4-6-external-pressure-headache/</a>"
+    },
+    "rasmussen-1992": {
+      "text": "Rasmussen, B. K., & Olesen, J. (1992), \"Symptomatic and nonsymptomatic headaches in a general population\", Neurology 42(6), 1225–1231, {0}",
+      "links": [
+        "https://doi.org/10.1212/WNL.42.6.1225"
+      ],
+      "year": 1992,
+      "html": "Rasmussen, B. K., &amp; Olesen, J. (1992), \"Symptomatic and nonsymptomatic headaches in a general population\", Neurology 42(6), 1225–1231, <a href=\"https://doi.org/10.1212/WNL.42.6.1225\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1212/WNL.42.6.1225</a>"
+    },
+    "krymchantowski-2004": {
+      "text": "Krymchantowski, A. V., Barbosa, J. S., Cvaigman, M., Lorenzatto, W., & Silva, M. T. T. (2004), \"Helmet-related, external compression headache among police officers in Rio de Janeiro\", MedGenMed 6(2), 45, PMID 15266270, {0}",
+      "links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1395783/"
+      ],
+      "year": 2004,
+      "html": "Krymchantowski, A. V., Barbosa, J. S., Cvaigman, M., Lorenzatto, W., &amp; Silva, M. T. T. (2004), \"Helmet-related, external compression headache among police officers in Rio de Janeiro\", MedGenMed 6(2), 45, PMID 15266270, <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC1395783/\" target=\"_blank\" rel=\"noopener\">https://pmc.ncbi.nlm.nih.gov/articles/PMC1395783/</a>"
+    },
+    "krymchantowski-2010": {
+      "text": "Krymchantowski, A. V. (2010), \"Headaches due to external compression\", Current Pain and Headache Reports 14(4), 321–324, {0}",
+      "links": [
+        "https://doi.org/10.1007/s11916-010-0122-x"
+      ],
+      "year": 2010,
+      "html": "Krymchantowski, A. V. (2010), \"Headaches due to external compression\", Current Pain and Headache Reports 14(4), 321–324, <a href=\"https://doi.org/10.1007/s11916-010-0122-x\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/s11916-010-0122-x</a>"
+    },
+    "hensel-2025": {
+      "text": "Hensel, O., & Kraya, T. (2025), \"Primary headache attributed to external compression or traction to the head: A narrative review\", Brain and Behavior 15(1), e70202, {0}",
+      "links": [
+        "https://doi.org/10.1002/brb3.70202"
+      ],
+      "year": 2025,
+      "html": "Hensel, O., &amp; Kraya, T. (2025), \"Primary headache attributed to external compression or traction to the head: A narrative review\", Brain and Behavior 15(1), e70202, <a href=\"https://doi.org/10.1002/brb3.70202\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1002/brb3.70202</a>"
+    },
+    "rahmani-2017": {
+      "text": "Rahmani, Z., Kochanek, A., Astrup, J. J., Poulsen, J. N., & Gazerani, P. (2017), \"Helmet-induced headache among Danish military personnel\", Scandinavian Journal of Public Health 45(8), 818–823, {0}",
+      "links": [
+        "https://doi.org/10.1177/1403494817731417"
+      ],
+      "year": 2017,
+      "html": "Rahmani, Z., Kochanek, A., Astrup, J. J., Poulsen, J. N., &amp; Gazerani, P. (2017), \"Helmet-induced headache among Danish military personnel\", Scandinavian Journal of Public Health 45(8), 818–823, <a href=\"https://doi.org/10.1177/1403494817731417\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/1403494817731417</a>"
+    },
+    "jennings-2025": {
+      "text": "Jennings, T., Tillman, A., Mukasa, D., Marchev, M., Müftü, S., & Amini, R. (2025), \"Measurement and assessment of head-to-helmet contact forces\", Annals of Biomedical Engineering, {0}",
+      "links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11929699/"
+      ],
+      "year": 2025,
+      "html": "Jennings, T., Tillman, A., Mukasa, D., Marchev, M., Müftü, S., &amp; Amini, R. (2025), \"Measurement and assessment of head-to-helmet contact forces\", Annals of Biomedical Engineering, <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11929699/\" target=\"_blank\" rel=\"noopener\">https://pmc.ncbi.nlm.nih.gov/articles/PMC11929699/</a>"
+    },
+    "broekhuizen-2019": {
+      "text": "Broekhuizen, R., De Rydt, T., Lutters, E., ten Klooster, R., & De Bruyne, G. (2019), \"Head sensitivity for designing bicycle helmets with improved physical comfort\", in Advances in Ergonomics in Design (AHFE 2018), Advances in Intelligent Systems and Computing 777, Springer, 14–19, {0}",
+      "links": [
+        "https://doi.org/10.1007/978-3-319-94706-8_2"
+      ],
+      "year": 2019,
+      "html": "Broekhuizen, R., De Rydt, T., Lutters, E., ten Klooster, R., &amp; De Bruyne, G. (2019), \"Head sensitivity for designing bicycle helmets with improved physical comfort\", in Advances in Ergonomics in Design (AHFE 2018), Advances in Intelligent Systems and Computing 777, Springer, 14–19, <a href=\"https://doi.org/10.1007/978-3-319-94706-8_2\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/978-3-319-94706-8_2</a>"
+    },
+    "fernndez-de-las-peas-2022": {
+      "text": "Fernández-de-Las-Peñas, C., Navarro-Santana, M. J., Curiel-Montero, F., Plaza-Manzano, G., Alburquerque-Sendín, F., & Rodrigues-de-Souza, D. P. (2022), \"Localized and widespread pressure pain hypersensitivity in patients with episodic or chronic migraine: A systematic review and meta-analysis\", Cephalalgia 42(9), 966–980, {0}",
+      "links": [
+        "https://doi.org/10.1177/03331024221084217"
+      ],
+      "year": 2022,
+      "html": "Fernández-de-Las-Peñas, C., Navarro-Santana, M. J., Curiel-Montero, F., Plaza-Manzano, G., Alburquerque-Sendín, F., &amp; Rodrigues-de-Souza, D. P. (2022), \"Localized and widespread pressure pain hypersensitivity in patients with episodic or chronic migraine: A systematic review and meta-analysis\", Cephalalgia 42(9), 966–980, <a href=\"https://doi.org/10.1177/03331024221084217\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/03331024221084217</a>"
+    },
+    "burstein-2000": {
+      "text": "Burstein, R., Yarnitsky, D., Goor-Aryeh, I., Ransil, B. J., & Bajwa, Z. H. (2000), \"An association between migraine and cutaneous allodynia\", Annals of Neurology 47(5), 614–624, PMID 10805332",
+      "links": [],
+      "year": 2000,
+      "html": "Burstein, R., Yarnitsky, D., Goor-Aryeh, I., Ransil, B. J., &amp; Bajwa, Z. H. (2000), \"An association between migraine and cutaneous allodynia\", Annals of Neurology 47(5), 614–624, PMID 10805332"
+    },
+    "kirkpatrick-1990": {
+      "text": "Kirkpatrick, L. A., & Shaver, P. R. (1990), \"Attachment theory and religion: Childhood attachments, religious beliefs, and conversion\", Journal for the Scientific Study of Religion 29(3), 315–334, {0}",
+      "links": [
+        "https://doi.org/10.2307/1386461"
+      ],
+      "year": 1990,
+      "html": "Kirkpatrick, L. A., &amp; Shaver, P. R. (1990), \"Attachment theory and religion: Childhood attachments, religious beliefs, and conversion\", Journal for the Scientific Study of Religion 29(3), 315–334, <a href=\"https://doi.org/10.2307/1386461\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.2307/1386461</a>"
+    },
+    "kirkpatrick-1998": {
+      "text": "Kirkpatrick, L. A. (1998), \"God as a substitute attachment figure: A longitudinal study of adult attachment style and religious change in college students\", Personality and Social Psychology Bulletin 24(9), 961–973, {0}",
+      "links": [
+        "https://doi.org/10.1177/0146167298249004"
+      ],
+      "year": 1998,
+      "html": "Kirkpatrick, L. A. (1998), \"God as a substitute attachment figure: A longitudinal study of adult attachment style and religious change in college students\", Personality and Social Psychology Bulletin 24(9), 961–973, <a href=\"https://doi.org/10.1177/0146167298249004\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/0146167298249004</a>"
+    },
+    "kirkpatrick-1999": {
+      "text": "Kirkpatrick, L. A., Shillito, D. J., & Kellas, S. L. (1999), \"Loneliness, social support, and perceived relationships with God\", Journal of Social and Personal Relationships 16(4), 513–522, {0}",
+      "links": [
+        "https://doi.org/10.1177/0265407599164006"
+      ],
+      "year": 1999,
+      "html": "Kirkpatrick, L. A., Shillito, D. J., &amp; Kellas, S. L. (1999), \"Loneliness, social support, and perceived relationships with God\", Journal of Social and Personal Relationships 16(4), 513–522, <a href=\"https://doi.org/10.1177/0265407599164006\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/0265407599164006</a>"
+    },
+    "rowatt-2002": {
+      "text": "Rowatt, W. C., & Kirkpatrick, L. A. (2002), \"Two dimensions of attachment to God and their relation to affect, religiosity, and personality constructs\", Journal for the Scientific Study of Religion 41(4), 637–651, {0}",
+      "links": [
+        "https://doi.org/10.1111/1468-5906.00143"
+      ],
+      "year": 2002,
+      "html": "Rowatt, W. C., &amp; Kirkpatrick, L. A. (2002), \"Two dimensions of attachment to God and their relation to affect, religiosity, and personality constructs\", Journal for the Scientific Study of Religion 41(4), 637–651, <a href=\"https://doi.org/10.1111/1468-5906.00143\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/1468-5906.00143</a>"
+    },
+    "birgegard-2004": {
+      "text": "Birgegard, A., & Granqvist, P. (2004), \"The correspondence between attachment to parents and God: Three experiments using subliminal separation cues\", Personality and Social Psychology Bulletin 30(9), 1122–1135, {0}",
+      "links": [
+        "https://doi.org/10.1177/0146167204264266"
+      ],
+      "year": 2004,
+      "html": "Birgegard, A., &amp; Granqvist, P. (2004), \"The correspondence between attachment to parents and God: Three experiments using subliminal separation cues\", Personality and Social Psychology Bulletin 30(9), 1122–1135, <a href=\"https://doi.org/10.1177/0146167204264266\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/0146167204264266</a>"
+    },
+    "granqvist-2004": {
+      "text": "Granqvist, P., & Kirkpatrick, L. A. (2004), \"Religious conversion and perceived childhood attachment: A meta-analysis\", International Journal for the Psychology of Religion 14(4), 223–250, {0}",
+      "links": [
+        "https://doi.org/10.1207/s15327582ijpr1404_1"
+      ],
+      "year": 2004,
+      "html": "Granqvist, P., &amp; Kirkpatrick, L. A. (2004), \"Religious conversion and perceived childhood attachment: A meta-analysis\", International Journal for the Psychology of Religion 14(4), 223–250, <a href=\"https://doi.org/10.1207/s15327582ijpr1404_1\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1207/s15327582ijpr1404_1</a>"
+    },
+    "granqvist-2010": {
+      "text": "Granqvist, P., Mikulincer, M., & Shaver, P. R. (2010), \"Religion as attachment: Normative processes and individual differences\", Personality and Social Psychology Review 14(1), 49–59, {0}",
+      "links": [
+        "https://doi.org/10.1177/1088868309348618"
+      ],
+      "year": 2010,
+      "html": "Granqvist, P., Mikulincer, M., &amp; Shaver, P. R. (2010), \"Religion as attachment: Normative processes and individual differences\", Personality and Social Psychology Review 14(1), 49–59, <a href=\"https://doi.org/10.1177/1088868309348618\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/1088868309348618</a>"
+    },
+    "granqvist-2012": {
+      "text": "Granqvist, P., Mikulincer, M., Gewirtz, V., & Shaver, P. R. (2012), \"Experimental findings on God as an attachment figure: Normative processes and moderating effects of internal working models\", Journal of Personality and Social Psychology 103(5), 804–818, {0}",
+      "links": [
+        "https://doi.org/10.1037/a0029344"
+      ],
+      "year": 2012,
+      "html": "Granqvist, P., Mikulincer, M., Gewirtz, V., &amp; Shaver, P. R. (2012), \"Experimental findings on God as an attachment figure: Normative processes and moderating effects of internal working models\", Journal of Personality and Social Psychology 103(5), 804–818, <a href=\"https://doi.org/10.1037/a0029344\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/a0029344</a>"
+    },
+    "cherniak-2021": {
+      "text": "Cherniak, A. D., Mikulincer, M., Shaver, P. R., & Granqvist, P. (2021), \"Attachment theory and religion\", Current Opinion in Psychology 40, 126–130, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.copsyc.2020.08.020"
+      ],
+      "year": 2021,
+      "html": "Cherniak, A. D., Mikulincer, M., Shaver, P. R., &amp; Granqvist, P. (2021), \"Attachment theory and religion\", Current Opinion in Psychology 40, 126–130, <a href=\"https://doi.org/10.1016/j.copsyc.2020.08.020\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.copsyc.2020.08.020</a>"
+    },
+    "allport-1966": {
+      "text": "Allport, G. W. (1966), \"The religious context of prejudice\", Journal for the Scientific Study of Religion 5(3), 447–457, {0}",
+      "links": [
+        "https://doi.org/10.2307/1384172"
+      ],
+      "year": 1966,
+      "html": "Allport, G. W. (1966), \"The religious context of prejudice\", Journal for the Scientific Study of Religion 5(3), 447–457, <a href=\"https://doi.org/10.2307/1384172\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.2307/1384172</a>"
+    },
+    "allport-1967": {
+      "text": "Allport, G. W., & Ross, J. M. (1967), \"Personal religious orientation and prejudice\", Journal of Personality and Social Psychology 5(4), 432–443, {0}",
+      "links": [
+        "https://doi.org/10.1037/0022-3514.5.4.432"
+      ],
+      "year": 1967,
+      "html": "Allport, G. W., &amp; Ross, J. M. (1967), \"Personal religious orientation and prejudice\", Journal of Personality and Social Psychology 5(4), 432–443, <a href=\"https://doi.org/10.1037/0022-3514.5.4.432\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/0022-3514.5.4.432</a>"
+    },
+    "francis-2010": {
+      "text": "Francis, L. J., Jewell, A., & Robbins, M. (2010), \"The relationship between religious orientation, personality, and purpose in life among an older Methodist sample\", Mental Health, Religion & Culture 13(7–8), 777–791, {0}",
+      "links": [
+        "https://doi.org/10.1080/13674670802360907"
+      ],
+      "year": 2010,
+      "html": "Francis, L. J., Jewell, A., &amp; Robbins, M. (2010), \"The relationship between religious orientation, personality, and purpose in life among an older Methodist sample\", Mental Health, Religion &amp; Culture 13(7–8), 777–791, <a href=\"https://doi.org/10.1080/13674670802360907\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1080/13674670802360907</a>"
+    },
+    "schjdt-2008": {
+      "text": "Schjødt, U., Stødkilde-Jørgensen, H., Geertz, A. W., & Roepstorff, A. (2008), \"Rewarding prayers\", Neuroscience Letters 443(3), 165–168, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.neulet.2008.07.068"
+      ],
+      "year": 2008,
+      "html": "Schjødt, U., Stødkilde-Jørgensen, H., Geertz, A. W., &amp; Roepstorff, A. (2008), \"Rewarding prayers\", Neuroscience Letters 443(3), 165–168, <a href=\"https://doi.org/10.1016/j.neulet.2008.07.068\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.neulet.2008.07.068</a>"
+    },
+    "schjdt-2009": {
+      "text": "Schjødt, U., Stødkilde-Jørgensen, H., Geertz, A. W., & Roepstorff, A. (2009), \"Highly religious participants recruit areas of social cognition in personal prayer\", Social Cognitive and Affective Neuroscience 4(2), 199–207, {0}",
+      "links": [
+        "https://doi.org/10.1093/scan/nsn050"
+      ],
+      "year": 2009,
+      "html": "Schjødt, U., Stødkilde-Jørgensen, H., Geertz, A. W., &amp; Roepstorff, A. (2009), \"Highly religious participants recruit areas of social cognition in personal prayer\", Social Cognitive and Affective Neuroscience 4(2), 199–207, <a href=\"https://doi.org/10.1093/scan/nsn050\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1093/scan/nsn050</a>"
+    },
+    "ladd-2015": {
+      "text": "Ladd, K. L., Cook, C. A., Foreman, K. M., & Ritter, E. A. (2015), \"Neuroimaging of prayer: Questions of validity\", Psychology of Religion and Spirituality 7(2), 100–108, {0}",
+      "links": [
+        "https://doi.org/10.1037/a0039124"
+      ],
+      "year": 2015,
+      "html": "Ladd, K. L., Cook, C. A., Foreman, K. M., &amp; Ritter, E. A. (2015), \"Neuroimaging of prayer: Questions of validity\", Psychology of Religion and Spirituality 7(2), 100–108, <a href=\"https://doi.org/10.1037/a0039124\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/a0039124</a>"
+    },
+    "beck-2006": {
+      "text": "Beck, R. (2006), \"God as a secure base: Attachment to God and theological exploration\", Journal of Psychology and Theology 34(2), 125–132, {0}",
+      "links": [
+        "https://doi.org/10.1177/009164710603400202"
+      ],
+      "year": 2006,
+      "html": "Beck, R. (2006), \"God as a secure base: Attachment to God and theological exploration\", Journal of Psychology and Theology 34(2), 125–132, <a href=\"https://doi.org/10.1177/009164710603400202\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/009164710603400202</a>"
+    },
+    "ellison-2014": {
+      "text": "Ellison, C. G., Bradshaw, M., Flannelly, K. J., & Galek, K. C. (2014), \"Prayer, attachment to God, and symptoms of anxiety-related disorders among U.S. adults\", Sociology of Religion 75(2), 208–233, {0}",
+      "links": [
+        "https://doi.org/10.1093/socrel/srt079"
+      ],
+      "year": 2014,
+      "html": "Ellison, C. G., Bradshaw, M., Flannelly, K. J., &amp; Galek, K. C. (2014), \"Prayer, attachment to God, and symptoms of anxiety-related disorders among U.S. adults\", Sociology of Religion 75(2), 208–233, <a href=\"https://doi.org/10.1093/socrel/srt079\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1093/socrel/srt079</a>"
+    },
+    "kupor-2015": {
+      "text": "Kupor, D. M., Laurin, K., & Levav, J. (2015), \"Anticipating divine protection? Reminders of God can increase nonmoral risk taking\", Psychological Science 26(4), 374–384, {0}",
+      "links": [
+        "https://doi.org/10.1177/0956797614563108"
+      ],
+      "year": 2015,
+      "html": "Kupor, D. M., Laurin, K., &amp; Levav, J. (2015), \"Anticipating divine protection? Reminders of God can increase nonmoral risk taking\", Psychological Science 26(4), 374–384, <a href=\"https://doi.org/10.1177/0956797614563108\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/0956797614563108</a>"
+    },
+    "monroe-2016": {
+      "text": "Monroe, N., & Jankowski, P. J. (2016), \"The effectiveness of a prayer intervention in promoting change in perceived attachment to God, positive affect, and psychological distress\", Spirituality in Clinical Practice 3(4), 237–249, {0}",
+      "links": [
+        "https://doi.org/10.1037/scp0000117"
+      ],
+      "year": 2016,
+      "html": "Monroe, N., &amp; Jankowski, P. J. (2016), \"The effectiveness of a prayer intervention in promoting change in perceived attachment to God, positive affect, and psychological distress\", Spirituality in Clinical Practice 3(4), 237–249, <a href=\"https://doi.org/10.1037/scp0000117\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/scp0000117</a>"
+    },
+    "kaplan-1995": {
+      "text": "Kaplan, S. (1995), \"The restorative benefits of nature: Toward an integrative framework\", Journal of Environmental Psychology 15(3), 169–182, {0}",
+      "links": [
+        "https://doi.org/10.1016/0272-4944(95)90001-2"
+      ],
+      "year": 1995,
+      "html": "Kaplan, S. (1995), &quot;The restorative benefits of nature: Toward an integrative framework&quot;, Journal of Environmental Psychology 15(3), 169–182, <a href=\"https://doi.org/10.1016/0272-4944(95)90001-2\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/0272-4944(95)90001-2</a>"
+    },
+    "kaplan-2010": {
+      "text": "Kaplan, S., & Berman, M. G. (2010), \"Directed attention as a common resource for executive functioning and self-regulation\", Perspectives on Psychological Science 5(1), 43–57, {0}",
+      "links": [
+        "https://doi.org/10.1177/1745691609356784"
+      ],
+      "year": 2010,
+      "html": "Kaplan, S., &amp; Berman, M. G. (2010), &quot;Directed attention as a common resource for executive functioning and self-regulation&quot;, Perspectives on Psychological Science 5(1), 43–57, <a href=\"https://doi.org/10.1177/1745691609356784\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/1745691609356784</a>"
+    },
+    "berman-2008": {
+      "text": "Berman, M. G., Jonides, J., & Kaplan, S. (2008), \"The cognitive benefits of interacting with nature\", Psychological Science 19(12), 1207–1212, {0}",
+      "links": [
+        "https://doi.org/10.1111/j.1467-9280.2008.02225.x"
+      ],
+      "year": 2008,
+      "html": "Berman, M. G., Jonides, J., &amp; Kaplan, S. (2008), &quot;The cognitive benefits of interacting with nature&quot;, Psychological Science 19(12), 1207–1212, <a href=\"https://doi.org/10.1111/j.1467-9280.2008.02225.x\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/j.1467-9280.2008.02225.x</a>"
+    },
+    "bell-2025": {
+      "text": "Bell, C. N., St George, R., Honan, C., Bell, L. J., Jolly, A. T. W., & Matthews, A. J. (2025), \"The relationship between nature exposures and attention restoration, as moderated by exposure duration: A systematic review and meta-analysis\", Journal of Environmental Psychology 104, 102632, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.jenvp.2025.102632"
+      ],
+      "year": 2025,
+      "html": "Bell, C. N., St George, R., Honan, C., Bell, L. J., Jolly, A. T. W., &amp; Matthews, A. J. (2025), &quot;The relationship between nature exposures and attention restoration, as moderated by exposure duration: A systematic review and meta-analysis&quot;, Journal of Environmental Psychology 104, 102632, <a href=\"https://doi.org/10.1016/j.jenvp.2025.102632\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.jenvp.2025.102632</a>"
+    },
+    "mangan-2026": {
+      "text": "Mangan, B. E. (2026), \"Operational drift: Why validated fatigue induction is the missing link in nature restoration research\", Frontiers in Psychology 17, 1780136, {0}",
+      "links": [
+        "https://doi.org/10.3389/fpsyg.2026.1780136"
+      ],
+      "year": 2026,
+      "html": "Mangan, B. E. (2026), &quot;Operational drift: Why validated fatigue induction is the missing link in nature restoration research&quot;, Frontiers in Psychology 17, 1780136, <a href=\"https://doi.org/10.3389/fpsyg.2026.1780136\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3389/fpsyg.2026.1780136</a>"
+    },
+    "schumann-2022": {
+      "text": "Schumann, F., Steinborn, M. B., Kürten, J., Cao, L., Händel, B. F., & Huestegge, L. (2022), \"Restoration of attention by rest in a multitasking world: Theory, methodology, and empirical evidence\", Frontiers in Psychology 13, 867978, {0}",
+      "links": [
+        "https://doi.org/10.3389/fpsyg.2022.867978"
+      ],
+      "year": 2022,
+      "html": "Schumann, F., Steinborn, M. B., Kürten, J., Cao, L., Händel, B. F., &amp; Huestegge, L. (2022), &quot;Restoration of attention by rest in a multitasking world: Theory, methodology, and empirical evidence&quot;, Frontiers in Psychology 13, 867978, <a href=\"https://doi.org/10.3389/fpsyg.2022.867978\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3389/fpsyg.2022.867978</a>"
+    },
+    "mason-2021": {
+      "text": "Mason, L., Ronconi, A., Scrimin, S., & Pazzaglia, F. (2021), \"Short-term exposure to nature and benefits for students' cognitive performance: A review\", Educational Psychology Review 34(2), 609–647, {0}",
+      "links": [
+        "https://doi.org/10.1007/s10648-021-09631-8"
+      ],
+      "year": 2021,
+      "html": "Mason, L., Ronconi, A., Scrimin, S., &amp; Pazzaglia, F. (2021), &quot;Short-term exposure to nature and benefits for students&#x27; cognitive performance: A review&quot;, Educational Psychology Review 34(2), 609–647, <a href=\"https://doi.org/10.1007/s10648-021-09631-8\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/s10648-021-09631-8</a>"
+    },
+    "ohly-2016": {
+      "text": "Ohly, H., White, M. P., Wheeler, B. W., Bethel, A., Ukoumunne, O. C., Nikolaou, V., & Garside, R. (2016), \"Attention restoration theory: A systematic review of the attention restoration potential of exposure to natural environments\", Journal of Toxicology and Environmental Health, Part B 19(7), 305–343, {0}",
+      "links": [
+        "https://doi.org/10.1080/10937404.2016.1196155"
+      ],
+      "year": 2016,
+      "html": "Ohly, H., White, M. P., Wheeler, B. W., Bethel, A., Ukoumunne, O. C., Nikolaou, V., &amp; Garside, R. (2016), &quot;Attention restoration theory: A systematic review of the attention restoration potential of exposure to natural environments&quot;, Journal of Toxicology and Environmental Health, Part B 19(7), 305–343, <a href=\"https://doi.org/10.1080/10937404.2016.1196155\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1080/10937404.2016.1196155</a>"
+    },
+    "ariga-2011": {
+      "text": "Ariga, A., & Lleras, A. (2011), \"Brief and rare mental 'breaks' keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements\", Cognition 118(3), 439–443, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.cognition.2010.12.007"
+      ],
+      "year": 2011,
+      "html": "Ariga, A., &amp; Lleras, A. (2011), &quot;Brief and rare mental &#x27;breaks&#x27; keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements&quot;, Cognition 118(3), 439–443, <a href=\"https://doi.org/10.1016/j.cognition.2010.12.007\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.cognition.2010.12.007</a>"
+    },
+    "albulescu-2022": {
+      "text": "Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A., & Tulbure, B. T. (2022), \"'Give me a break!' A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance\", PLoS ONE 17(8), e0272460, {0}",
+      "links": [
+        "https://doi.org/10.1371/journal.pone.0272460"
+      ],
+      "year": 2022,
+      "html": "Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A., &amp; Tulbure, B. T. (2022), &quot;&#x27;Give me a break!&#x27; A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance&quot;, PLoS ONE 17(8), e0272460, <a href=\"https://doi.org/10.1371/journal.pone.0272460\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1371/journal.pone.0272460</a>"
+    },
+    "jiang-2019": {
+      "text": "Jiang, B., Schmillen, R., & Sullivan, W. C. (2019), \"How to waste a break: Using portable electronic devices substantially counteracts attention enhancement effects of green spaces\", Environment and Behavior 51(9–10), 1133–1160, {0}",
+      "links": [
+        "https://doi.org/10.1177/0013916518788603"
+      ],
+      "year": 2019,
+      "html": "Jiang, B., Schmillen, R., &amp; Sullivan, W. C. (2019), &quot;How to waste a break: Using portable electronic devices substantially counteracts attention enhancement effects of green spaces&quot;, Environment and Behavior 51(9–10), 1133–1160, <a href=\"https://doi.org/10.1177/0013916518788603\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/0013916518788603</a>"
+    },
+    "aron-1997": {
+      "text": "Aron, E. N., & Aron, A. (1997), \"Sensory-processing sensitivity and its relation to introversion and emotionality\", Journal of Personality and Social Psychology 73(2), 345–368, {0}",
+      "links": [
+        "https://doi.org/10.1037/0022-3514.73.2.345"
+      ],
+      "year": 1997,
+      "html": "Aron, E. N., &amp; Aron, A. (1997), &quot;Sensory-processing sensitivity and its relation to introversion and emotionality&quot;, Journal of Personality and Social Psychology 73(2), 345–368, <a href=\"https://doi.org/10.1037/0022-3514.73.2.345\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/0022-3514.73.2.345</a>"
+    },
+    "sweller-2019": {
+      "text": "Sweller, J., van Merriënboer, J. J. G., & Paas, F. (2019), \"Cognitive architecture and instructional design: 20 years later\", Educational Psychology Review 31(2), 261–292, {0}",
+      "links": [
+        "https://doi.org/10.1007/s10648-019-09465-5"
+      ],
+      "year": 2019,
+      "html": "Sweller, J., van Merriënboer, J. J. G., &amp; Paas, F. (2019), &quot;Cognitive architecture and instructional design: 20 years later&quot;, Educational Psychology Review 31(2), 261–292, <a href=\"https://doi.org/10.1007/s10648-019-09465-5\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/s10648-019-09465-5</a>"
+    },
+    "marzolla-2024": {
+      "text": "Marzolla, M. C., Borghans, L., Ebus, J., Gwiazda, M., van Heugten, C., & Hurks, P. (2024), \"The impact of noise exposure, time pressure, and cognitive load on objective task performance and subjective sensory overload and fatigue\", Journal of Clinical and Experimental Neuropsychology 46(10), 1001–1014, {0}",
+      "links": [
+        "https://doi.org/10.1080/13803395.2025.2458539"
+      ],
+      "year": 2024,
+      "html": "Marzolla, M. C., Borghans, L., Ebus, J., Gwiazda, M., van Heugten, C., &amp; Hurks, P. (2024), &quot;The impact of noise exposure, time pressure, and cognitive load on objective task performance and subjective sensory overload and fatigue&quot;, Journal of Clinical and Experimental Neuropsychology 46(10), 1001–1014, <a href=\"https://doi.org/10.1080/13803395.2025.2458539\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1080/13803395.2025.2458539</a>"
+    },
+    "wiehler-2022": {
+      "text": "Wiehler, A., Branzoli, F., Adanyeguh, I. M., Mochel, F., & Pessiglione, M. (2022), \"A neuro-metabolic account of why daylong cognitive work alters the control of economic decisions\", Current Biology 32(16), 3564–3575, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.cub.2022.07.010"
+      ],
+      "year": 2022,
+      "html": "Wiehler, A., Branzoli, F., Adanyeguh, I. M., Mochel, F., &amp; Pessiglione, M. (2022), &quot;A neuro-metabolic account of why daylong cognitive work alters the control of economic decisions&quot;, Current Biology 32(16), 3564–3575, <a href=\"https://doi.org/10.1016/j.cub.2022.07.010\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.cub.2022.07.010</a>"
+    },
+    "허규형-2026": {
+      "text": "허규형 (2026), 《쪼개기 법칙》, 오리지널스, ISBN 9791169087247",
+      "links": [],
+      "year": 2026,
+      "html": "허규형 (2026), 《쪼개기 법칙》, 오리지널스, ISBN 9791169087247"
+    }
+  }
+}

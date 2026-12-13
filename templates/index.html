@@ -1,0 +1,42 @@
+{{> head}}
+<body>
+
+{{> header}}
+
+<main>
+  <div class="wrap">
+
+    <section class="hero">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1>{{heading}}</h1>
+      <p class="subtitle">{{subtitle}}</p>
+      <div class="rule" role="presentation"></div>
+    </section>
+
+    <section class="shelf">
+      <div class="shelf-head">
+        <h2>서랍</h2>
+        <span class="count">글 {{post_count}}편</span>
+      </div>
+
+      <ul class="cards">
+
+{{cards}}
+
+
+      </ul>
+
+      <div class="strip">
+        <p class="strip-label">{{strip_label}}</p>
+{{strip}}
+      </div>
+
+    </section>
+
+  </div>
+</main>
+
+{{> footer}}
+
+</body>
+</html>

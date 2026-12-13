@@ -108,18 +108,18 @@
         <p>컴퓨터는 점점 사람처럼 말하게 될 거다. 0.2초도 언젠가 따라잡겠지. 그래도 화면 너머에서 손을 잡아줄 수는 없다.</p>
         <p>돌아보면 가장 힘들었던 순간에 남아 있는 건, 옆에 앉아 있던 사람의 온도다. 말로 다 못한 것들도 그 곁에 있었고, 그게 사람을 다시 세운다.</p>
         <p>말이 다 닿지 않아도 괜찮은 이유는, 나를 다 아시는 분이 계시기 때문이다. 오늘도 못다한 말씀을 그분 앞에 마저 드리고 온다.</p>
-        <details class="refs-toggle">
+        <details class="refs-toggle" id="references">
           <summary>참고한 이야기 (9편)</summary>
           <ul class="refs">
-          <li>김정운, 『말하지 않고 말하기』(21세기북스, 2026)</li>
-          <li>Harvey Sacks, Emanuel Schegloff &amp; Gail Jefferson (1974), "A Simplest Systematics for the Organization of Turn-Taking in Conversation", Language</li>
-          <li>Stephen C. Levinson &amp; Francisco Torreira (2015), "Timing in turn-taking and its implications for processing models of language", Frontiers in Psychology</li>
-          <li>Gregg A. Castellucci et al. (2022), "A speech planning network for interactive language use", Nature</li>
-          <li>Sara Bögels, Marisa Casillas &amp; Stephen C. Levinson (2018), "Planning versus comprehension in turn-taking: Fast responders show reduced anticipatory processing of the question", Neuropsychologia</li>
-          <li>Tanya Stivers et al. (2009), "Universals and cultural variation in turn-taking in conversation", PNAS</li>
-          <li>Harry F. Harlow (1958), "The Nature of Love", American Psychologist</li>
-          <li>Ronald Melzack &amp; Patrick D. Wall (1965), "Pain Mechanisms: A New Theory", Science</li>
-          <li>Mehrabian, A. (1971), Silent Messages, Wadsworth.</li>
+          <li id="ref-김정운-2026">김정운, 『말하지 않고 말하기』(21세기북스, 2026)</li>
+          <li id="ref-sacks-1974">Harvey Sacks, Emanuel Schegloff &amp; Gail Jefferson (1974), "A Simplest Systematics for the Organization of Turn-Taking in Conversation", Language</li>
+          <li id="ref-levinson-2015">Stephen C. Levinson &amp; Francisco Torreira (2015), "Timing in turn-taking and its implications for processing models of language", Frontiers in Psychology</li>
+          <li id="ref-castellucci-2022">Gregg A. Castellucci et al. (2022), "A speech planning network for interactive language use", Nature</li>
+          <li id="ref-bgels-2018">Sara Bögels, Marisa Casillas &amp; Stephen C. Levinson (2018), "Planning versus comprehension in turn-taking: Fast responders show reduced anticipatory processing of the question", Neuropsychologia</li>
+          <li id="ref-stivers-2009">Tanya Stivers et al. (2009), "Universals and cultural variation in turn-taking in conversation", PNAS</li>
+          <li id="ref-harlow-1958">Harry F. Harlow (1958), "The Nature of Love", American Psychologist</li>
+          <li id="ref-melzack-1965">Ronald Melzack &amp; Patrick D. Wall (1965), "Pain Mechanisms: A New Theory", Science</li>
+          <li id="ref-mehrabian-1971">Mehrabian, A. (1971), Silent Messages, Wadsworth.</li>
           </ul>
         </details>
       </div>
@@ -141,5 +141,16 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
   onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function () {
+  var hash = window.location.hash;
+  if (hash !== '#references' && hash.indexOf('#ref-') !== 0) return;
+  var refs = document.getElementById('references');
+  if (!refs) return;
+  refs.open = true;
+  var target = document.getElementById(decodeURIComponent(hash.slice(1)));
+  if (target) target.scrollIntoView({ block: 'center' });
+})();
+</script>
 </body>
 </html>

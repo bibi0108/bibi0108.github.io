@@ -1,8 +1,24 @@
         <li class="{{weight}}" data-cat="{{category}}">
-          <a class="block cat-{{category}}" href="{{href}}">
-            <div class="block-top"><span class="block-cat"><span class="dot" aria-hidden="true"></span>{{category_label}}</span><span class="block-ch">{{episode}}</span><span class="block-state">{{state}}</span></div>
-            <h3>{{title}}</h3>
-            <p>{{body}}</p>
-            <span class="block-link">이 질문이 들어간 글 →</span>
-          </a>
+          <div class="block cat-{{category}}">
+            <a class="block-main" href="{{href}}">
+              <div class="block-top"><span class="block-cat"><span class="dot" aria-hidden="true"></span>{{category_label}}</span><span class="block-ch">{{episode}}</span><span class="block-state">{{state}}</span></div>
+              <h3>{{title}}</h3>
+              <p>{{body}}</p>
+            </a>
+            <div class="block-foot">
+              <a class="block-link" href="{{href}}">이 질문이 들어간 글 →</a>
+              <a class="block-manual" href="{{ref_href}}" target="_blank" rel="noopener" title="{{ref_title}}" aria-label="이 질문의 출처: {{ref_title}}">
+                <svg class="manual-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect class="manual-cover" x="4.4" y="5.6" width="15.2" height="14" rx="2.2"/>
+                  <g class="manual-studs">
+                    <rect x="6.6" y="3.4" width="4.4" height="3.2" rx="1.1"/>
+                    <rect x="11.6" y="3.4" width="4.4" height="3.2" rx="1.1"/>
+                    <rect x="16.6" y="3.4" width="1.6" height="3.2" rx="0.8"/>
+                  </g>
+                  <path class="manual-lines" d="M7.2 10.2h9.6M7.2 13h9.6M7.2 15.8h6.2"/>
+                </svg>
+                <span>설명서</span>{{ref_year}}
+              </a>
+            </div>
+          </div>
         </li>

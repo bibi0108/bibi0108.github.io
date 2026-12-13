@@ -146,11 +146,14 @@ class Site:
         if not refs or not refs["ids"]:
             return []
         lines = [
-            '        <details class="refs-toggle">',
+            '        <details class="refs-toggle" id="references">',
             "          <summary>%s</summary>" % esc(refs["summary"]),
             '          <ul class="refs">',
         ]
-        lines += ["          <li>%s</li>" % self.reference_html(rid) for rid in refs["ids"]]
+        lines += [
+            '          <li id="ref-%s">%s</li>' % (esc(rid), self.reference_html(rid))
+            for rid in refs["ids"]
+        ]
         lines.append("          </ul>")
         if refs.get("note"):
             lines.append('          <p class="refs-note">%s</p>' % esc(refs["note"]))
@@ -302,8 +305,48 @@ class Site:
         )
         return self.renderer.render("index.html", ctx)
 
-    def filter_buttons(self) -> str:
-        labels = {f["filter"]: f["label"] for f in self.blocks["filters"]}
+    def block_counts(self) -> dict[str, int]:
+        """Count the blocks per filter so no number is kept by hand."""
+        counts = {f["filter"]: 0 for f in self.blocks["filters"]}
+        for item in self.blocks["items"]:
+            counts[item["category"]] = counts.get(item["category"], 0) + 1
+        counts["all"] = len(self.blocks["items"])
+        return counts
+
+    @staticmethod
+    def fill_total(text: str, total: int) -> str:
+        """Replace the ``{total}`` placeholder with the current block count."""
+        return text.replace("{total}", str(total))
+
+    def block_source(self, item: dict) -> tuple[str, str, str]:
+        """Where a block's manual button goes: the source, or the post's reference list.
+
+        ``ref_id`` points into ``data/references.json``. The first link is the
+        original paper or code; a source without a link (a book, a Korean
+        journal entry recorded without a URL) falls back to the exact entry in
+        the post's ``#references`` list. ``ref_url`` is an explicit override for
+        a block whose post keeps no reference list at all.
+        """
+        href = item.get("ref_url") or ""
+        title = item.get("ref_title") or ""
+        year = item.get("ref_year") or ""
+        rid = item.get("ref_id")
+        if rid:
+            ref = self.refs[rid]
+            title = re.sub(r"\s*\{\d+\}", "", ref.get("text", "")).strip().rstrip(",").strip()
+            year = ref.get("year") or year
+            links = ref.get("links") or ([ref["url"]] if ref.get("url") else [])
+            if links:
+                href = links[0]
+            elif not href:
+                href = "%s#ref-%s" % (item["href"], rid)
+        if not href:
+            href = item["href"] + "#references"
+        if not title:
+            title = "이 글로" if item.get("ref_url") else "이 글의 참고한 자료"
+        return href, title, str(year) if year else ""
+
+    def filter_buttons(self, counts: dict[str, int]) -> str:
         out = []
         for f in self.blocks["filters"]:
             ctx = {
@@ -312,16 +355,16 @@ class Site:
                 "pressed": "true" if f["filter"] == "all" else "false",
                 "dot": "" if f["filter"] == "all" else '<span class="dot" aria-hidden="true"></span>',
                 "label": esc(f["label"]),
-                "count": f["count"],
+                "count": counts[f["filter"]],
             }
             out.append(self.renderer.render("partials/filter_button.html", ctx).rstrip("\n"))
-        del labels
         return "\n".join(out) + "\n"
 
     def block_cards(self) -> str:
         labels = {f["filter"]: f["label"] for f in self.blocks["filters"]}
         out = []
         for item in self.blocks["items"]:
+            ref_href, ref_title, ref_year = self.block_source(item)
             ctx = {
                 "weight": item["weight"],
                 "category": item["category"],
@@ -331,6 +374,9 @@ class Site:
                 "state": esc(item["state"]),
                 "title": item["title_html"],
                 "body": item["body_html"],
+                "ref_href": esc(ref_href),
+                "ref_title": esc(ref_title),
+                "ref_year": '<span class="manual-year">%s</span>' % esc(ref_year) if ref_year else "",
             }
             out.append(self.renderer.render("partials/block_card.html", ctx).rstrip("\n"))
         return "\n\n".join(out)
@@ -338,11 +384,12 @@ class Site:
     def blocks_page(self) -> str:
         data = self.blocks
         total = len(data["items"])
+        counts = self.block_counts()
         ctx = self.page_head(
             title="질문 블록 — " + SITE,
-            description=esc(data["description"]),
+            description=esc(self.fill_total(data["description"], total)),
             og_title="질문 블록 — " + SITE,
-            og_description=esc(data["og_description"]),
+            og_description=esc(self.fill_total(data["og_description"], total)),
             og_type="website",
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
             url="%s/blocks.html" % BASE_URL,
@@ -359,9 +406,9 @@ class Site:
                 "footer_extra": "    <span>© 2026 김은모 (bibi0108)</span>\n",
                 "eyebrow": esc(data["eyebrow"]),
                 "heading": esc(data["heading"]),
-                "subtitle": esc(data["subtitle"]),
+                "subtitle": esc(self.fill_total(data["subtitle"], total)),
                 "hero_note": esc(data["hero_note"]),
-                "filters": self.filter_buttons(),
+                "filters": self.filter_buttons(counts),
                 "total": total,
                 "blocks": self.block_cards(),
                 "note": esc(data["note"]),
@@ -443,6 +490,23 @@ class Site:
         orders = [(p["home"].get("order"), p["slug"]) for p in self.posts if p.get("home")]
         if len({order for order, _ in orders}) != len(orders):
             problems.append("two posts share the same home.order: %s" % sorted(orders))
+        by_href = {"posts/%s.html" % post["slug"]: post for post in self.posts}
+        filters = {f["filter"] for f in self.blocks["filters"]}
+        for item in self.blocks["items"]:
+            title = item.get("title_html", "?")
+            if item["category"] not in filters or item["category"] == "all":
+                problems.append("block %r has unknown category %r" % (title, item["category"]))
+            post = by_href.get(item["href"])
+            if post is None:
+                problems.append("block %r links to unknown post %r" % (title, item["href"]))
+            rid = item.get("ref_id")
+            if rid:
+                if rid not in known:
+                    problems.append("block %r cites unknown reference id %r" % (title, rid))
+                elif post and rid not in (post.get("references") or {}).get("ids", []):
+                    problems.append(
+                        "block %r cites %r, which %s does not list" % (title, rid, post["slug"])
+                    )
         return problems
 
 

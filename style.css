@@ -707,23 +707,117 @@ article.post {
   text-wrap: balance;
 }
 
+.block-main {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.block-main:focus-visible {
+  outline: 2px solid var(--cat);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
 .block p {
-  margin: 0 0 14px;
+  margin: 0 0 13px;
   font-size: 0.88rem;
   line-height: 1.72;
   color: var(--ink-soft);
 }
 
-.block-link {
+.block-foot {
   margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.block-link {
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--muted);
   letter-spacing: -0.01em;
+  text-decoration: none;
 }
 
 .block:hover .block-link {
   color: var(--cat-ink);
+}
+
+.block-link:hover {
+  color: var(--cat-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 레고 조립 설명서 버튼 — 답 아래에서 그 질문의 출처로 간다 */
+.block-manual {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px 4px 7px;
+  border: 1px solid var(--cat);
+  border-radius: 7px;
+  background: var(--cat-bg);
+  color: var(--cat-ink);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  box-shadow: inset 0 -2px 0 rgba(90, 70, 50, 0.05);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+}
+
+.block-manual:hover {
+  background: #FFFDF7;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 0 var(--cat);
+}
+
+.block-manual:active {
+  transform: translateY(0);
+  box-shadow: inset 0 -2px 0 rgba(90, 70, 50, 0.05);
+}
+
+.block-manual:focus-visible {
+  outline: 2px solid var(--cat);
+  outline-offset: 2px;
+}
+
+.manual-icon {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+
+.manual-cover {
+  fill: #FFFDF7;
+  stroke: currentColor;
+  stroke-width: 1.3;
+}
+
+.manual-studs {
+  fill: currentColor;
+  opacity: 0.78;
+}
+
+.manual-lines {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.15;
+  stroke-linecap: round;
+  opacity: 0.45;
+}
+
+.manual-year {
+  margin-left: -1px;
+  font-size: 0.66rem;
+  font-weight: 500;
+  opacity: 0.62;
 }
 
 .blocks-note {
@@ -889,6 +983,12 @@ article.post {
 
   .block p { font-size: 0.85rem; }
 
+  .block-foot { gap: 6px; }
+
+  .block-manual { font-size: 0.7rem; padding: 5px 8px 4px 6px; }
+
+  .manual-icon { width: 16px; height: 16px; }
+
   .filter { font-size: 0.8rem; padding: 9px 12px 8px; }
 
   .filter-sep { display: none; }
@@ -909,6 +1009,8 @@ article.post {
   .card { transition: none; }
   .block { transition: none; }
   .block:hover { transform: none; }
+  .block-manual { transition: none; }
+  .block-manual:hover { transform: none; box-shadow: inset 0 -2px 0 rgba(90, 70, 50, 0.05); }
   .post-body .refs-toggle > summary,
   .post-body .refs-toggle > summary::before { transition: none; }
 }

@@ -23,5 +23,16 @@
 
 {{> footer}}
 
-{{scripts}}</body>
+{{scripts}}<script>
+(function () {
+  var hash = window.location.hash;
+  if (hash !== '#references' && hash.indexOf('#ref-') !== 0) return;
+  var refs = document.getElementById('references');
+  if (!refs) return;
+  refs.open = true;
+  var target = document.getElementById(decodeURIComponent(hash.slice(1)));
+  if (target) target.scrollIntoView({ block: 'center' });
+})();
+</script>
+</body>
 </html>

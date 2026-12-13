@@ -1,28 +1,37 @@
 {
   "references": {
     "cowan-2001": {
-      "text": "작업기억 4칸 법칙: Nelson Cowan (2001), \"The magical number 4 in short-term memory\", Behavioral and Brain Sciences",
-      "links": [],
+      "text": "작업기억 4칸 법칙: Nelson Cowan (2001), \"The magical number 4 in short-term memory\", Behavioral and Brain Sciences, {0}",
+      "links": [
+        "https://doi.org/10.1017/S0140525X01003922"
+      ],
       "year": 2001,
-      "html": "작업기억 4칸 법칙: Nelson Cowan (2001), &quot;The magical number 4 in short-term memory&quot;, Behavioral and Brain Sciences"
+      "html": "작업기억 4칸 법칙: Nelson Cowan (2001), &quot;The magical number 4 in short-term memory&quot;, Behavioral and Brain Sciences, <a href=\"https://doi.org/10.1017/S0140525X01003922\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1017/S0140525X01003922</a>"
     },
     "mcclelland-1995": {
-      "text": "해마와 신피질의 역할 분담(상보적 학습 시스템): J. L. McClelland, B. L. McNaughton & R. C. O'Reilly (1995), Psychological Review",
-      "links": [],
+      "text": "해마와 신피질의 역할 분담(상보적 학습 시스템): J. L. McClelland, B. L. McNaughton & R. C. O'Reilly (1995), Psychological Review, {0}",
+      "links": [
+        "https://doi.org/10.1037/0033-295X.102.3.419"
+      ],
       "year": 1995,
-      "html": "해마와 신피질의 역할 분담(상보적 학습 시스템): J. L. McClelland, B. L. McNaughton &amp; R. C. O&#x27;Reilly (1995), Psychological Review"
+      "html": "해마와 신피질의 역할 분담(상보적 학습 시스템): J. L. McClelland, B. L. McNaughton &amp; R. C. O&#x27;Reilly (1995), Psychological Review, <a href=\"https://doi.org/10.1037/0033-295X.102.3.419\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/0033-295X.102.3.419</a>"
     },
     "nader-2000": {
-      "text": "꺼낼 때마다 다시 쓰이는 기억(재구성): Karim Nader, Glenn E. Schafe & Joseph E. Le Doux (2000), Nature",
-      "links": [],
+      "text": "꺼낼 때마다 다시 쓰이는 기억(재구성): Karim Nader, Glenn E. Schafe & Joseph E. Le Doux (2000), Nature, {0}",
+      "links": [
+        "https://doi.org/10.1038/35021052"
+      ],
       "year": 2000,
-      "html": "꺼낼 때마다 다시 쓰이는 기억(재구성): Karim Nader, Glenn E. Schafe &amp; Joseph E. Le Doux (2000), Nature"
+      "html": "꺼낼 때마다 다시 쓰이는 기억(재구성): Karim Nader, Glenn E. Schafe &amp; Joseph E. Le Doux (2000), Nature, <a href=\"https://doi.org/10.1038/35021052\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/35021052</a>"
     },
     "yang-2024": {
-      "text": "최신 기억 공고화 연구: Wannan Yang et al. (2024), \"Selection of experience for memory by hippocampal sharp wave ripples\", Science / Heath L. Robinson et al. (2025), \"Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep\", Neuron",
-      "links": [],
+      "text": "최신 기억 공고화 연구: Wannan Yang et al. (2024), \"Selection of experience for memory by hippocampal sharp wave ripples\", Science, {0} / Heath L. Robinson et al. (2025), \"Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep\", Neuron, {1}",
+      "links": [
+        "https://doi.org/10.1126/science.adk8261",
+        "https://doi.org/10.1016/j.neuron.2025.10.003"
+      ],
       "year": 2024,
-      "html": "최신 기억 공고화 연구: Wannan Yang et al. (2024), &quot;Selection of experience for memory by hippocampal sharp wave ripples&quot;, Science / Heath L. Robinson et al. (2025), &quot;Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep&quot;, Neuron"
+      "html": "최신 기억 공고화 연구: Wannan Yang et al. (2024), &quot;Selection of experience for memory by hippocampal sharp wave ripples&quot;, Science, <a href=\"https://doi.org/10.1126/science.adk8261\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1126/science.adk8261</a> / Heath L. Robinson et al. (2025), &quot;Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep&quot;, Neuron, <a href=\"https://doi.org/10.1016/j.neuron.2025.10.003\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.neuron.2025.10.003</a>"
     },
     "김정운-2026": {
       "text": "김정운, 『말하지 않고 말하기』(21세기북스, 2026)",
@@ -31,46 +40,60 @@
       "html": "김정운, 『말하지 않고 말하기』(21세기북스, 2026)"
     },
     "sacks-1974": {
-      "text": "Harvey Sacks, Emanuel Schegloff & Gail Jefferson (1974), \"A Simplest Systematics for the Organization of Turn-Taking in Conversation\", Language",
-      "links": [],
+      "text": "Harvey Sacks, Emanuel Schegloff & Gail Jefferson (1974), \"A Simplest Systematics for the Organization of Turn-Taking in Conversation\", Language, {0}",
+      "links": [
+        "https://doi.org/10.2307/412243"
+      ],
       "year": 1974,
-      "html": "Harvey Sacks, Emanuel Schegloff &amp; Gail Jefferson (1974), &quot;A Simplest Systematics for the Organization of Turn-Taking in Conversation&quot;, Language"
+      "html": "Harvey Sacks, Emanuel Schegloff &amp; Gail Jefferson (1974), &quot;A Simplest Systematics for the Organization of Turn-Taking in Conversation&quot;, Language, <a href=\"https://doi.org/10.2307/412243\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.2307/412243</a>"
     },
     "levinson-2015": {
-      "text": "Stephen C. Levinson & Francisco Torreira (2015), \"Timing in turn-taking and its implications for processing models of language\", Frontiers in Psychology",
-      "links": [],
+      "text": "Stephen C. Levinson & Francisco Torreira (2015), \"Timing in turn-taking and its implications for processing models of language\", Frontiers in Psychology, {0}",
+      "links": [
+        "https://doi.org/10.3389/fpsyg.2015.00731"
+      ],
       "year": 2015,
-      "html": "Stephen C. Levinson &amp; Francisco Torreira (2015), &quot;Timing in turn-taking and its implications for processing models of language&quot;, Frontiers in Psychology"
+      "html": "Stephen C. Levinson &amp; Francisco Torreira (2015), &quot;Timing in turn-taking and its implications for processing models of language&quot;, Frontiers in Psychology, <a href=\"https://doi.org/10.3389/fpsyg.2015.00731\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3389/fpsyg.2015.00731</a>"
     },
     "castellucci-2022": {
-      "text": "Gregg A. Castellucci et al. (2022), \"A speech planning network for interactive language use\", Nature",
-      "links": [],
+      "text": "Gregg A. Castellucci et al. (2022), \"A speech planning network for interactive language use\", Nature, {0}",
+      "links": [
+        "https://doi.org/10.1038/s41586-021-04270-z"
+      ],
       "year": 2022,
-      "html": "Gregg A. Castellucci et al. (2022), &quot;A speech planning network for interactive language use&quot;, Nature"
+      "html": "Gregg A. Castellucci et al. (2022), &quot;A speech planning network for interactive language use&quot;, Nature, <a href=\"https://doi.org/10.1038/s41586-021-04270-z\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/s41586-021-04270-z</a>"
     },
     "bgels-2018": {
-      "text": "Sara Bögels, Marisa Casillas & Stephen C. Levinson (2018), \"Planning versus comprehension in turn-taking: Fast responders show reduced anticipatory processing of the question\", Neuropsychologia",
-      "links": [],
+      "text": "Sara Bögels, Marisa Casillas & Stephen C. Levinson (2018), \"Planning versus comprehension in turn-taking: Fast responders show reduced anticipatory processing of the question\", Neuropsychologia, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.neuropsychologia.2017.12.028"
+      ],
       "year": 2018,
-      "html": "Sara Bögels, Marisa Casillas &amp; Stephen C. Levinson (2018), &quot;Planning versus comprehension in turn-taking: Fast responders show reduced anticipatory processing of the question&quot;, Neuropsychologia"
+      "html": "Sara Bögels, Marisa Casillas &amp; Stephen C. Levinson (2018), &quot;Planning versus comprehension in turn-taking: Fast responders show reduced anticipatory processing of the question&quot;, Neuropsychologia, <a href=\"https://doi.org/10.1016/j.neuropsychologia.2017.12.028\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.neuropsychologia.2017.12.028</a>"
     },
     "stivers-2009": {
-      "text": "Tanya Stivers et al. (2009), \"Universals and cultural variation in turn-taking in conversation\", PNAS",
-      "links": [],
+      "text": "Tanya Stivers et al. (2009), \"Universals and cultural variation in turn-taking in conversation\", PNAS, {0}",
+      "links": [
+        "https://doi.org/10.1073/pnas.0903616106"
+      ],
       "year": 2009,
-      "html": "Tanya Stivers et al. (2009), &quot;Universals and cultural variation in turn-taking in conversation&quot;, PNAS"
+      "html": "Tanya Stivers et al. (2009), &quot;Universals and cultural variation in turn-taking in conversation&quot;, PNAS, <a href=\"https://doi.org/10.1073/pnas.0903616106\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1073/pnas.0903616106</a>"
     },
     "harlow-1958": {
-      "text": "Harry F. Harlow (1958), \"The Nature of Love\", American Psychologist",
-      "links": [],
+      "text": "Harry F. Harlow (1958), \"The Nature of Love\", American Psychologist, {0}",
+      "links": [
+        "https://doi.org/10.1037/h0047884"
+      ],
       "year": 1958,
-      "html": "Harry F. Harlow (1958), &quot;The Nature of Love&quot;, American Psychologist"
+      "html": "Harry F. Harlow (1958), &quot;The Nature of Love&quot;, American Psychologist, <a href=\"https://doi.org/10.1037/h0047884\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1037/h0047884</a>"
     },
     "melzack-1965": {
-      "text": "Ronald Melzack & Patrick D. Wall (1965), \"Pain Mechanisms: A New Theory\", Science",
-      "links": [],
+      "text": "Ronald Melzack & Patrick D. Wall (1965), \"Pain Mechanisms: A New Theory\", Science, {0}",
+      "links": [
+        "https://doi.org/10.1126/science.150.3699.971"
+      ],
       "year": 1965,
-      "html": "Ronald Melzack &amp; Patrick D. Wall (1965), &quot;Pain Mechanisms: A New Theory&quot;, Science"
+      "html": "Ronald Melzack &amp; Patrick D. Wall (1965), &quot;Pain Mechanisms: A New Theory&quot;, Science, <a href=\"https://doi.org/10.1126/science.150.3699.971\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1126/science.150.3699.971</a>"
     },
     "mehrabian-1971": {
       "text": "Mehrabian, A. (1971), Silent Messages, Wadsworth.",
@@ -79,280 +102,372 @@
       "html": "Mehrabian, A. (1971), Silent Messages, Wadsworth."
     },
     "johnson-1989": {
-      "text": "Johnson, J. S. & Newport, E. L. (1989), \"Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language\", Cognitive Psychology 21(1)",
-      "links": [],
+      "text": "Johnson, J. S. & Newport, E. L. (1989), \"Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language\", Cognitive Psychology 21(1), {0}",
+      "links": [
+        "https://doi.org/10.1016/0010-0285(89)90003-0"
+      ],
       "year": 1989,
-      "html": "Johnson, J. S. &amp; Newport, E. L. (1989), &quot;Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language&quot;, Cognitive Psychology 21(1)"
+      "html": "Johnson, J. S. &amp; Newport, E. L. (1989), &quot;Critical period effects in second language learning: The influence of maturational state on the acquisition of English as a second language&quot;, Cognitive Psychology 21(1), <a href=\"https://doi.org/10.1016/0010-0285(89)90003-0\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/0010-0285(89)90003-0</a>"
     },
     "birdsong-2001": {
-      "text": "Birdsong, D. & Molis, M. (2001), \"On the evidence for maturational constraints in second-language acquisition\", Journal of Memory and Language 44(2)",
-      "links": [],
+      "text": "Birdsong, D. & Molis, M. (2001), \"On the evidence for maturational constraints in second-language acquisition\", Journal of Memory and Language 44(2), {0}",
+      "links": [
+        "https://doi.org/10.1006/jmla.2000.2750"
+      ],
       "year": 2001,
-      "html": "Birdsong, D. &amp; Molis, M. (2001), &quot;On the evidence for maturational constraints in second-language acquisition&quot;, Journal of Memory and Language 44(2)"
+      "html": "Birdsong, D. &amp; Molis, M. (2001), &quot;On the evidence for maturational constraints in second-language acquisition&quot;, Journal of Memory and Language 44(2), <a href=\"https://doi.org/10.1006/jmla.2000.2750\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1006/jmla.2000.2750</a>"
     },
     "hartshorne-2018": {
-      "text": "Hartshorne, J. K., Tenenbaum, J. B. & Pinker, S. (2018), \"A critical period for second language acquisition: Evidence from 2/3 million English speakers\", Cognition 177",
-      "links": [],
+      "text": "Hartshorne, J. K., Tenenbaum, J. B. & Pinker, S. (2018), \"A critical period for second language acquisition: Evidence from 2/3 million English speakers\", Cognition 177, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.cognition.2018.04.007"
+      ],
       "year": 2018,
-      "html": "Hartshorne, J. K., Tenenbaum, J. B. &amp; Pinker, S. (2018), &quot;A critical period for second language acquisition: Evidence from 2/3 million English speakers&quot;, Cognition 177"
+      "html": "Hartshorne, J. K., Tenenbaum, J. B. &amp; Pinker, S. (2018), &quot;A critical period for second language acquisition: Evidence from 2/3 million English speakers&quot;, Cognition 177, <a href=\"https://doi.org/10.1016/j.cognition.2018.04.007\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.cognition.2018.04.007</a>"
     },
     "knudsen-2004": {
-      "text": "Knudsen, E. I. (2004), \"Sensitive periods in the development of the brain and behavior\", Journal of Cognitive Neuroscience 16(8)",
-      "links": [],
+      "text": "Knudsen, E. I. (2004), \"Sensitive periods in the development of the brain and behavior\", Journal of Cognitive Neuroscience 16(8), {0}",
+      "links": [
+        "https://doi.org/10.1162/0898929042304796"
+      ],
       "year": 2004,
-      "html": "Knudsen, E. I. (2004), &quot;Sensitive periods in the development of the brain and behavior&quot;, Journal of Cognitive Neuroscience 16(8)"
+      "html": "Knudsen, E. I. (2004), &quot;Sensitive periods in the development of the brain and behavior&quot;, Journal of Cognitive Neuroscience 16(8), <a href=\"https://doi.org/10.1162/0898929042304796\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1162/0898929042304796</a>"
     },
     "oyama-1976": {
-      "text": "Oyama, S. (1976), \"A sensitive period for the acquisition of a nonnative phonological system\", Journal of Psycholinguistic Research 5(3)",
-      "links": [],
+      "text": "Oyama, S. (1976), \"A sensitive period for the acquisition of a nonnative phonological system\", Journal of Psycholinguistic Research 5(3), {0}",
+      "links": [
+        "https://doi.org/10.1007/BF01067377"
+      ],
       "year": 1976,
-      "html": "Oyama, S. (1976), &quot;A sensitive period for the acquisition of a nonnative phonological system&quot;, Journal of Psycholinguistic Research 5(3)"
+      "html": "Oyama, S. (1976), &quot;A sensitive period for the acquisition of a nonnative phonological system&quot;, Journal of Psycholinguistic Research 5(3), <a href=\"https://doi.org/10.1007/BF01067377\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/BF01067377</a>"
     },
     "flege-1999": {
-      "text": "Flege, J. E., Yeni-Komshian, G. H. & Liu, S. (1999), \"Age constraints on second-language acquisition\", Journal of Memory and Language 41(1)",
-      "links": [],
+      "text": "Flege, J. E., Yeni-Komshian, G. H. & Liu, S. (1999), \"Age constraints on second-language acquisition\", Journal of Memory and Language 41(1), {0}",
+      "links": [
+        "https://doi.org/10.1006/jmla.1999.2638"
+      ],
       "year": 1999,
-      "html": "Flege, J. E., Yeni-Komshian, G. H. &amp; Liu, S. (1999), &quot;Age constraints on second-language acquisition&quot;, Journal of Memory and Language 41(1)"
+      "html": "Flege, J. E., Yeni-Komshian, G. H. &amp; Liu, S. (1999), &quot;Age constraints on second-language acquisition&quot;, Journal of Memory and Language 41(1), <a href=\"https://doi.org/10.1006/jmla.1999.2638\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1006/jmla.1999.2638</a>"
     },
     "granena-2013": {
-      "text": "Granena, G. & Long, M. H. (2013), \"Age of onset, length of residence, language aptitude, and ultimate L2 attainment in three linguistic domains\", Second Language Research 29(3)",
-      "links": [],
+      "text": "Granena, G. & Long, M. H. (2013), \"Age of onset, length of residence, language aptitude, and ultimate L2 attainment in three linguistic domains\", Second Language Research 29(3), {0}",
+      "links": [
+        "https://doi.org/10.1177/0267658312461497"
+      ],
       "year": 2013,
-      "html": "Granena, G. &amp; Long, M. H. (2013), &quot;Age of onset, length of residence, language aptitude, and ultimate L2 attainment in three linguistic domains&quot;, Second Language Research 29(3)"
+      "html": "Granena, G. &amp; Long, M. H. (2013), &quot;Age of onset, length of residence, language aptitude, and ultimate L2 attainment in three linguistic domains&quot;, Second Language Research 29(3), <a href=\"https://doi.org/10.1177/0267658312461497\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/0267658312461497</a>"
     },
     "huang-2011": {
-      "text": "Huang, B. H. & Jun, S.-A. (2011), \"The effect of age on the acquisition of second language prosody\", Language and Speech 54(3)",
-      "links": [],
+      "text": "Huang, B. H. & Jun, S.-A. (2011), \"The effect of age on the acquisition of second language prosody\", Language and Speech 54(3), {0}",
+      "links": [
+        "https://doi.org/10.1177/0023830911402599"
+      ],
       "year": 2011,
-      "html": "Huang, B. H. &amp; Jun, S.-A. (2011), &quot;The effect of age on the acquisition of second language prosody&quot;, Language and Speech 54(3)"
+      "html": "Huang, B. H. &amp; Jun, S.-A. (2011), &quot;The effect of age on the acquisition of second language prosody&quot;, Language and Speech 54(3), <a href=\"https://doi.org/10.1177/0023830911402599\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/0023830911402599</a>"
     },
     "weber-fox-1996": {
-      "text": "Weber-Fox, C. M. & Neville, H. J. (1996), \"Maturational constraints on functional specializations for language processing: ERP and behavioral evidence in bilingual speakers\", Journal of Cognitive Neuroscience 8(3)",
-      "links": [],
+      "text": "Weber-Fox, C. M. & Neville, H. J. (1996), \"Maturational constraints on functional specializations for language processing: ERP and behavioral evidence in bilingual speakers\", Journal of Cognitive Neuroscience 8(3), {0}",
+      "links": [
+        "https://doi.org/10.1162/jocn.1996.8.3.231"
+      ],
       "year": 1996,
-      "html": "Weber-Fox, C. M. &amp; Neville, H. J. (1996), &quot;Maturational constraints on functional specializations for language processing: ERP and behavioral evidence in bilingual speakers&quot;, Journal of Cognitive Neuroscience 8(3)"
+      "html": "Weber-Fox, C. M. &amp; Neville, H. J. (1996), &quot;Maturational constraints on functional specializations for language processing: ERP and behavioral evidence in bilingual speakers&quot;, Journal of Cognitive Neuroscience 8(3), <a href=\"https://doi.org/10.1162/jocn.1996.8.3.231\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1162/jocn.1996.8.3.231</a>"
     },
     "winkler-1999": {
-      "text": "Winkler, I. et al. (1999), \"Brain responses reveal the learning of foreign language phonemes\", Psychophysiology 36(5)",
-      "links": [],
+      "text": "Winkler, I. et al. (1999), \"Brain responses reveal the learning of foreign language phonemes\", Psychophysiology 36(5), {0}",
+      "links": [
+        "https://doi.org/10.1111/1469-8986.3650638"
+      ],
       "year": 1999,
-      "html": "Winkler, I. et al. (1999), &quot;Brain responses reveal the learning of foreign language phonemes&quot;, Psychophysiology 36(5)"
+      "html": "Winkler, I. et al. (1999), &quot;Brain responses reveal the learning of foreign language phonemes&quot;, Psychophysiology 36(5), <a href=\"https://doi.org/10.1111/1469-8986.3650638\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/1469-8986.3650638</a>"
     },
     "thierry-2007": {
-      "text": "Thierry, G. & Wu, Y. J. (2007), \"Brain potentials reveal unconscious translation during foreign-language comprehension\", PNAS 104(30)",
-      "links": [],
+      "text": "Thierry, G. & Wu, Y. J. (2007), \"Brain potentials reveal unconscious translation during foreign-language comprehension\", PNAS 104(30), {0}",
+      "links": [
+        "https://doi.org/10.1073/pnas.0609927104"
+      ],
       "year": 2007,
-      "html": "Thierry, G. &amp; Wu, Y. J. (2007), &quot;Brain potentials reveal unconscious translation during foreign-language comprehension&quot;, PNAS 104(30)"
+      "html": "Thierry, G. &amp; Wu, Y. J. (2007), &quot;Brain potentials reveal unconscious translation during foreign-language comprehension&quot;, PNAS 104(30), <a href=\"https://doi.org/10.1073/pnas.0609927104\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1073/pnas.0609927104</a>"
     },
     "abutalebi-2007": {
-      "text": "Abutalebi, J. & Green, D. (2007), \"Bilingual language production: The neurocognition of language representation and control\", Journal of Neurolinguistics 20(3)",
-      "links": [],
+      "text": "Abutalebi, J. & Green, D. (2007), \"Bilingual language production: The neurocognition of language representation and control\", Journal of Neurolinguistics 20(3), {0}",
+      "links": [
+        "https://doi.org/10.1016/j.jneuroling.2006.10.003"
+      ],
       "year": 2007,
-      "html": "Abutalebi, J. &amp; Green, D. (2007), &quot;Bilingual language production: The neurocognition of language representation and control&quot;, Journal of Neurolinguistics 20(3)"
+      "html": "Abutalebi, J. &amp; Green, D. (2007), &quot;Bilingual language production: The neurocognition of language representation and control&quot;, Journal of Neurolinguistics 20(3), <a href=\"https://doi.org/10.1016/j.jneuroling.2006.10.003\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.jneuroling.2006.10.003</a>"
     },
     "osterhout-2008": {
-      "text": "Osterhout, L. et al. (2008), \"Second-language learning and changes in the brain\", Journal of Neurolinguistics 21(6)",
-      "links": [],
+      "text": "Osterhout, L. et al. (2008), \"Second-language learning and changes in the brain\", Journal of Neurolinguistics 21(6), {0}",
+      "links": [
+        "https://doi.org/10.1016/j.jneuroling.2008.01.001"
+      ],
       "year": 2008,
-      "html": "Osterhout, L. et al. (2008), &quot;Second-language learning and changes in the brain&quot;, Journal of Neurolinguistics 21(6)"
+      "html": "Osterhout, L. et al. (2008), &quot;Second-language learning and changes in the brain&quot;, Journal of Neurolinguistics 21(6), <a href=\"https://doi.org/10.1016/j.jneuroling.2008.01.001\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.jneuroling.2008.01.001</a>"
     },
     "bowden-2013": {
-      "text": "Bowden, H. W., Steinhauer, K., Sanz, C. & Ullman, M. T. (2013), \"Native-like brain processing of syntax can be attained by university foreign language learners\", Neuropsychologia 51(13)",
-      "links": [],
+      "text": "Bowden, H. W., Steinhauer, K., Sanz, C. & Ullman, M. T. (2013), \"Native-like brain processing of syntax can be attained by university foreign language learners\", Neuropsychologia 51(13), {0}",
+      "links": [
+        "https://doi.org/10.1016/j.neuropsychologia.2013.09.004"
+      ],
       "year": 2013,
-      "html": "Bowden, H. W., Steinhauer, K., Sanz, C. &amp; Ullman, M. T. (2013), &quot;Native-like brain processing of syntax can be attained by university foreign language learners&quot;, Neuropsychologia 51(13)"
+      "html": "Bowden, H. W., Steinhauer, K., Sanz, C. &amp; Ullman, M. T. (2013), &quot;Native-like brain processing of syntax can be attained by university foreign language learners&quot;, Neuropsychologia 51(13), <a href=\"https://doi.org/10.1016/j.neuropsychologia.2013.09.004\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.neuropsychologia.2013.09.004</a>"
     },
     "mrtensson-2012": {
-      "text": "Mårtensson, J. et al. (2012), \"Growth of language-related brain areas after foreign language learning\", NeuroImage 63(1)",
-      "links": [],
+      "text": "Mårtensson, J. et al. (2012), \"Growth of language-related brain areas after foreign language learning\", NeuroImage 63(1), {0}",
+      "links": [
+        "https://doi.org/10.1016/j.neuroimage.2012.06.043"
+      ],
       "year": 2012,
-      "html": "Mårtensson, J. et al. (2012), &quot;Growth of language-related brain areas after foreign language learning&quot;, NeuroImage 63(1)"
+      "html": "Mårtensson, J. et al. (2012), &quot;Growth of language-related brain areas after foreign language learning&quot;, NeuroImage 63(1), <a href=\"https://doi.org/10.1016/j.neuroimage.2012.06.043\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.neuroimage.2012.06.043</a>"
     },
     "wei-2024": {
-      "text": "Wei, X. et al. (2024), \"White matter plasticity during second language learning within and across hemispheres\", PNAS 121(2)",
-      "links": [],
+      "text": "Wei, X. et al. (2024), \"White matter plasticity during second language learning within and across hemispheres\", PNAS 121(2), {0}",
+      "links": [
+        "https://doi.org/10.1073/pnas.2306286121"
+      ],
       "year": 2024,
-      "html": "Wei, X. et al. (2024), &quot;White matter plasticity during second language learning within and across hemispheres&quot;, PNAS 121(2)"
+      "html": "Wei, X. et al. (2024), &quot;White matter plasticity during second language learning within and across hemispheres&quot;, PNAS 121(2), <a href=\"https://doi.org/10.1073/pnas.2306286121\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1073/pnas.2306286121</a>"
     },
     "pliatsikas-2020": {
-      "text": "Pliatsikas, C. (2020), \"Understanding structural plasticity in the bilingual brain: The Dynamic Restructuring Model\", Bilingualism: Language and Cognition 23(2)",
-      "links": [],
+      "text": "Pliatsikas, C. (2020), \"Understanding structural plasticity in the bilingual brain: The Dynamic Restructuring Model\", Bilingualism: Language and Cognition 23(2), {0}",
+      "links": [
+        "https://doi.org/10.1017/S1366728919000130"
+      ],
       "year": 2020,
-      "html": "Pliatsikas, C. (2020), &quot;Understanding structural plasticity in the bilingual brain: The Dynamic Restructuring Model&quot;, Bilingualism: Language and Cognition 23(2)"
+      "html": "Pliatsikas, C. (2020), &quot;Understanding structural plasticity in the bilingual brain: The Dynamic Restructuring Model&quot;, Bilingualism: Language and Cognition 23(2), <a href=\"https://doi.org/10.1017/S1366728919000130\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1017/S1366728919000130</a>"
     },
     "nycz-2015": {
-      "text": "Nycz, J. (2015), \"Second dialect acquisition: A sociophonetic perspective\", Language and Linguistics Compass 9(11)",
-      "links": [],
+      "text": "Nycz, J. (2015), \"Second dialect acquisition: A sociophonetic perspective\", Language and Linguistics Compass 9(11), {0}",
+      "links": [
+        "https://doi.org/10.1111/lnc3.12163"
+      ],
       "year": 2015,
-      "html": "Nycz, J. (2015), &quot;Second dialect acquisition: A sociophonetic perspective&quot;, Language and Linguistics Compass 9(11)"
+      "html": "Nycz, J. (2015), &quot;Second dialect acquisition: A sociophonetic perspective&quot;, Language and Linguistics Compass 9(11), <a href=\"https://doi.org/10.1111/lnc3.12163\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/lnc3.12163</a>"
     },
     "evans-2007": {
-      "text": "Evans, B. G. & Iverson, P. (2007), \"Plasticity in vowel perception and production: A study of accent change in young adults\", Journal of the Acoustical Society of America 121(6)",
-      "links": [],
+      "text": "Evans, B. G. & Iverson, P. (2007), \"Plasticity in vowel perception and production: A study of accent change in young adults\", Journal of the Acoustical Society of America 121(6), {0}",
+      "links": [
+        "https://doi.org/10.1121/1.2722209"
+      ],
       "year": 2007,
-      "html": "Evans, B. G. &amp; Iverson, P. (2007), &quot;Plasticity in vowel perception and production: A study of accent change in young adults&quot;, Journal of the Acoustical Society of America 121(6)"
+      "html": "Evans, B. G. &amp; Iverson, P. (2007), &quot;Plasticity in vowel perception and production: A study of accent change in young adults&quot;, Journal of the Acoustical Society of America 121(6), <a href=\"https://doi.org/10.1121/1.2722209\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1121/1.2722209</a>"
     },
     "friederici-2011": {
-      "text": "Friederici, A. D. (2011), \"The brain basis of language processing: From structure to function\", Physiological Reviews 91(4)",
-      "links": [],
+      "text": "Friederici, A. D. (2011), \"The brain basis of language processing: From structure to function\", Physiological Reviews 91(4), {0}",
+      "links": [
+        "https://doi.org/10.1152/physrev.00006.2011"
+      ],
       "year": 2011,
-      "html": "Friederici, A. D. (2011), &quot;The brain basis of language processing: From structure to function&quot;, Physiological Reviews 91(4)"
+      "html": "Friederici, A. D. (2011), &quot;The brain basis of language processing: From structure to function&quot;, Physiological Reviews 91(4), <a href=\"https://doi.org/10.1152/physrev.00006.2011\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1152/physrev.00006.2011</a>"
     },
     "ross-2008": {
-      "text": "Ross, E. D. & Monnot, M. (2008), \"Neurology of affective prosody and its functional-anatomic organization in right hemisphere\", Brain and Language 104(1)",
-      "links": [],
+      "text": "Ross, E. D. & Monnot, M. (2008), \"Neurology of affective prosody and its functional-anatomic organization in right hemisphere\", Brain and Language 104(1), {0}",
+      "links": [
+        "https://doi.org/10.1016/j.bandl.2007.04.007"
+      ],
       "year": 2008,
-      "html": "Ross, E. D. &amp; Monnot, M. (2008), &quot;Neurology of affective prosody and its functional-anatomic organization in right hemisphere&quot;, Brain and Language 104(1)"
+      "html": "Ross, E. D. &amp; Monnot, M. (2008), &quot;Neurology of affective prosody and its functional-anatomic organization in right hemisphere&quot;, Brain and Language 104(1), <a href=\"https://doi.org/10.1016/j.bandl.2007.04.007\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.bandl.2007.04.007</a>"
     },
     "antoniou-2016": {
-      "text": "Antoniou, K., Grohmann, K. K., Kambanaros, M. & Katsos, N. (2016), \"The effect of childhood bilectalism and multilingualism on executive control\", Cognition 149",
-      "links": [],
+      "text": "Antoniou, K., Grohmann, K. K., Kambanaros, M. & Katsos, N. (2016), \"The effect of childhood bilectalism and multilingualism on executive control\", Cognition 149, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.cognition.2015.12.002"
+      ],
       "year": 2016,
-      "html": "Antoniou, K., Grohmann, K. K., Kambanaros, M. &amp; Katsos, N. (2016), &quot;The effect of childhood bilectalism and multilingualism on executive control&quot;, Cognition 149"
+      "html": "Antoniou, K., Grohmann, K. K., Kambanaros, M. &amp; Katsos, N. (2016), &quot;The effect of childhood bilectalism and multilingualism on executive control&quot;, Cognition 149, <a href=\"https://doi.org/10.1016/j.cognition.2015.12.002\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.cognition.2015.12.002</a>"
     },
     "kirk-2014": {
-      "text": "Kirk, N. W., Fiala, L., Scott-Brown, K. C. & Kempe, V. (2014), \"No evidence for reduced Simon cost in elderly bilinguals and bidialectals\", Journal of Cognitive Psychology 26(6)",
-      "links": [],
+      "text": "Kirk, N. W., Fiala, L., Scott-Brown, K. C. & Kempe, V. (2014), \"No evidence for reduced Simon cost in elderly bilinguals and bidialectals\", Journal of Cognitive Psychology 26(6), {0}",
+      "links": [
+        "https://doi.org/10.1080/20445911.2014.929580"
+      ],
       "year": 2014,
-      "html": "Kirk, N. W., Fiala, L., Scott-Brown, K. C. &amp; Kempe, V. (2014), &quot;No evidence for reduced Simon cost in elderly bilinguals and bidialectals&quot;, Journal of Cognitive Psychology 26(6)"
+      "html": "Kirk, N. W., Fiala, L., Scott-Brown, K. C. &amp; Kempe, V. (2014), &quot;No evidence for reduced Simon cost in elderly bilinguals and bidialectals&quot;, Journal of Cognitive Psychology 26(6), <a href=\"https://doi.org/10.1080/20445911.2014.929580\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1080/20445911.2014.929580</a>"
     },
     "김지혜-2025": {
-      "text": "김지혜 (2025), 「인칭대명사 '우리'의 단수적 용법 — 수, 격의 체계의 관점에서」, 국어학 114, 265–286",
-      "links": [],
+      "text": "김지혜 (2025), 「인칭대명사 '우리'의 단수적 용법 — 수, 격의 체계의 관점에서」, 국어학 114, 265–286, {0}",
+      "links": [
+        "https://doi.org/10.15811/jkl.2025..114.009"
+      ],
       "year": 2025,
-      "html": "김지혜 (2025), 「인칭대명사 &#x27;우리&#x27;의 단수적 용법 — 수, 격의 체계의 관점에서」, 국어학 114, 265–286"
+      "html": "김지혜 (2025), 「인칭대명사 &#x27;우리&#x27;의 단수적 용법 — 수, 격의 체계의 관점에서」, 국어학 114, 265–286, <a href=\"https://doi.org/10.15811/jkl.2025..114.009\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.15811/jkl.2025..114.009</a>"
     },
     "이한규-2025": {
-      "text": "이한규·김태호 (2025), \"The pronouns wuli 'we' and nam 'other(s)' in Korean: A sociocultural and pragmatic approach\", 언어과학연구 113, 43–56",
-      "links": [],
+      "text": "이한규·김태호 (2025), \"The pronouns wuli 'we' and nam 'other(s)' in Korean: A sociocultural and pragmatic approach\", 언어과학연구 113, 43–56, {0}",
+      "links": [
+        "https://doi.org/10.21296/jls.2025.06.113.43"
+      ],
       "year": 2025,
-      "html": "이한규·김태호 (2025), &quot;The pronouns wuli &#x27;we&#x27; and nam &#x27;other(s)&#x27; in Korean: A sociocultural and pragmatic approach&quot;, 언어과학연구 113, 43–56"
+      "html": "이한규·김태호 (2025), &quot;The pronouns wuli &#x27;we&#x27; and nam &#x27;other(s)&#x27; in Korean: A sociocultural and pragmatic approach&quot;, 언어과학연구 113, 43–56, <a href=\"https://doi.org/10.21296/jls.2025.06.113.43\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.21296/jls.2025.06.113.43</a>"
     },
     "김준걸-2020": {
-      "text": "김준걸 (2020), 「'내'의 공손한 표현으로서의 '우리'」, 철학적 분석 43, 91–114",
-      "links": [],
+      "text": "김준걸 (2020), 「'내'의 공손한 표현으로서의 '우리'」, 철학적 분석 43, 91–114, {0}",
+      "links": [
+        "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003532794"
+      ],
       "year": 2020,
-      "html": "김준걸 (2020), 「&#x27;내&#x27;의 공손한 표현으로서의 &#x27;우리&#x27;」, 철학적 분석 43, 91–114"
+      "html": "김준걸 (2020), 「&#x27;내&#x27;의 공손한 표현으로서의 &#x27;우리&#x27;」, 철학적 분석 43, 91–114, <a href=\"https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003532794\" target=\"_blank\" rel=\"noopener\">https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003532794</a>"
     },
     "이순연-2025": {
-      "text": "이순연·황선영 (2025), 「감사와 사과가 공존하는 상황에서 한국인과 일본인의 화행 실현 양상 연구」, 한국어교육 36(3), 183–202",
-      "links": [],
+      "text": "이순연·황선영 (2025), 「감사와 사과가 공존하는 상황에서 한국인과 일본인의 화행 실현 양상 연구」, 한국어교육 36(3), 183–202, {0}",
+      "links": [
+        "https://doi.org/10.18209/iakle.2025.36.3.183"
+      ],
       "year": 2025,
-      "html": "이순연·황선영 (2025), 「감사와 사과가 공존하는 상황에서 한국인과 일본인의 화행 실현 양상 연구」, 한국어교육 36(3), 183–202"
+      "html": "이순연·황선영 (2025), 「감사와 사과가 공존하는 상황에서 한국인과 일본인의 화행 실현 양상 연구」, 한국어교육 36(3), 183–202, <a href=\"https://doi.org/10.18209/iakle.2025.36.3.183\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.18209/iakle.2025.36.3.183</a>"
     },
     "diegoli-2022": {
-      "text": "Diegoli, M. (2022), \"'Sorry for your consideration': The (in)adequacy of English speech act labels in describing 'apologies' and 'thanks' in Japanese\", Intercultural Pragmatics 19(5), 621–645",
-      "links": [],
+      "text": "Diegoli, M. (2022), \"'Sorry for your consideration': The (in)adequacy of English speech act labels in describing 'apologies' and 'thanks' in Japanese\", Intercultural Pragmatics 19(5), 621–645, {0}",
+      "links": [
+        "https://doi.org/10.1515/ip-2022-5004"
+      ],
       "year": 2022,
-      "html": "Diegoli, M. (2022), &quot;&#x27;Sorry for your consideration&#x27;: The (in)adequacy of English speech act labels in describing &#x27;apologies&#x27; and &#x27;thanks&#x27; in Japanese&quot;, Intercultural Pragmatics 19(5), 621–645"
+      "html": "Diegoli, M. (2022), &quot;&#x27;Sorry for your consideration&#x27;: The (in)adequacy of English speech act labels in describing &#x27;apologies&#x27; and &#x27;thanks&#x27; in Japanese&quot;, Intercultural Pragmatics 19(5), 621–645, <a href=\"https://doi.org/10.1515/ip-2022-5004\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1515/ip-2022-5004</a>"
     },
     "fausey-2010": {
-      "text": "Fausey, C. M., Long, B. L., Inamori, A. & Boroditsky, L. (2010), \"Constructing agency: the role of language\", Frontiers in Psychology 1:162",
-      "links": [],
+      "text": "Fausey, C. M., Long, B. L., Inamori, A. & Boroditsky, L. (2010), \"Constructing agency: the role of language\", Frontiers in Psychology 1:162, {0}",
+      "links": [
+        "https://doi.org/10.3389/fpsyg.2010.00162"
+      ],
       "year": 2010,
-      "html": "Fausey, C. M., Long, B. L., Inamori, A. &amp; Boroditsky, L. (2010), &quot;Constructing agency: the role of language&quot;, Frontiers in Psychology 1:162"
+      "html": "Fausey, C. M., Long, B. L., Inamori, A. &amp; Boroditsky, L. (2010), &quot;Constructing agency: the role of language&quot;, Frontiers in Psychology 1:162, <a href=\"https://doi.org/10.3389/fpsyg.2010.00162\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3389/fpsyg.2010.00162</a>"
     },
     "fausey-2011": {
-      "text": "Fausey, C. M. & Boroditsky, L. (2011), \"Who dunnit? Cross-linguistic differences in eye-witness memory\", Psychonomic Bulletin & Review 18(1), 150–157",
-      "links": [],
+      "text": "Fausey, C. M. & Boroditsky, L. (2011), \"Who dunnit? Cross-linguistic differences in eye-witness memory\", Psychonomic Bulletin & Review 18(1), 150–157, {0}",
+      "links": [
+        "https://doi.org/10.3758/s13423-010-0021-5"
+      ],
       "year": 2011,
-      "html": "Fausey, C. M. &amp; Boroditsky, L. (2011), &quot;Who dunnit? Cross-linguistic differences in eye-witness memory&quot;, Psychonomic Bulletin &amp; Review 18(1), 150–157"
+      "html": "Fausey, C. M. &amp; Boroditsky, L. (2011), &quot;Who dunnit? Cross-linguistic differences in eye-witness memory&quot;, Psychonomic Bulletin &amp; Review 18(1), 150–157, <a href=\"https://doi.org/10.3758/s13423-010-0021-5\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3758/s13423-010-0021-5</a>"
     },
     "winawer-2007": {
-      "text": "Winawer, J., Witthoft, N., Frank, M. C., Wu, L., Wade, A. R. & Boroditsky, L. (2007), \"Russian blues reveal effects of language on color discrimination\", PNAS 104(19), 7780–7785",
-      "links": [],
+      "text": "Winawer, J., Witthoft, N., Frank, M. C., Wu, L., Wade, A. R. & Boroditsky, L. (2007), \"Russian blues reveal effects of language on color discrimination\", PNAS 104(19), 7780–7785, {0}",
+      "links": [
+        "https://doi.org/10.1073/pnas.0701644104"
+      ],
       "year": 2007,
-      "html": "Winawer, J., Witthoft, N., Frank, M. C., Wu, L., Wade, A. R. &amp; Boroditsky, L. (2007), &quot;Russian blues reveal effects of language on color discrimination&quot;, PNAS 104(19), 7780–7785"
+      "html": "Winawer, J., Witthoft, N., Frank, M. C., Wu, L., Wade, A. R. &amp; Boroditsky, L. (2007), &quot;Russian blues reveal effects of language on color discrimination&quot;, PNAS 104(19), 7780–7785, <a href=\"https://doi.org/10.1073/pnas.0701644104\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1073/pnas.0701644104</a>"
     },
     "he-2020": {
-      "text": "He, T.-S., Riyanto, Y. E., Tanaka, S. C. & Yamada, K. (2020), \"Pronoun drop and prosocial behavior: experimental evidence from Japan\", Journal of the Economic Science Association 6(1), 13–25",
-      "links": [],
+      "text": "He, T.-S., Riyanto, Y. E., Tanaka, S. C. & Yamada, K. (2020), \"Pronoun drop and prosocial behavior: experimental evidence from Japan\", Journal of the Economic Science Association 6(1), 13–25, {0}",
+      "links": [
+        "https://doi.org/10.1007/s40881-020-00083-4"
+      ],
       "year": 2020,
-      "html": "He, T.-S., Riyanto, Y. E., Tanaka, S. C. &amp; Yamada, K. (2020), &quot;Pronoun drop and prosocial behavior: experimental evidence from Japan&quot;, Journal of the Economic Science Association 6(1), 13–25"
+      "html": "He, T.-S., Riyanto, Y. E., Tanaka, S. C. &amp; Yamada, K. (2020), &quot;Pronoun drop and prosocial behavior: experimental evidence from Japan&quot;, Journal of the Economic Science Association 6(1), 13–25, <a href=\"https://doi.org/10.1007/s40881-020-00083-4\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/s40881-020-00083-4</a>"
     },
     "kwon-2024": {
-      "text": "Kwon, N. & Sturt, P. (2024), \"When social hierarchy matters grammatically: Investigation of the processing of honorifics in Korean\", Cognition 251, 105912",
-      "links": [],
+      "text": "Kwon, N. & Sturt, P. (2024), \"When social hierarchy matters grammatically: Investigation of the processing of honorifics in Korean\", Cognition 251, 105912, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.cognition.2024.105912"
+      ],
       "year": 2024,
-      "html": "Kwon, N. &amp; Sturt, P. (2024), &quot;When social hierarchy matters grammatically: Investigation of the processing of honorifics in Korean&quot;, Cognition 251, 105912"
+      "html": "Kwon, N. &amp; Sturt, P. (2024), &quot;When social hierarchy matters grammatically: Investigation of the processing of honorifics in Korean&quot;, Cognition 251, 105912, <a href=\"https://doi.org/10.1016/j.cognition.2024.105912\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.cognition.2024.105912</a>"
     },
     "jeong-2026": {
-      "text": "Jeong, S., Lee, S., Kiaer, J., Jang, J., Brown, L. & Kim, K. (2026), \"An ERP study on the pragmatic processing of Korean honorifics and politeness\", Korean Linguistics 21(2), 193–225",
-      "links": [],
+      "text": "Jeong, S., Lee, S., Kiaer, J., Jang, J., Brown, L. & Kim, K. (2026), \"An ERP study on the pragmatic processing of Korean honorifics and politeness\", Korean Linguistics 21(2), 193–225, {0}",
+      "links": [
+        "https://doi.org/10.1075/kl.00012.jeo"
+      ],
       "year": 2026,
-      "html": "Jeong, S., Lee, S., Kiaer, J., Jang, J., Brown, L. &amp; Kim, K. (2026), &quot;An ERP study on the pragmatic processing of Korean honorifics and politeness&quot;, Korean Linguistics 21(2), 193–225"
+      "html": "Jeong, S., Lee, S., Kiaer, J., Jang, J., Brown, L. &amp; Kim, K. (2026), &quot;An ERP study on the pragmatic processing of Korean honorifics and politeness&quot;, Korean Linguistics 21(2), 193–225, <a href=\"https://doi.org/10.1075/kl.00012.jeo\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1075/kl.00012.jeo</a>"
     },
     "zhu-2007": {
-      "text": "Zhu, Y., Zhang, L., Fan, J. & Han, S. (2007), \"Neural basis of cultural influence on self-representation\", NeuroImage 34(3), 1310–1316",
-      "links": [],
+      "text": "Zhu, Y., Zhang, L., Fan, J. & Han, S. (2007), \"Neural basis of cultural influence on self-representation\", NeuroImage 34(3), 1310–1316, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.neuroimage.2006.08.047"
+      ],
       "year": 2007,
-      "html": "Zhu, Y., Zhang, L., Fan, J. &amp; Han, S. (2007), &quot;Neural basis of cultural influence on self-representation&quot;, NeuroImage 34(3), 1310–1316"
+      "html": "Zhu, Y., Zhang, L., Fan, J. &amp; Han, S. (2007), &quot;Neural basis of cultural influence on self-representation&quot;, NeuroImage 34(3), 1310–1316, <a href=\"https://doi.org/10.1016/j.neuroimage.2006.08.047\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.neuroimage.2006.08.047</a>"
     },
     "ng-2010": {
-      "text": "Ng, S. H., Han, S., Mao, L. & Lai, J. C. L. (2010), \"Dynamic bicultural brains: fMRI study of their flexible neural representation of self and significant others in response to culture primes\", Asian Journal of Social Psychology 13(2), 83–91",
-      "links": [],
+      "text": "Ng, S. H., Han, S., Mao, L. & Lai, J. C. L. (2010), \"Dynamic bicultural brains: fMRI study of their flexible neural representation of self and significant others in response to culture primes\", Asian Journal of Social Psychology 13(2), 83–91, {0}",
+      "links": [
+        "https://doi.org/10.1111/j.1467-839X.2010.01303.x"
+      ],
       "year": 2010,
-      "html": "Ng, S. H., Han, S., Mao, L. &amp; Lai, J. C. L. (2010), &quot;Dynamic bicultural brains: fMRI study of their flexible neural representation of self and significant others in response to culture primes&quot;, Asian Journal of Social Psychology 13(2), 83–91"
+      "html": "Ng, S. H., Han, S., Mao, L. &amp; Lai, J. C. L. (2010), &quot;Dynamic bicultural brains: fMRI study of their flexible neural representation of self and significant others in response to culture primes&quot;, Asian Journal of Social Psychology 13(2), 83–91, <a href=\"https://doi.org/10.1111/j.1467-839X.2010.01303.x\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/j.1467-839X.2010.01303.x</a>"
     },
     "mu-2015": {
-      "text": "Mu, Y., Kitayama, S., Han, S. & Gelfand, M. J. (2015), \"How culture gets embrained: Cultural differences in event-related potentials of social norm violations\", PNAS 112(50), 15348–15353",
-      "links": [],
+      "text": "Mu, Y., Kitayama, S., Han, S. & Gelfand, M. J. (2015), \"How culture gets embrained: Cultural differences in event-related potentials of social norm violations\", PNAS 112(50), 15348–15353, {0}",
+      "links": [
+        "https://doi.org/10.1073/pnas.1509839112"
+      ],
       "year": 2015,
-      "html": "Mu, Y., Kitayama, S., Han, S. &amp; Gelfand, M. J. (2015), &quot;How culture gets embrained: Cultural differences in event-related potentials of social norm violations&quot;, PNAS 112(50), 15348–15353"
+      "html": "Mu, Y., Kitayama, S., Han, S. &amp; Gelfand, M. J. (2015), &quot;How culture gets embrained: Cultural differences in event-related potentials of social norm violations&quot;, PNAS 112(50), 15348–15353, <a href=\"https://doi.org/10.1073/pnas.1509839112\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1073/pnas.1509839112</a>"
     },
     "hu-2025": {
-      "text": "Hu, Z., Casaponsa, A., Zhang, Y., Jończyk, R., Wu, Y. J., Gao, S. & Thierry, G. (2025), \"Foreign cultural norms are better accepted in the second language\", Annals of the New York Academy of Sciences 1551(1), 257–269",
-      "links": [],
+      "text": "Hu, Z., Casaponsa, A., Zhang, Y., Jończyk, R., Wu, Y. J., Gao, S. & Thierry, G. (2025), \"Foreign cultural norms are better accepted in the second language\", Annals of the New York Academy of Sciences 1551(1), 257–269, {0}",
+      "links": [
+        "https://doi.org/10.1111/nyas.15407"
+      ],
       "year": 2025,
-      "html": "Hu, Z., Casaponsa, A., Zhang, Y., Jończyk, R., Wu, Y. J., Gao, S. &amp; Thierry, G. (2025), &quot;Foreign cultural norms are better accepted in the second language&quot;, Annals of the New York Academy of Sciences 1551(1), 257–269"
+      "html": "Hu, Z., Casaponsa, A., Zhang, Y., Jończyk, R., Wu, Y. J., Gao, S. &amp; Thierry, G. (2025), &quot;Foreign cultural norms are better accepted in the second language&quot;, Annals of the New York Academy of Sciences 1551(1), 257–269, <a href=\"https://doi.org/10.1111/nyas.15407\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/nyas.15407</a>"
     },
     "strang-2014": {
-      "text": "Strang, S., Utikal, V., Fischbacher, U., Weber, B. & Falk, A. (2014), \"Neural correlates of receiving an apology and active forgiveness: an fMRI study\", PLOS ONE 9(2), e87654",
-      "links": [],
+      "text": "Strang, S., Utikal, V., Fischbacher, U., Weber, B. & Falk, A. (2014), \"Neural correlates of receiving an apology and active forgiveness: an fMRI study\", PLOS ONE 9(2), e87654, {0}",
+      "links": [
+        "https://doi.org/10.1371/journal.pone.0087654"
+      ],
       "year": 2014,
-      "html": "Strang, S., Utikal, V., Fischbacher, U., Weber, B. &amp; Falk, A. (2014), &quot;Neural correlates of receiving an apology and active forgiveness: an fMRI study&quot;, PLOS ONE 9(2), e87654"
+      "html": "Strang, S., Utikal, V., Fischbacher, U., Weber, B. &amp; Falk, A. (2014), &quot;Neural correlates of receiving an apology and active forgiveness: an fMRI study&quot;, PLOS ONE 9(2), e87654, <a href=\"https://doi.org/10.1371/journal.pone.0087654\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1371/journal.pone.0087654</a>"
     },
     "toussaint-2022": {
-      "text": "Toussaint, L. L., Lee, J. A., Hyun, M.-H., Shields, G. S. & Slavich, G. M. (2022), \"Forgiveness, rumination, and depression in the United States and Korea: A cross-cultural mediation study\", Journal of Clinical Psychology 79(1), 143–157",
-      "links": [],
+      "text": "Toussaint, L. L., Lee, J. A., Hyun, M.-H., Shields, G. S. & Slavich, G. M. (2022), \"Forgiveness, rumination, and depression in the United States and Korea: A cross-cultural mediation study\", Journal of Clinical Psychology 79(1), 143–157, {0}",
+      "links": [
+        "https://doi.org/10.1002/jclp.23376"
+      ],
       "year": 2022,
-      "html": "Toussaint, L. L., Lee, J. A., Hyun, M.-H., Shields, G. S. &amp; Slavich, G. M. (2022), &quot;Forgiveness, rumination, and depression in the United States and Korea: A cross-cultural mediation study&quot;, Journal of Clinical Psychology 79(1), 143–157"
+      "html": "Toussaint, L. L., Lee, J. A., Hyun, M.-H., Shields, G. S. &amp; Slavich, G. M. (2022), &quot;Forgiveness, rumination, and depression in the United States and Korea: A cross-cultural mediation study&quot;, Journal of Clinical Psychology 79(1), 143–157, <a href=\"https://doi.org/10.1002/jclp.23376\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1002/jclp.23376</a>"
     },
     "joo-2019": {
-      "text": "Joo, M., Terzino, K. A., Cross, S. E., Yamaguchi, N. & Ohbuchi, K. (2019), \"How Does Culture Shape Conceptions of Forgiveness? Evidence From Japan and the United States\", Journal of Cross-Cultural Psychology 50(5), 676–702",
-      "links": [],
+      "text": "Joo, M., Terzino, K. A., Cross, S. E., Yamaguchi, N. & Ohbuchi, K. (2019), \"How Does Culture Shape Conceptions of Forgiveness? Evidence From Japan and the United States\", Journal of Cross-Cultural Psychology 50(5), 676–702, {0}",
+      "links": [
+        "https://doi.org/10.1177/0022022119845502"
+      ],
       "year": 2019,
-      "html": "Joo, M., Terzino, K. A., Cross, S. E., Yamaguchi, N. &amp; Ohbuchi, K. (2019), &quot;How Does Culture Shape Conceptions of Forgiveness? Evidence From Japan and the United States&quot;, Journal of Cross-Cultural Psychology 50(5), 676–702"
+      "html": "Joo, M., Terzino, K. A., Cross, S. E., Yamaguchi, N. &amp; Ohbuchi, K. (2019), &quot;How Does Culture Shape Conceptions of Forgiveness? Evidence From Japan and the United States&quot;, Journal of Cross-Cultural Psychology 50(5), 676–702, <a href=\"https://doi.org/10.1177/0022022119845502\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/0022022119845502</a>"
     },
     "김기범-2006": {
-      "text": "김기범·임효진 (2006), 「대인관계 용서의 심리적 과정 탐색: 공감과 사과가 용서에 미치는 영향 분석」, 한국심리학회지: 사회 및 성격 20(2), 19–33",
-      "links": [],
+      "text": "김기범·임효진 (2006), 「대인관계 용서의 심리적 과정 탐색: 공감과 사과가 용서에 미치는 영향 분석」, 한국심리학회지: 사회 및 성격 20(2), 19–33, {0}",
+      "links": [
+        "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001116476"
+      ],
       "year": 2006,
-      "html": "김기범·임효진 (2006), 「대인관계 용서의 심리적 과정 탐색: 공감과 사과가 용서에 미치는 영향 분석」, 한국심리학회지: 사회 및 성격 20(2), 19–33"
+      "html": "김기범·임효진 (2006), 「대인관계 용서의 심리적 과정 탐색: 공감과 사과가 용서에 미치는 영향 분석」, 한국심리학회지: 사회 및 성격 20(2), 19–33, <a href=\"https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001116476\" target=\"_blank\" rel=\"noopener\">https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001116476</a>"
     },
     "farrer-2002": {
-      "text": "Farrer, C. & Frith, C. D. (2002), \"Experiencing oneself vs another person as being the cause of an action: the neural correlates of the experience of agency\", NeuroImage 15(3), 596–603",
-      "links": [],
+      "text": "Farrer, C. & Frith, C. D. (2002), \"Experiencing oneself vs another person as being the cause of an action: the neural correlates of the experience of agency\", NeuroImage 15(3), 596–603, {0}",
+      "links": [
+        "https://doi.org/10.1006/nimg.2001.1009"
+      ],
       "year": 2002,
-      "html": "Farrer, C. &amp; Frith, C. D. (2002), &quot;Experiencing oneself vs another person as being the cause of an action: the neural correlates of the experience of agency&quot;, NeuroImage 15(3), 596–603"
+      "html": "Farrer, C. &amp; Frith, C. D. (2002), &quot;Experiencing oneself vs another person as being the cause of an action: the neural correlates of the experience of agency&quot;, NeuroImage 15(3), 596–603, <a href=\"https://doi.org/10.1006/nimg.2001.1009\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1006/nimg.2001.1009</a>"
     },
     "zito-2020": {
-      "text": "Zito, G. A., Wiest, R. & Aybek, S. (2020), \"Neural correlates of sense of agency in motor control: A neuroimaging meta-analysis\", PLOS ONE 15(6), e0234321",
-      "links": [],
+      "text": "Zito, G. A., Wiest, R. & Aybek, S. (2020), \"Neural correlates of sense of agency in motor control: A neuroimaging meta-analysis\", PLOS ONE 15(6), e0234321, {0}",
+      "links": [
+        "https://doi.org/10.1371/journal.pone.0234321"
+      ],
       "year": 2020,
-      "html": "Zito, G. A., Wiest, R. &amp; Aybek, S. (2020), &quot;Neural correlates of sense of agency in motor control: A neuroimaging meta-analysis&quot;, PLOS ONE 15(6), e0234321"
+      "html": "Zito, G. A., Wiest, R. &amp; Aybek, S. (2020), &quot;Neural correlates of sense of agency in motor control: A neuroimaging meta-analysis&quot;, PLOS ONE 15(6), e0234321, <a href=\"https://doi.org/10.1371/journal.pone.0234321\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1371/journal.pone.0234321</a>"
     },
     "kestemont-2015": {
-      "text": "Kestemont, J., Ma, N., Baetens, K., Clément, N., Van Overwalle, F. & Vandekerckhove, M. (2015), \"Neural correlates of attributing causes to the self, another person and the situation\", Social Cognitive and Affective Neuroscience 10(1), 114–121",
-      "links": [],
+      "text": "Kestemont, J., Ma, N., Baetens, K., Clément, N., Van Overwalle, F. & Vandekerckhove, M. (2015), \"Neural correlates of attributing causes to the self, another person and the situation\", Social Cognitive and Affective Neuroscience 10(1), 114–121, {0}",
+      "links": [
+        "https://doi.org/10.1093/scan/nsu030"
+      ],
       "year": 2015,
-      "html": "Kestemont, J., Ma, N., Baetens, K., Clément, N., Van Overwalle, F. &amp; Vandekerckhove, M. (2015), &quot;Neural correlates of attributing causes to the self, another person and the situation&quot;, Social Cognitive and Affective Neuroscience 10(1), 114–121"
+      "html": "Kestemont, J., Ma, N., Baetens, K., Clément, N., Van Overwalle, F. &amp; Vandekerckhove, M. (2015), &quot;Neural correlates of attributing causes to the self, another person and the situation&quot;, Social Cognitive and Affective Neuroscience 10(1), 114–121, <a href=\"https://doi.org/10.1093/scan/nsu030\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1093/scan/nsu030</a>"
     },
     "fedorenko-2024": {
-      "text": "Fedorenko, E., Piantadosi, S. T. & Gibson, E. (2024), \"Language is primarily a tool for communication rather than thought\", Nature 630(8017), 575–586",
-      "links": [],
+      "text": "Fedorenko, E., Piantadosi, S. T. & Gibson, E. (2024), \"Language is primarily a tool for communication rather than thought\", Nature 630(8017), 575–586, {0}",
+      "links": [
+        "https://doi.org/10.1038/s41586-024-07522-w"
+      ],
       "year": 2024,
-      "html": "Fedorenko, E., Piantadosi, S. T. &amp; Gibson, E. (2024), &quot;Language is primarily a tool for communication rather than thought&quot;, Nature 630(8017), 575–586"
+      "html": "Fedorenko, E., Piantadosi, S. T. &amp; Gibson, E. (2024), &quot;Language is primarily a tool for communication rather than thought&quot;, Nature 630(8017), 575–586, <a href=\"https://doi.org/10.1038/s41586-024-07522-w\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/s41586-024-07522-w</a>"
     },
     "nelson-2001": {
       "text": "Nelson, G., Hoon, M. A., Chandrashekar, J., Zhang, Y., Ryba, N. J. P., & Zuker, C. S. (2001), \"Mammalian sweet taste receptors\", Cell 106(3), 381–390, {0}",
@@ -395,10 +510,12 @@
       "html": "Xu, H., Staszewski, L., Tang, H., Adler, E., Zoller, M., &amp; Li, X. (2004), \"Different functional roles of T1R subunits in the heteromeric taste receptors\", PNAS 101(39), 14258–14263, <a href=\"https://doi.org/10.1073/pnas.0404384101\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1073/pnas.0404384101</a>"
     },
     "galindo-cuspinera-2006": {
-      "text": "Galindo-Cuspinera, V., & Breslin, P. A. S. (2006), \"Liaison of sweet and savory\", Chemical Senses 31(3), 221",
-      "links": [],
+      "text": "Galindo-Cuspinera, V., & Breslin, P. A. S. (2006), \"Liaison of sweet and savory\", Chemical Senses 31(3), 221, {0}",
+      "links": [
+        "https://doi.org/10.1093/chemse/bjj022"
+      ],
       "year": 2006,
-      "html": "Galindo-Cuspinera, V., &amp; Breslin, P. A. S. (2006), \"Liaison of sweet and savory\", Chemical Senses 31(3), 221"
+      "html": "Galindo-Cuspinera, V., &amp; Breslin, P. A. S. (2006), &quot;Liaison of sweet and savory&quot;, Chemical Senses 31(3), 221, <a href=\"https://doi.org/10.1093/chemse/bjj022\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1093/chemse/bjj022</a>"
     },
     "kuhn-2004": {
       "text": "Kuhn, C., Bufe, B., Winnig, M., Hofmann, T., Frank, O., Behrens, M., Lewtschenko, T., Slack, J. P., Ward, C. D., & Meyerhof, W. (2004), \"Bitter taste receptors for saccharin and acesulfame K\", Journal of Neuroscience 24(45), 10260–10265, {0}",
@@ -433,16 +550,20 @@
       "html": "Nuemket, N., Yasui, N., Kusakabe, Y., Nomura, Y., Atsumi, N. 등 (2017), \"Structural basis for perception of diverse chemical substances by T1r taste receptors\", Nature Communications 8, 15530, <a href=\"https://doi.org/10.1038/ncomms15530\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1038/ncomms15530</a>"
     },
     "watanabe-1990": {
-      "text": "Watanabe, K., Lan, H.-L., Yamaguchi, K., & Konosu, S. (1990), \"Role of extractive components of scallop in its characteristic taste development (Taste-active components of scallop Part II)\", Nippon Shokuhin Kogyo Gakkaishi 37(6), 439–445",
-      "links": [],
+      "text": "Watanabe, K., Lan, H.-L., Yamaguchi, K., & Konosu, S. (1990), \"Role of extractive components of scallop in its characteristic taste development (Taste-active components of scallop Part II)\", Nippon Shokuhin Kogyo Gakkaishi 37(6), 439–445, {0}",
+      "links": [
+        "https://doi.org/10.3136/nskkk1962.37.6_439"
+      ],
       "year": 1990,
-      "html": "Watanabe, K., Lan, H.-L., Yamaguchi, K., &amp; Konosu, S. (1990), \"Role of extractive components of scallop in its characteristic taste development (Taste-active components of scallop Part II)\", Nippon Shokuhin Kogyo Gakkaishi 37(6), 439–445"
+      "html": "Watanabe, K., Lan, H.-L., Yamaguchi, K., &amp; Konosu, S. (1990), &quot;Role of extractive components of scallop in its characteristic taste development (Taste-active components of scallop Part II)&quot;, Nippon Shokuhin Kogyo Gakkaishi 37(6), 439–445, <a href=\"https://doi.org/10.3136/nskkk1962.37.6_439\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3136/nskkk1962.37.6_439</a>"
     },
     "chen-2021": {
-      "text": "Chen, L., Zeng, W., Rong, Y., & Lou, B. (2021), \"Characterisation of taste-active compositions, umami attributes and aroma compounds in Chinese shrimp\", International Journal of Food Science & Technology 56(12), 6311",
-      "links": [],
+      "text": "Chen, L., Zeng, W., Rong, Y., & Lou, B. (2021), \"Characterisation of taste-active compositions, umami attributes and aroma compounds in Chinese shrimp\", International Journal of Food Science & Technology 56(12), 6311, {0}",
+      "links": [
+        "https://doi.org/10.1111/ijfs.15304"
+      ],
       "year": 2021,
-      "html": "Chen, L., Zeng, W., Rong, Y., &amp; Lou, B. (2021), \"Characterisation of taste-active compositions, umami attributes and aroma compounds in Chinese shrimp\", International Journal of Food Science &amp; Technology 56(12), 6311"
+      "html": "Chen, L., Zeng, W., Rong, Y., &amp; Lou, B. (2021), &quot;Characterisation of taste-active compositions, umami attributes and aroma compounds in Chinese shrimp&quot;, International Journal of Food Science &amp; Technology 56(12), 6311, <a href=\"https://doi.org/10.1111/ijfs.15304\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/ijfs.15304</a>"
     },
     "lugaz-2002": {
       "text": "Lugaz, O., Pillias, A.-M., & Faurion, A. (2002), \"A new specific ageusia: Some humans cannot taste L-glutamate\", Chemical Senses 27(2), 105–115, {0}",
@@ -517,10 +638,12 @@
       "html": "Osawa, Y., &amp; Ellen, R. F. (2014), \"The cultural cognition of taste term conflation\", The Senses and Society 9(1), <a href=\"https://doi.org/10.2752/174589314X13834112761083\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.2752/174589314X13834112761083</a>"
     },
     "홍혜경-1990": {
-      "text": "홍혜경·이현덕·이철호 (1990), 「MSG의 맛 표현 용어와 다른 기본 맛과의 상호작용」, 한국식품문화학회지 5(4), 425",
-      "links": [],
+      "text": "홍혜경·이현덕·이철호 (1990), 「MSG의 맛 표현 용어와 다른 기본 맛과의 상호작용」, 한국식품문화학회지 5(4), 425, {0}",
+      "links": [
+        "https://db.koreascholar.com/Article/Detail/252915"
+      ],
       "year": 1990,
-      "html": "홍혜경·이현덕·이철호 (1990), 「MSG의 맛 표현 용어와 다른 기본 맛과의 상호작용」, 한국식품문화학회지 5(4), 425"
+      "html": "홍혜경·이현덕·이철호 (1990), 「MSG의 맛 표현 용어와 다른 기본 맛과의 상호작용」, 한국식품문화학회지 5(4), 425, <a href=\"https://db.koreascholar.com/Article/Detail/252915\" target=\"_blank\" rel=\"noopener\">https://db.koreascholar.com/Article/Detail/252915</a>"
     },
     "mueller-2011": {
       "text": "Mueller, C. A., Pintscher, K., & Renner, B. (2011), \"Clinical test of gustatory function including umami taste\", Annals of Otology, Rhinology & Laryngology 120(6), {0}",
@@ -531,16 +654,20 @@
       "html": "Mueller, C. A., Pintscher, K., &amp; Renner, B. (2011), \"Clinical test of gustatory function including umami taste\", Annals of Otology, Rhinology &amp; Laryngology 120(6), <a href=\"https://doi.org/10.1177/000348941112000602\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/000348941112000602</a>"
     },
     "yasumatsu-2015": {
-      "text": "Yasumatsu, K., Manabe, T., Yoshida, R., Iwatsuki, K., Uneyama, H. 등 (2015), \"Involvement of multiple taste receptors in umami taste: analysis of gustatory nerve responses in metabotropic glutamate receptor 4 knockout mice\", Journal of Physiology 593(4)",
-      "links": [],
+      "text": "Yasumatsu, K., Manabe, T., Yoshida, R., Iwatsuki, K., Uneyama, H. 등 (2015), \"Involvement of multiple taste receptors in umami taste: analysis of gustatory nerve responses in metabotropic glutamate receptor 4 knockout mice\", Journal of Physiology 593(4), {0}",
+      "links": [
+        "https://doi.org/10.1113/jphysiol.2014.284703"
+      ],
       "year": 2015,
-      "html": "Yasumatsu, K., Manabe, T., Yoshida, R., Iwatsuki, K., Uneyama, H. 등 (2015), \"Involvement of multiple taste receptors in umami taste: analysis of gustatory nerve responses in metabotropic glutamate receptor 4 knockout mice\", Journal of Physiology 593(4)"
+      "html": "Yasumatsu, K., Manabe, T., Yoshida, R., Iwatsuki, K., Uneyama, H. 등 (2015), &quot;Involvement of multiple taste receptors in umami taste: analysis of gustatory nerve responses in metabotropic glutamate receptor 4 knockout mice&quot;, Journal of Physiology 593(4), <a href=\"https://doi.org/10.1113/jphysiol.2014.284703\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1113/jphysiol.2014.284703</a>"
     },
     "treesukosol-2011": {
-      "text": "Treesukosol, Y., Smith, K. R., & Spector, A. C. (2011), \"The functional role of the T1R family of receptors in sweet taste and feeding\", Physiology & Behavior 105(1), 14–26",
-      "links": [],
+      "text": "Treesukosol, Y., Smith, K. R., & Spector, A. C. (2011), \"The functional role of the T1R family of receptors in sweet taste and feeding\", Physiology & Behavior 105(1), 14–26, {0}",
+      "links": [
+        "https://doi.org/10.1016/j.physbeh.2011.02.030"
+      ],
       "year": 2011,
-      "html": "Treesukosol, Y., Smith, K. R., &amp; Spector, A. C. (2011), \"The functional role of the T1R family of receptors in sweet taste and feeding\", Physiology &amp; Behavior 105(1), 14–26"
+      "html": "Treesukosol, Y., Smith, K. R., &amp; Spector, A. C. (2011), &quot;The functional role of the T1R family of receptors in sweet taste and feeding&quot;, Physiology &amp; Behavior 105(1), 14–26, <a href=\"https://doi.org/10.1016/j.physbeh.2011.02.030\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1016/j.physbeh.2011.02.030</a>"
     },
     "araujo-2003": {
       "text": "de Araujo, I. E. T., Kringelbach, M. L., Rolls, E. T., & Hobden, P. (2003), \"Representation of umami taste in the human brain\", Journal of Neurophysiology 90(1), 313–319, {0}",
@@ -567,10 +694,12 @@
       "html": "Rolls, E. T. (2009), \"Functional neuroimaging of umami taste: what makes umami pleasant?\", American Journal of Clinical Nutrition 90(3), 804S–813S, <a href=\"https://doi.org/10.3945/ajcn.2009.27462C\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.3945/ajcn.2009.27462C</a>"
     },
     "diepeveen-2022": {
-      "text": "Diepeveen, J., Moerdijk-Poortvliet, T. C. W., & van der Leij, F. R. (2022), \"Molecular insights into human taste perception and umami tastants: A review\", Journal of Food Science 87(4)",
-      "links": [],
+      "text": "Diepeveen, J., Moerdijk-Poortvliet, T. C. W., & van der Leij, F. R. (2022), \"Molecular insights into human taste perception and umami tastants: A review\", Journal of Food Science 87(4), {0}",
+      "links": [
+        "https://doi.org/10.1111/1750-3841.16101"
+      ],
       "year": 2022,
-      "html": "Diepeveen, J., Moerdijk-Poortvliet, T. C. W., &amp; van der Leij, F. R. (2022), \"Molecular insights into human taste perception and umami tastants: A review\", Journal of Food Science 87(4)"
+      "html": "Diepeveen, J., Moerdijk-Poortvliet, T. C. W., &amp; van der Leij, F. R. (2022), &quot;Molecular insights into human taste perception and umami tastants: A review&quot;, Journal of Food Science 87(4), <a href=\"https://doi.org/10.1111/1750-3841.16101\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1111/1750-3841.16101</a>"
     },
     "yasuura-2015": {
       "text": "Yasuura, M., & Toko, K. (2015), \"Review of development of sweetness sensor\", IEEJ Transactions on Sensors and Micromachines 135(2), 51, {0}",
@@ -1094,10 +1223,12 @@
       "html": "Fernández-de-Las-Peñas, C., Navarro-Santana, M. J., Curiel-Montero, F., Plaza-Manzano, G., Alburquerque-Sendín, F., &amp; Rodrigues-de-Souza, D. P. (2022), \"Localized and widespread pressure pain hypersensitivity in patients with episodic or chronic migraine: A systematic review and meta-analysis\", Cephalalgia 42(9), 966–980, <a href=\"https://doi.org/10.1177/03331024221084217\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/03331024221084217</a>"
     },
     "burstein-2000": {
-      "text": "Burstein, R., Yarnitsky, D., Goor-Aryeh, I., Ransil, B. J., & Bajwa, Z. H. (2000), \"An association between migraine and cutaneous allodynia\", Annals of Neurology 47(5), 614–624, PMID 10805332",
-      "links": [],
+      "text": "Burstein, R., Yarnitsky, D., Goor-Aryeh, I., Ransil, B. J., & Bajwa, Z. H. (2000), \"An association between migraine and cutaneous allodynia\", Annals of Neurology 47(5), 614–624, PMID 10805332, {0}",
+      "links": [
+        "https://doi.org/10.1002/1531-8249(200005)47:5<614::AID-ANA9>3.0.CO;2-N"
+      ],
       "year": 2000,
-      "html": "Burstein, R., Yarnitsky, D., Goor-Aryeh, I., Ransil, B. J., &amp; Bajwa, Z. H. (2000), \"An association between migraine and cutaneous allodynia\", Annals of Neurology 47(5), 614–624, PMID 10805332"
+      "html": "Burstein, R., Yarnitsky, D., Goor-Aryeh, I., Ransil, B. J., &amp; Bajwa, Z. H. (2000), &quot;An association between migraine and cutaneous allodynia&quot;, Annals of Neurology 47(5), 614–624, PMID 10805332, <a href=\"https://doi.org/10.1002/1531-8249(200005)47:5&lt;614::AID-ANA9&gt;3.0.CO;2-N\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1002/1531-8249(200005)47:5&lt;614::AID-ANA9&gt;3.0.CO;2-N</a>"
     },
     "kirkpatrick-1990": {
       "text": "Kirkpatrick, L. A., & Shaver, P. R. (1990), \"Attachment theory and religion: Childhood attachments, religious beliefs, and conversion\", Journal for the Scientific Study of Religion 29(3), 315–334, {0}",

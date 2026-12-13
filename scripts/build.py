@@ -31,6 +31,7 @@ import argparse
 import html
 import json
 import re
+import struct
 import sys
 import tempfile
 from pathlib import Path
@@ -86,6 +87,66 @@ def date_label(iso: str) -> str:
 def read_json(path: Path):
     with path.open(encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def _jpeg_aspect(handle) -> float | None:
+    """Width / height from a JPEG's first frame header."""
+    handle.seek(2)
+    while True:
+        marker = handle.read(2)
+        if len(marker) < 2 or marker[0] != 0xFF:
+            return None
+        code = marker[1]
+        while code == 0xFF:
+            byte = handle.read(1)
+            if not byte:
+                return None
+            code = byte[0]
+        if code in (0xD8, 0xD9) or 0xD0 <= code <= 0xD7:
+            continue
+        raw = handle.read(2)
+        if len(raw) < 2:
+            return None
+        length = struct.unpack(">H", raw)[0]
+        if 0xC0 <= code <= 0xCF and code not in (0xC4, 0xC8, 0xCC):
+            frame = handle.read(5)
+            if len(frame) < 5:
+                return None
+            height, width = struct.unpack(">HH", frame[1:5])
+            return width / height if height else None
+        handle.seek(length - 2, 1)
+
+
+def image_aspect(rel_path: str) -> float | None:
+    """Width / height of a local image, read from its header (PNG, GIF, JPEG).
+
+    Used to decide how a home-page thumbnail fills its frame: wide pictures are
+    cropped to the card, square illustrations are shown whole. Anything that
+    cannot be read keeps the safe whole-picture treatment.
+    """
+    path = ROOT / rel_path
+    try:
+        with path.open("rb") as handle:
+            head = handle.read(26)
+            if head[:8] == b"\x89PNG\r\n\x1a\n" and len(head) >= 24:
+                width, height = struct.unpack(">II", head[16:24])
+            elif head[:6] in (b"GIF87a", b"GIF89a"):
+                width, height = struct.unpack("<HH", head[6:10])
+            elif head[:2] == b"\xff\xd8":
+                return _jpeg_aspect(handle)
+            else:
+                return None
+    except OSError:
+        return None
+    return width / height if height else None
+
+
+def thumb_fit(rel_path: str) -> str:
+    """Card-thumb modifier: crop wide or tall pictures, keep the rest whole."""
+    aspect = image_aspect(rel_path)
+    if aspect is not None and (aspect >= 1.5 or aspect < 0.95):
+        return " fit-cover"
+    return ""
 
 
 class Renderer:
@@ -276,6 +337,7 @@ class Site:
             "slug": post["slug"],
             "image": home["image"],
             "alt": home["alt"],
+            "thumb_fit": thumb_fit(home["image"]),
             "style": ' style="%s"' % esc(style) if style else "",
             "episode": "%d화" % post["id"],
             "date_label": date_label(post["date"]),

@@ -46,6 +46,7 @@ BASE_URL = "https://bibi0108.github.io"
 # same pastel accent the question-block filters use.
 POST_TAGS = [
     ("뇌과학", "f-brain"),
+    ("생물학", "f-bio"),
     ("공학", "f-eng"),
     ("언어", "f-lang"),
     ("심리", "f-psych"),

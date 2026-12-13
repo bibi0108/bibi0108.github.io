@@ -576,8 +576,8 @@ article.post {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   grid-auto-flow: row dense;
-  gap: 22px 16px;
-  margin: 26px 0 0;
+  gap: 30px 16px;
+  margin: 30px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -592,50 +592,72 @@ article.post {
 
 .block {
   --cat: #C2A489;
-  --cat-bg: #F3E9DE;
-  --cat-ink: #86674C;
+  --brick: #F3E9DE;
+  --brick-hi: #FBF4EC;
+  --brick-lo: #DCC3AB;
+  --cat-ink: #7B5C40;
   position: relative;
   display: flex;
   flex-direction: column;
   width: 100%;
-  padding: 20px 20px 16px;
+  padding: 24px 20px 16px;
   text-decoration: none;
-  background: var(--paper);
-  border: 1px solid var(--line-strong);
-  border-radius: 5px 5px 12px 12px;
-  box-shadow: 0 1px 0 rgba(180, 116, 75, 0.06);
-  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+  background-color: var(--brick);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 18%);
+  border: 0;
+  border-radius: 18px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    inset 0 -1px 0 rgba(120, 96, 70, 0.06),
+    0 5px 0 var(--brick-lo),
+    0 8px 14px -9px rgba(110, 86, 62, 0.55);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 
-.block::before {
-  content: "";
+/* 카드 위에 얹은 블록 돌기 — 위에서 빛을 받고 아래로 갈수록 살짝 어두워진다 */
+.block-studs {
   position: absolute;
-  top: -7px;
-  left: 14px;
-  right: 14px;
-  height: 7px;
-  background-image: radial-gradient(circle at 5px 4px, var(--cat) 4px, transparent 4.4px);
-  background-size: 20px 7px;
-  background-repeat: repeat-x;
-  opacity: 0.55;
+  top: -11px;
+  left: 16px;
+  right: 16px;
+  height: 13px;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
 }
 
-.block::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: var(--cat);
-  border-radius: 5px 5px 0 0;
-  opacity: 0.75;
+.block-studs i {
+  display: block;
+  width: 22px;
+  height: 13px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, var(--brick-hi) 0%, var(--brick) 45%, var(--brick) 72%, var(--brick-lo) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.22),
+    0 2px 3px -1px rgba(110, 86, 62, 0.3);
 }
+
+/* 좁은 카드에는 돌기를 일곱 개, 넓은 카드에는 열 개 */
+.block-studs i:nth-child(n + 8) { display: none; }
+.w3 .block-studs i:nth-child(n + 8) { display: block; }
 
 .block:hover {
-  border-color: var(--cat);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(120, 96, 70, 0.09);
+  transform: translateY(-4px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1px 0 rgba(120, 96, 70, 0.05),
+    0 9px 0 var(--brick-lo),
+    0 16px 22px -13px rgba(110, 86, 62, 0.6);
+}
+
+.block:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 3px 5px rgba(110, 86, 62, 0.16),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.45),
+    0 2px 0 var(--brick-lo),
+    0 3px 6px -4px rgba(110, 86, 62, 0.45);
 }
 
 .block-grid > li.w2 { grid-column: span 2; }
@@ -645,10 +667,10 @@ article.post {
 /* 필터를 걸면 한 주제만 남으므로 폭을 고르게 맞춰 읽는 순서를 지킨다 */
 .block-grid.is-filtered > li { grid-column: span 2; }
 
-.cat-eng { --cat: #C08A6A; --cat-bg: #F5E7DB; --cat-ink: #8B5A3A; }
-.cat-brain { --cat: #86ADA7; --cat-bg: #E1EDEA; --cat-ink: #3E645F; }
-.cat-lang { --cat: #B79AA6; --cat-bg: #F1E5EA; --cat-ink: #77545F; }
-.cat-psych { --cat: #A8AE85; --cat-bg: #ECEDDF; --cat-ink: #5D6340; }
+.cat-eng { --cat: #C08A6A; --brick: #F9E2CD; --brick-hi: #FFF3E7; --brick-lo: #DEAA80; --cat-ink: #7C4A2B; }
+.cat-brain { --cat: #86ADA7; --brick: #DAEFE8; --brick-hi: #F1FBF8; --brick-lo: #A2C9BF; --cat-ink: #2F5C56; }
+.cat-lang { --cat: #B79AA6; --brick: #F7E1EA; --brick-hi: #FFF2F8; --brick-lo: #D3A8BA; --cat-ink: #6E4557; }
+.cat-psych { --cat: #A8AE85; --brick: #EDF0D6; --brick-hi: #F9FCEC; --brick-lo: #BFC792; --cat-ink: #4E5831; }
 
 .block-top {
   display: flex;
@@ -666,14 +688,17 @@ article.post {
   font-weight: 700;
   letter-spacing: -0.005em;
   color: var(--cat-ink);
-  background: var(--cat-bg);
-  border-radius: 4px;
-  padding: 3px 8px 2px;
+  background: rgba(255, 255, 255, 0.68);
+  border-radius: 9px;
+  padding: 4px 9px 3px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 1px 2px rgba(110, 86, 62, 0.14);
 }
 
 .block-cat .dot {
-  width: 5px;
-  height: 5px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: var(--cat);
 }
@@ -682,19 +707,21 @@ article.post {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: -0.005em;
-  color: var(--ink-soft);
-  padding: 2px 0 1px;
+  color: var(--cat-ink);
+  opacity: 0.85;
+  padding: 2px 1px 1px;
 }
 
 .block-state {
   margin-left: auto;
   font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--muted);
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  padding: 2px 7px 1px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--cat-ink);
+  background: rgba(255, 255, 255, 0.52);
+  border-radius: 9px;
+  padding: 4px 9px 3px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
 .block h3 {
@@ -714,9 +741,9 @@ article.post {
 }
 
 .block-main:focus-visible {
-  outline: 2px solid var(--cat);
-  outline-offset: 3px;
-  border-radius: 3px;
+  outline: 2px solid var(--cat-ink);
+  outline-offset: 4px;
+  border-radius: 6px;
 }
 
 .block p {
@@ -737,8 +764,8 @@ article.post {
 
 .block-link {
   font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--muted);
+  font-weight: 700;
+  color: var(--cat-ink);
   letter-spacing: -0.01em;
   text-decoration: none;
 }
@@ -758,33 +785,42 @@ article.post {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 5px 9px 4px 7px;
-  border: 1px solid var(--cat);
-  border-radius: 7px;
-  background: var(--cat-bg);
+  padding: 6px 10px 5px 8px;
+  border: 0;
+  border-radius: 10px;
+  background: #FFFDF7;
   color: var(--cat-ink);
   font-size: 0.72rem;
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.01em;
   text-decoration: none;
-  box-shadow: inset 0 -2px 0 rgba(90, 70, 50, 0.05);
+  box-shadow:
+    inset 0 1px 0 #FFFFFF,
+    0 3px 0 var(--brick-lo),
+    0 5px 8px -5px rgba(110, 86, 62, 0.55);
   transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
 }
 
 .block-manual:hover {
-  background: #FFFDF7;
-  transform: translateY(-2px);
-  box-shadow: 0 3px 0 var(--cat);
+  background: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 #FFFFFF,
+    0 4px 0 var(--brick-lo),
+    0 7px 10px -6px rgba(110, 86, 62, 0.55);
 }
 
 .block-manual:active {
-  transform: translateY(0);
-  box-shadow: inset 0 -2px 0 rgba(90, 70, 50, 0.05);
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 3px rgba(110, 86, 62, 0.14),
+    0 1px 0 var(--brick-lo),
+    0 2px 4px -3px rgba(110, 86, 62, 0.4);
 }
 
 .block-manual:focus-visible {
-  outline: 2px solid var(--cat);
+  outline: 2px solid var(--cat-ink);
   outline-offset: 2px;
 }
 
@@ -795,7 +831,7 @@ article.post {
 }
 
 .manual-cover {
-  fill: #FFFDF7;
+  fill: var(--brick);
   stroke: currentColor;
   stroke-width: 1.3;
 }
@@ -968,7 +1004,8 @@ article.post {
 @media (max-width: 760px) {
   .block-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px 12px;
+    gap: 26px 12px;
+    margin-top: 26px;
   }
 
   .block-grid > li.w2,
@@ -977,7 +1014,15 @@ article.post {
 
   .block-grid > li.w6 { grid-column: span 2; }
 
-  .block { padding: 17px 15px 14px; }
+  .block { padding: 20px 15px 14px; border-radius: 16px; }
+
+  .block-studs { top: -10px; left: 12px; right: 12px; height: 12px; }
+
+  .block-studs i { width: 18px; height: 12px; border-radius: 5px 5px 2px 2px; }
+
+  /* 좁은 화면에서는 돌기를 여섯 개만 */
+  .block-studs i:nth-child(n + 7),
+  .w3 .block-studs i:nth-child(n + 7) { display: none; }
 
   .block h3 { font-size: 0.98rem; }
 
@@ -1010,7 +1055,13 @@ article.post {
   .block { transition: none; }
   .block:hover { transform: none; }
   .block-manual { transition: none; }
-  .block-manual:hover { transform: none; box-shadow: inset 0 -2px 0 rgba(90, 70, 50, 0.05); }
+  .block-manual:hover {
+    transform: none;
+    box-shadow:
+      inset 0 1px 0 #FFFFFF,
+      0 3px 0 var(--brick-lo),
+      0 5px 8px -5px rgba(110, 86, 62, 0.55);
+  }
   .post-body .refs-toggle > summary,
   .post-body .refs-toggle > summary::before { transition: none; }
 }

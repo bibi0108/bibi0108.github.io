@@ -41,7 +41,7 @@
       "href": "posts/01-devices.html",
       "episode": "1화",
       "state": "답 있음",
-      "title_html": "저항은 몸에서 누구일까?",
+      "title_html": "몸에서 저항 역할은 무엇이 할까?",
       "body_html": "혈압을 잡는 일은 모세혈관 앞의 세동맥이 맡는다. 혈류 저항은 혈관 반지름의 네제곱에 반비례해서, 고혈압이 오래가면 세동맥이 좁고 딱딱해지며 혈압을 더 밀어 올린다.",
       "ref_url": "posts/01-devices.html",
       "ref_title": "이 질문이 나온 글로"
@@ -91,7 +91,7 @@
       "href": "posts/01-devices.html",
       "episode": "1화",
       "state": "답 있음",
-      "title_html": "가변저항과 스트레인 게이지는?",
+      "title_html": "몸에서 가변저항과 스트레인 게이지 역할은 무엇이 할까?",
       "body_html": "R=ρL/A라서 물체가 조금만 휘어도 저항이 변한다. 몸에서는 메르켈 촉각수용기와 근방추가 늘어남을 전기 신호로 바꾼다. 측정 범위를 넘게 당기면 센서가 늘어난 채로 굳고, 계속 눌린 수용기는 조용해지다가 아래 신경이 상한다.",
       "ref_url": "posts/01-devices.html",
       "ref_title": "이 질문이 나온 글로"
@@ -122,7 +122,7 @@
       "href": "posts/01-devices.html",
       "episode": "1화",
       "state": "답 있음",
-      "title_html": "커패시터는?",
+      "title_html": "몸에서 커패시터 역할은 무엇이 할까?",
       "body_html": "지질이중층이 절연체, 안팎의 이온이 전하라서 -70mV에서 쉬다가 문턱에 이르면 활동전위가 오른다. 정격을 넘기면 절연이 뚫기듯, 활동전위 뒤 불응기에는 다음 신호가 잠시 막힌다.",
       "ref_url": "posts/01-devices.html",
       "ref_title": "이 질문이 나온 글로"
@@ -182,7 +182,7 @@
       "href": "posts/01-devices.html",
       "episode": "1화",
       "state": "답 있음",
-      "title_html": "인덕터는?",
+      "title_html": "몸에서 인덕터 역할은 무엇이 할까?",
       "body_html": "인덕터는 이미 돌아가는 흐름의 속도가 갑자기 바뀌지 않게 붙잡는 관성이다. 미주신경이 갑자기 세게 작동하면 심박이 뚝 떨어지는 것도 그런 성질이다.",
       "ref_url": "posts/01-devices.html",
       "ref_title": "이 질문이 나온 글로"
@@ -203,7 +203,7 @@
       "href": "posts/01-devices.html",
       "episode": "1화",
       "state": "답 있음",
-      "title_html": "다이오드는?",
+      "title_html": "몸에서 다이오드 역할은 무엇이 할까?",
       "body_html": "실리콘 다이오드는 순방향으로 0.7V쯤 지나야 열린다. 판막은 압력 차이로만 열리고 닫히며, 역류하는 순간이 곧 병이다.",
       "ref_url": "posts/01-devices.html",
       "ref_title": "이 질문이 나온 글로"
@@ -244,7 +244,7 @@
       "href": "posts/01-devices.html",
       "episode": "1화",
       "state": "답 있음",
-      "title_html": "BJT는?",
+      "title_html": "몸에서 BJT 역할은 무엇이 할까?",
       "body_html": "베이스에 전류가 실제로 흘러야 큰 전류가 열리는 소자라 계속 전력을 먹는다. 몸에서는 물질을 직접 주고받는 화학 시냅스가 그렇다. 전달물질이 바닥나면 피로해지지만 다시 채울 수 있어 느리고 오래 간다.",
       "ref_url": "posts/01-devices.html",
       "ref_title": "이 질문이 나온 글로"
@@ -285,7 +285,7 @@
       "href": "posts/01-devices.html",
       "episode": "1화",
       "state": "답 있음",
-      "title_html": "MOSFET은?",
+      "title_html": "몸에서 MOSFET 역할은 무엇이 할까?",
       "body_html": "게이트가 산화막으로 절연되어 전류 없이 전압만으로 문을 여는 소자다. 몸에서는 전압 개폐 이온 채널이 그 일을 한다. 산화막이 얇아 정격보다 센 전압 한 번에 뚫리듯, 채널 하나가 계속 열려 있으면 그 세포의 신호 균형이 깨진다.",
       "ref_url": "posts/01-devices.html",
       "ref_title": "이 질문이 나온 글로"

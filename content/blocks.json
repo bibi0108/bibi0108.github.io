@@ -10,32 +10,27 @@
     {
       "class": null,
       "filter": "all",
-      "label": "전체",
-      "count": 45
+      "label": "전체"
     },
     {
       "class": "f-eng",
       "filter": "eng",
-      "label": "공학 · 회로 · 코드",
-      "count": 13
+      "label": "공학 · 회로 · 코드"
     },
     {
       "class": "f-brain",
       "filter": "brain",
-      "label": "뇌 · 기억 · 감각",
-      "count": 18
+      "label": "뇌 · 기억 · 감각"
     },
     {
       "class": "f-lang",
       "filter": "lang",
-      "label": "언어 · 문화",
-      "count": 9
+      "label": "언어 · 문화"
     },
     {
       "class": "f-psych",
       "filter": "psych",
-      "label": "심리 · 믿음 · 삶",
-      "count": 5
+      "label": "심리 · 믿음 · 삶"
     }
   ],
   "note": "아직 답을 못 찾은 질문과 연구 결과가 서로 다른 질문은 빼 두었습니다. 본문에서 확인한 것만 올립니다.",

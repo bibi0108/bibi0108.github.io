@@ -1,4 +1,4 @@
-        <li>
+        <li data-tags="{{data_tags}}">
           <a class="card" href="posts/{{slug}}.html">
             <div class="card-thumb">
               <img src="{{image}}" alt="{{alt}}" loading="lazy"{{style}}>
@@ -6,7 +6,7 @@
             <div class="card-body">
               <div class="card-top">
                 <span class="tag">{{episode}}</span>
-                <span class="card-date">{{date_label}}</span>
+                <span class="card-date">{{date_label}}</span>{{tag_pills}}
               </div>
               <h3>{{title}}</h3>
               <p class="card-q"><span class="q-mark">Q.</span> {{question}}</p>

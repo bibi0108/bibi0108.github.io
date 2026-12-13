@@ -11,6 +11,10 @@
   "question": "베릴로그나 C언어, 어셈블리 등 기계 친화적인 언어로 뇌신호를 모델링하면 어떨까?",
   "date": "2026-12-08",
   "category": "공학 · 회로 · 코드",
+  "tags": [
+    "공학",
+    "뇌과학"
+  ],
   "naver_url": null,
   "og_image": "assets/img/08-layer-speed.png",
   "math": false,

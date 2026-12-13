@@ -1,0 +1,33 @@
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.tag-filters .filter');
+  var items = document.querySelectorAll('.cards > li');
+  var counter = document.getElementById('post-count');
+
+  function apply(value) {
+    var shown = 0;
+
+    Array.prototype.forEach.call(items, function (li) {
+      var tags = (li.getAttribute('data-tags') || '').split(' ');
+      if (value === 'all' || tags.indexOf(value) !== -1) {
+        li.removeAttribute('hidden');
+        shown += 1;
+      } else {
+        li.setAttribute('hidden', '');
+      }
+    });
+
+    Array.prototype.forEach.call(buttons, function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-filter') === value ? 'true' : 'false');
+    });
+
+    if (counter) counter.textContent = shown + '편 보는 중';
+  }
+
+  Array.prototype.forEach.call(buttons, function (b) {
+    b.addEventListener('click', function () {
+      apply(b.getAttribute('data-filter'));
+    });
+  });
+})();
+</script>

@@ -41,6 +41,17 @@ SITE = "호기심 공구함"
 SERIES = "호기심꽂이"
 AUTHOR = "김은모"
 BASE_URL = "https://bibi0108.github.io"
+
+# Home-page tag tabs, in the order they are shown. The class gives each tag the
+# same pastel accent the question-block filters use.
+POST_TAGS = [
+    ("뇌과학", "f-brain"),
+    ("공학", "f-eng"),
+    ("언어", "f-lang"),
+    ("심리", "f-psych"),
+    ("신앙", "f-faith"),
+]
+TAG_CLASS = dict(POST_TAGS)
 KATEX_CSS = (
     '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">'
 )
@@ -256,6 +267,10 @@ class Site:
     def card_html(self, post: dict) -> str:
         home = post["home"]
         style = home.get("style")
+        tags = post.get("tags") or []
+        pills = "".join(
+            '<span class="card-tag %s">%s</span>' % (TAG_CLASS[tag], esc(tag)) for tag in tags
+        )
         card = {
             "slug": post["slug"],
             "image": home["image"],
@@ -265,8 +280,29 @@ class Site:
             "date_label": date_label(post["date"]),
             "title": esc_text(post["title"]),
             "question": esc(post["question"]),
+            "data_tags": esc(" ".join(tags)),
+            "tag_pills": ('\n                <span class="card-tags">%s</span>' % pills) if pills else "",
         }
         return self.renderer.render("partials/card.html", card).rstrip("\n")
+
+    def tag_filters(self, posts: list[dict]) -> str:
+        counts = {tag: 0 for tag, _ in POST_TAGS}
+        for post in posts:
+            for tag in post.get("tags") or []:
+                counts[tag] = counts.get(tag, 0) + 1
+        out = []
+        shown = [("all", "")] + [(tag, cls) for tag, cls in POST_TAGS if counts[tag]]
+        for tag, cls in shown:
+            ctx = {
+                "class": (" " + cls) if cls else "",
+                "filter": esc(tag),
+                "pressed": "true" if tag == "all" else "false",
+                "dot": "" if tag == "all" else '<span class="dot" aria-hidden="true"></span>',
+                "label": "전체" if tag == "all" else esc(tag),
+                "count": len(posts) if tag == "all" else counts[tag],
+            }
+            out.append(self.renderer.render("partials/filter_button.html", ctx).rstrip("\n"))
+        return "\n".join(out) + "\n"
 
     def index_page(self) -> str:
         data = self.index
@@ -298,6 +334,7 @@ class Site:
                 "heading": esc(data["heading"]),
                 "subtitle": esc(data["subtitle"]),
                 "post_count": len(home_posts),
+                "tag_filters": self.tag_filters(home_posts),
                 "cards": "\n\n".join(self.card_html(p) for p in home_posts),
                 "strip_label": esc(data["strip_label"]),
                 "strip": strip,
@@ -490,6 +527,24 @@ class Site:
         orders = [(p["home"].get("order"), p["slug"]) for p in self.posts if p.get("home")]
         if len({order for order, _ in orders}) != len(orders):
             problems.append("two posts share the same home.order: %s" % sorted(orders))
+        home_posts = sorted(
+            (p for p in self.posts if p.get("home") and p["home"].get("image")),
+            key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
+        )
+        home_ids = [post["id"] for post in home_posts]
+        if home_ids != list(range(len(home_ids), 0, -1)):
+            problems.append("home.order is not newest-first (11 -> 1): %s" % home_ids)
+        known_tags = [tag for tag, _ in POST_TAGS]
+        for post in self.posts:
+            tags = post.get("tags")
+            if not isinstance(tags, list) or not tags:
+                problems.append("%s: missing tags" % post["slug"])
+                continue
+            if len(set(tags)) != len(tags):
+                problems.append("%s: duplicate tags %s" % (post["slug"], tags))
+            for tag in tags:
+                if tag not in known_tags:
+                    problems.append("%s: unknown tag %r" % (post["slug"], tag))
         by_href = {"posts/%s.html" % post["slug"]: post for post in self.posts}
         filters = {f["filter"] for f in self.blocks["filters"]}
         for item in self.blocks["items"]:

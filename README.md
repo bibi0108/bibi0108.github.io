@@ -50,6 +50,7 @@ python3 scripts/check.py --against <예전 사이트 폴더>   # 예전 HTML과 
   "question": "제목 아래 Q. 블록에 넣을 원 질문",
   "date": "2026-12-13",
   "category": "심리 · 믿음 · 삶",
+  "tags": ["심리", "신앙"],
   "naver_url": "https://blog.naver.com/bibi0108/...",
   "og_image": "assets/img/12-cover.png",
   "math": false,
@@ -63,7 +64,8 @@ python3 scripts/check.py --against <예전 사이트 폴더>   # 예전 HTML과 
   - `{"type": "heading", "text": "1) 소제목"}` → `<h2>`
   - `{"type": "paragraph", "html": "문단. <a href=\"...\">링크</a>처럼 인라인 HTML을 쓸 수 있음."}` → `<p>`
   - `{"type": "figure", "src": "../assets/img/12.png", "alt": "그림 설명", "loading": "lazy", "caption": "그림 아래 설명"}` → `<figure>` (`caption`이 없으면 한 줄로 나갑니다)
-- `home.order`는 홈 카드 순서입니다. 작을수록 앞에 오고, 새 글을 맨 앞에 두려면 `0`처럼 기존 값(1~)보다 작은 수를 씁니다. `home` 항목 자체를 빼면 홈 카드에 올라가지 않습니다.
+- `tags`는 홈 카드에 붙는 큰 갈래 태그입니다. `뇌과학`, `공학`, `언어`, `심리`, `신앙` 중 글에 해당하는 것을 모두 적습니다(보통 2~3개). 홈의 태그 탭과 카드 오른쪽 태그 알약이 이 값을 씁니다. 새 태그를 쓰려면 `scripts/build.py`의 `POST_TAGS`에 색 클래스와 함께 추가합니다.
+- `home.order`는 홈 카드 순서입니다. 작을수록 앞에 오고, 새 글을 맨 앞에 두려면 `0`처럼 기존 값(1~)보다 작은 수를 씁니다. `home` 항목 자체를 빼면 홈 카드에 올라가지 않습니다. 지금은 최신순(11화 → 1화)으로 11부터 1까지 매겨져 있습니다.
 - `home.style`은 카드 썸네일 `<img>`의 `style` 속성입니다(예: `"object-position: 65% center"`).
 - `home.alt`, `figure.alt`는 HTML에 그대로 들어가는 문자열이라 `<`, `&`는 미리 이스케이프해서 넣습니다.
 - `nav`를 비워 두면(`""`) 그 방향 링크를 만들지 않고, `nav` 자체를 지우면 회차 순서대로 자동 연결합니다.

@@ -11,11 +11,15 @@
   "question": "인간의 정보 처리 방식을 자료구조와 네트워크 관점에서 설명할 수 있을까?",
   "date": "2026-12-02",
   "category": "뇌 · 기억 · 감각",
+  "tags": [
+    "뇌과학",
+    "공학"
+  ],
   "naver_url": "https://blog.naver.com/bibi0108/224501653426",
   "og_image": "assets/img/02-timetable.jpg",
   "math": true,
   "home": {
-    "order": 9,
+    "order": 10,
     "image": "assets/img/02-timetable.jpg",
     "alt": "생리학·신경생물학·디지털시스템·감각및지각심리학·계산이론을 한 학기에 몰아 들은 시간표 사진",
     "style": null

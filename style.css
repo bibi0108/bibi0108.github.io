@@ -279,6 +279,29 @@ a { color: inherit; }
   text-wrap: pretty;
 }
 
+/* 카드 오른쪽에 작게 붙는 갈래 태그 */
+.card-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.card-tag {
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  padding: 4px 8px 3px;
+  border-radius: 999px;
+  color: var(--f-ink, var(--muted));
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.cards > li[hidden] { display: none; }
+
 /* ---------- about strip ---------- */
 
 .strip {
@@ -533,6 +556,7 @@ article.post {
 .f-brain { --f: #86ADA7; --f-ink: #3E645F; }
 .f-lang { --f: #B79AA6; --f-ink: #77545F; }
 .f-psych { --f: #A8AE85; --f-ink: #5D6340; }
+.f-faith { --f: #C4A76B; --f-ink: #7B6333; }
 
 .filter:hover {
   border-color: var(--f-ink, var(--wood));
@@ -570,6 +594,12 @@ article.post {
 .filter-count {
   font-size: 0.8rem;
   color: var(--muted);
+}
+
+/* 홈 서랍의 태그 탭은 목록 바로 위에 붙인다 */
+.tag-filters {
+  margin: 0;
+  padding: 0 0 18px;
 }
 
 .block-grid {
@@ -1011,6 +1041,9 @@ article.post {
 
   .card-thumb { height: 176px; }
   .card-body { padding: 14px 16px 16px; }
+  .card-top { flex-wrap: wrap; row-gap: 6px; }
+  .card-tags { margin-left: 0; flex-basis: 100%; }
+  .card-tag { font-size: 0.66rem; padding: 3px 7px 2px; }
   .card h3 { font-size: 1.02rem; margin-bottom: 6px; }
   .card p { font-size: 0.9rem; line-height: 1.68; }
 }
@@ -1049,6 +1082,8 @@ article.post {
   .manual-icon { width: 16px; height: 16px; }
 
   .filter { font-size: 0.8rem; padding: 9px 12px 8px; }
+
+  .tag-filters { padding-bottom: 15px; }
 
   .filter-sep { display: none; }
 

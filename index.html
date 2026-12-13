@@ -45,9 +45,20 @@
         <span class="count">글 11편</span>
       </div>
 
+      <div class="filters tag-filters" role="group" aria-label="태그 필터">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">전체<span class="n">11</span></button>
+        <button class="filter f-brain" type="button" data-filter="뇌과학" aria-pressed="false"><span class="dot" aria-hidden="true"></span>뇌과학<span class="n">9</span></button>
+        <button class="filter f-eng" type="button" data-filter="공학" aria-pressed="false"><span class="dot" aria-hidden="true"></span>공학<span class="n">5</span></button>
+        <button class="filter f-lang" type="button" data-filter="언어" aria-pressed="false"><span class="dot" aria-hidden="true"></span>언어<span class="n">3</span></button>
+        <button class="filter f-psych" type="button" data-filter="심리" aria-pressed="false"><span class="dot" aria-hidden="true"></span>심리<span class="n">5</span></button>
+        <button class="filter f-faith" type="button" data-filter="신앙" aria-pressed="false"><span class="dot" aria-hidden="true"></span>신앙<span class="n">2</span></button>
+        <span class="filter-sep"></span>
+        <span class="filter-count" id="post-count" aria-live="polite">11편 보는 중</span>
+      </div>
+
       <ul class="cards">
 
-        <li>
+        <li data-tags="뇌과학 심리">
           <a class="card" href="posts/11-brain-rest.html">
             <div class="card-thumb">
               <img src="assets/img/11-brain-strike.jpg" alt="책상에 엎드려 지친 채 잠든 공대생 양 옆으로, 보따리와 '퇴사' 팻말을 든 분홍빛 뇌 캐릭터가 씩씩하게 걸어 나가는 그림" loading="lazy">
@@ -56,6 +67,7 @@
               <div class="card-top">
                 <span class="tag">11화</span>
                 <span class="card-date">2026. 12. 11.</span>
+                <span class="card-tags"><span class="card-tag f-brain">뇌과학</span><span class="card-tag f-psych">심리</span></span>
               </div>
               <h3>🧠: 퇴사할게여 (Narr. 머리 쓰는 사람들의 휴식법)</h3>
               <p class="card-q"><span class="q-mark">Q.</span> 감각적·인지적 과부하가 자주 오는 사람은 머리를 오래 쓰려면 어떻게 쉬어야 할까? 무엇으로 쉬고, 무엇을 내려놓아야 할까?</p>
@@ -63,7 +75,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-tags="심리 신앙">
           <a class="card" href="posts/10-god-the-father.html">
             <div class="card-thumb">
               <img src="assets/img/10-lamb-embrace.png" alt="긴 갈색 머리에 수염을 기른 예수님이 눈을 감고 미소 짓는 가운데, 눈가에 눈물자국이 남은 채 환하게 웃는 아기 양을 두 팔로 꼭 안고 있는 그림" loading="lazy">
@@ -72,6 +84,7 @@
               <div class="card-top">
                 <span class="tag">10화</span>
                 <span class="card-date">2026. 12. 10.</span>
+                <span class="card-tags"><span class="card-tag f-psych">심리</span><span class="card-tag f-faith">신앙</span></span>
               </div>
               <h3>심리학의 언어로 쓰인 아버지 하나님</h3>
               <p class="card-q"><span class="q-mark">Q.</span> 기독교의 하나님은 우리와 대화하는 위격인데, 이렇게 인격적 대상과 맺는 신앙을 심리학은 어떻게 볼까? 불안할 때 기대는 신앙과는 무엇이 다를까?</p>
@@ -79,7 +92,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-tags="뇌과학">
           <a class="card" href="posts/09-hat-headache.html">
             <div class="card-thumb">
               <img src="assets/img/09-late-morning-cap.png" alt="늦은 아침, 이불을 박차고 나온 양이 볼캡을 눌러쓰며 이마에 땀방울을 띄운 그림" loading="lazy" style="object-position: 65% center">
@@ -88,6 +101,7 @@
               <div class="card-top">
                 <span class="tag">9화</span>
                 <span class="card-date">2026. 12. 9.</span>
+                <span class="card-tags"><span class="card-tag f-brain">뇌과학</span></span>
               </div>
               <h3>모자를 우산처럼 잃어버리는 사람</h3>
               <p class="card-q"><span class="q-mark">Q.</span> 모자를 쓰면 왜 머리가 아플까? 가볍고 부드러운 모자나 살짝 얹어지는 큰 모자는 왜 덜 아픈 걸까? 이런 증상을 가진 사람은 얼마나 될까?</p>
@@ -95,7 +109,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-tags="공학 뇌과학">
           <a class="card" href="posts/08-fly-brain-verilog.html">
             <div class="card-thumb">
               <img src="assets/img/08-layer-speed.png" alt="땅을 네 층으로 파 내려가며 거북이, 고속열차, 상자 여덟 개 묶음, 작은 칩이 차례로 놓이고, 네 층 끝을 MEMORY라고 적힌 돌벽이 막고 선 그림" loading="lazy">
@@ -104,6 +118,7 @@
               <div class="card-top">
                 <span class="tag">8화</span>
                 <span class="card-date">2026. 12. 8.</span>
+                <span class="card-tags"><span class="card-tag f-eng">공학</span><span class="card-tag f-brain">뇌과학</span></span>
               </div>
               <h3>오늘 밤 뉴런 139,255개를 베릴로그로 만들거야</h3>
               <p class="card-q"><span class="q-mark">Q.</span> 베릴로그나 C언어, 어셈블리 등 기계 친화적인 언어로 뇌신호를 모델링하면 어떨까?</p>
@@ -111,7 +126,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-tags="심리 신앙 뇌과학">
           <a class="card" href="posts/07-meaning-of-life.html">
             <div class="card-thumb">
               <img src="assets/img/07-sheep-meaning.png" alt="0퍼센트 배터리를 띄운 채 자일리톨 자루 옆에서 눈물이 맺힌 양과, 목자 지팡이를 깎는 양이 나란히 그려진 두 컷 그림" loading="lazy">
@@ -120,6 +135,7 @@
               <div class="card-top">
                 <span class="tag">7화</span>
                 <span class="card-date">2026. 12. 7.</span>
+                <span class="card-tags"><span class="card-tag f-psych">심리</span><span class="card-tag f-faith">신앙</span><span class="card-tag f-brain">뇌과학</span></span>
               </div>
               <h3>삶의 의미를 찾는 두 종류의 사람</h3>
               <p class="card-q"><span class="q-mark">Q.</span> 삶의 의미를 찾아 헤매는 사람들의 공통점에는 무엇이 있을까?</p>
@@ -127,7 +143,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-tags="뇌과학 공학">
           <a class="card" href="posts/06-sweet-umami.html">
             <div class="card-thumb">
               <img src="assets/img/06-t1r3-lego.gif" alt="T1R3 레고 블록이 단맛 수용체와 감칠맛 수용체 사이에서 짝을 바꿔 끼우는 움직이는 그림" loading="lazy">
@@ -136,6 +152,7 @@
               <div class="card-top">
                 <span class="tag">6화</span>
                 <span class="card-date">2026. 12. 7.</span>
+                <span class="card-tags"><span class="card-tag f-brain">뇌과학</span><span class="card-tag f-eng">공학</span></span>
               </div>
               <h3>단맛이나 감칠맛이나 일단 맛있으니까 춤이나 출래요</h3>
               <p class="card-q"><span class="q-mark">Q.</span> 해산물은 왜 달게 느껴질까? 단맛과 감칠맛이 같은 서브유닛 T1R3를 공유한다는 게 과연 어떤 의미일까?</p>
@@ -143,7 +160,7 @@
           </a>
         </li>
 
-        <li>
+        <li data-tags="언어 뇌과학 심리">
           <a class="card" href="posts/05-culture-pragmatics.html">
             <div class="card-thumb">
               <img src="assets/img/05-sheep-soba.png" alt="소바 그릇을 들고 물음표를 띄운, 안경 쓴 공대생 양" loading="lazy">
@@ -152,6 +169,7 @@
               <div class="card-top">
                 <span class="tag">5화</span>
                 <span class="card-date">2026. 12. 5.</span>
+                <span class="card-tags"><span class="card-tag f-lang">언어</span><span class="card-tag f-brain">뇌과학</span><span class="card-tag f-psych">심리</span></span>
               </div>
               <h3>'우리 언니'는 되는데 '내 언니'는 왜 어색할까 (문화와 화법의 뇌과학)</h3>
               <p class="card-q"><span class="q-mark">Q.</span> 언어, 문화는 인지적으로 어떤 관계를 맺고 있을까? / &#x27;내 동생&#x27;이라는 표현은 정말 &#x27;우리&nbsp;~~&#x27;와 다를까?</p>
@@ -159,55 +177,7 @@
           </a>
         </li>
 
-        <li>
-          <a class="card" href="posts/01-devices.html">
-            <div class="card-thumb">
-              <img src="assets/img/01-blood-vessel-resistor.png" alt="웃는 적혈구가 흐르는 혈관을 조이는 저항 그림" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-top">
-                <span class="tag">1화</span>
-                <span class="card-date">2026. 12. 1.</span>
-              </div>
-              <h3>전자소자 7명에게 내 몸을 설명해달라고 했다 (저항부터 MOSFET까지)</h3>
-              <p class="card-q"><span class="q-mark">Q.</span> 소자를 의인화한다면 어떤 캐릭터가 나올까?</p>
-            </div>
-          </a>
-        </li>
-
-        <li>
-          <a class="card" href="posts/02-brain-ram.html">
-            <div class="card-thumb">
-              <img src="assets/img/02-timetable.jpg" alt="생리학·신경생물학·디지털시스템·감각및지각심리학·계산이론을 한 학기에 몰아 들은 시간표 사진" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-top">
-                <span class="tag">2화</span>
-                <span class="card-date">2026. 12. 2.</span>
-              </div>
-              <h3>내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조)</h3>
-              <p class="card-q"><span class="q-mark">Q.</span> 인간의 정보 처리 방식을 자료구조와 네트워크 관점에서 설명할 수 있을까?</p>
-            </div>
-          </a>
-        </li>
-
-        <li>
-          <a class="card" href="posts/03-fullbody-network.html">
-            <div class="card-thumb">
-              <img src="assets/img/03-conversation.png" alt="마주 앉아 이야기하는 사람들을 그린 손그림" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-top">
-                <span class="tag">3화</span>
-                <span class="card-date">2026. 12. 3.</span>
-              </div>
-              <h3>우리는 원래 전신으로 통신한다 (대화와 네트워크)</h3>
-              <p class="card-q"><span class="q-mark">Q.</span> 같은 내 입에서 나가는 말인데, 왜 상대 수와 목적에 따라 편한 창구가 다를까?</p>
-            </div>
-          </a>
-        </li>
-
-        <li>
+        <li data-tags="언어 뇌과학">
           <a class="card" href="posts/04-language-dialect.html">
             <div class="card-thumb">
               <img src="assets/img/04-sheep-global.png" alt="지구본을 옆에 두고 웃는, 안경 쓴 공대생 양" loading="lazy">
@@ -216,9 +186,61 @@
               <div class="card-top">
                 <span class="tag">4화</span>
                 <span class="card-date">2026. 12. 4.</span>
+                <span class="card-tags"><span class="card-tag f-lang">언어</span><span class="card-tag f-brain">뇌과학</span></span>
               </div>
               <h3>사투리는 지름길로 향한다 (모국어·외국어·방언의 뇌과학)</h3>
               <p class="card-q"><span class="q-mark">Q.</span> 다 큰 뒤에 시작한 외국어 공부는 어떻게 해야 할까? / 제1언어와 제2언어, 지역 방언과 문화 방언은 뇌에서 어떻게 다르게 처리될까?</p>
+            </div>
+          </a>
+        </li>
+
+        <li data-tags="언어 공학">
+          <a class="card" href="posts/03-fullbody-network.html">
+            <div class="card-thumb">
+              <img src="assets/img/03-conversation.png" alt="마주 앉아 이야기하는 사람들을 그린 손그림" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">3화</span>
+                <span class="card-date">2026. 12. 3.</span>
+                <span class="card-tags"><span class="card-tag f-lang">언어</span><span class="card-tag f-eng">공학</span></span>
+              </div>
+              <h3>우리는 원래 전신으로 통신한다 (대화와 네트워크)</h3>
+              <p class="card-q"><span class="q-mark">Q.</span> 같은 내 입에서 나가는 말인데, 왜 상대 수와 목적에 따라 편한 창구가 다를까?</p>
+            </div>
+          </a>
+        </li>
+
+        <li data-tags="뇌과학 공학">
+          <a class="card" href="posts/02-brain-ram.html">
+            <div class="card-thumb">
+              <img src="assets/img/02-timetable.jpg" alt="생리학·신경생물학·디지털시스템·감각및지각심리학·계산이론을 한 학기에 몰아 들은 시간표 사진" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">2화</span>
+                <span class="card-date">2026. 12. 2.</span>
+                <span class="card-tags"><span class="card-tag f-brain">뇌과학</span><span class="card-tag f-eng">공학</span></span>
+              </div>
+              <h3>내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조)</h3>
+              <p class="card-q"><span class="q-mark">Q.</span> 인간의 정보 처리 방식을 자료구조와 네트워크 관점에서 설명할 수 있을까?</p>
+            </div>
+          </a>
+        </li>
+
+        <li data-tags="공학 뇌과학 심리">
+          <a class="card" href="posts/01-devices.html">
+            <div class="card-thumb">
+              <img src="assets/img/01-blood-vessel-resistor.png" alt="웃는 적혈구가 흐르는 혈관을 조이는 저항 그림" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">1화</span>
+                <span class="card-date">2026. 12. 1.</span>
+                <span class="card-tags"><span class="card-tag f-eng">공학</span><span class="card-tag f-brain">뇌과학</span><span class="card-tag f-psych">심리</span></span>
+              </div>
+              <h3>전자소자 7명에게 내 몸을 설명해달라고 했다 (저항부터 MOSFET까지)</h3>
+              <p class="card-q"><span class="q-mark">Q.</span> 소자를 의인화한다면 어떤 캐릭터가 나올까?</p>
             </div>
           </a>
         </li>
@@ -243,6 +265,40 @@
     <span><a href="https://blog.naver.com/bibi0108" target="_blank" rel="noopener">네이버 블로그</a> · <a href="https://github.com/bibi0108" target="_blank" rel="noopener">GitHub</a></span>
   </div>
 </footer>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.tag-filters .filter');
+  var items = document.querySelectorAll('.cards > li');
+  var counter = document.getElementById('post-count');
+
+  function apply(value) {
+    var shown = 0;
+
+    Array.prototype.forEach.call(items, function (li) {
+      var tags = (li.getAttribute('data-tags') || '').split(' ');
+      if (value === 'all' || tags.indexOf(value) !== -1) {
+        li.removeAttribute('hidden');
+        shown += 1;
+      } else {
+        li.setAttribute('hidden', '');
+      }
+    });
+
+    Array.prototype.forEach.call(buttons, function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-filter') === value ? 'true' : 'false');
+    });
+
+    if (counter) counter.textContent = shown + '편 보는 중';
+  }
+
+  Array.prototype.forEach.call(buttons, function (b) {
+    b.addEventListener('click', function () {
+      apply(b.getAttribute('data-filter'));
+    });
+  });
+})();
+</script>
 
 </body>
 </html>

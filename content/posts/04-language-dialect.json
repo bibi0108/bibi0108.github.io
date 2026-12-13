@@ -11,11 +11,15 @@
   "question": "다 큰 뒤에 시작한 외국어 공부는 어떻게 해야 할까? / 제1언어와 제2언어, 지역 방언과 문화 방언은 뇌에서 어떻게 다르게 처리될까?",
   "date": "2026-12-04",
   "category": "언어 · 문화",
+  "tags": [
+    "언어",
+    "뇌과학"
+  ],
   "naver_url": "https://blog.naver.com/bibi0108/224505139386",
   "og_image": "assets/img/04-sheep-global.png",
   "math": true,
   "home": {
-    "order": 11,
+    "order": 8,
     "image": "assets/img/04-sheep-global.png",
     "alt": "지구본을 옆에 두고 웃는, 안경 쓴 공대생 양",
     "style": null

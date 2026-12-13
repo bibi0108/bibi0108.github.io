@@ -11,11 +11,15 @@
   "question": "같은 내 입에서 나가는 말인데, 왜 상대 수와 목적에 따라 편한 창구가 다를까?",
   "date": "2026-12-03",
   "category": "언어 · 문화",
+  "tags": [
+    "언어",
+    "공학"
+  ],
   "naver_url": "https://blog.naver.com/bibi0108/224502381527",
   "og_image": "assets/img/03-channel-payload.png",
   "math": true,
   "home": {
-    "order": 10,
+    "order": 9,
     "image": "assets/img/03-conversation.png",
     "alt": "마주 앉아 이야기하는 사람들을 그린 손그림",
     "style": null

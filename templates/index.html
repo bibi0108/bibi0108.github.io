@@ -19,6 +19,11 @@
         <span class="count">글 {{post_count}}편</span>
       </div>
 
+      <div class="filters tag-filters" role="group" aria-label="태그 필터">
+{{tag_filters}}        <span class="filter-sep"></span>
+        <span class="filter-count" id="post-count" aria-live="polite">{{post_count}}편 보는 중</span>
+      </div>
+
       <ul class="cards">
 
 {{cards}}
@@ -37,6 +42,8 @@
 </main>
 
 {{> footer}}
+
+{{> post_filter_script}}
 
 </body>
 </html>

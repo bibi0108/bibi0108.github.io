@@ -11,11 +11,16 @@
   "question": "소자를 의인화한다면 어떤 캐릭터가 나올까?",
   "date": "2026-12-01",
   "category": "공학 · 회로 · 코드",
+  "tags": [
+    "공학",
+    "뇌과학",
+    "심리"
+  ],
   "naver_url": "https://blog.naver.com/bibi0108/224500449484",
   "og_image": "assets/img/01-blood-vessel-resistor.png",
   "math": true,
   "home": {
-    "order": 8,
+    "order": 11,
     "image": "assets/img/01-blood-vessel-resistor.png",
     "alt": "웃는 적혈구가 흐르는 혈관을 조이는 저항 그림",
     "style": null

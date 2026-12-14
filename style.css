@@ -473,11 +473,11 @@ article.post {
 .post-body h2:first-child { margin-top: 0; }
 
 .post-body h3 {
-  margin: 2.1em 0 0.7em;
-  font-size: 1.02rem;
-  line-height: 1.6;
+  margin: 2.4em 0 0.7em;
+  font-size: 1.14rem;
+  line-height: 1.55;
   letter-spacing: -0.02em;
-  font-weight: 700;
+  font-weight: 750;
   color: var(--ink);
 }
 
@@ -1134,7 +1134,7 @@ article.post {
   .site-head .wrap { min-height: 56px; }
 
   .post-body h2 { font-size: 1.08rem; }
-  .post-body h3 { font-size: 1rem; }
+  .post-body h3 { font-size: 1.06rem; }
   .post-body h3.type-group { font-size: 0.86rem; }
 
   .post-wrap { padding: 0 18px; }

@@ -310,6 +310,44 @@ a { color: inherit; }
 
 .cards > li[hidden] { display: none; }
 
+/* ---------- 번외 카드 (구운 색) ---------- */
+
+.card-extra {
+  background: #FBF4EB;
+  border-color: #E4CCB0;
+}
+
+.card-extra:hover {
+  border-color: #D3B48F;
+  box-shadow: 0 6px 20px rgba(150, 106, 64, 0.1);
+}
+
+.card-extra .card-thumb {
+  background: #F7EDE0;
+  border-bottom-color: #E4CCB0;
+}
+
+.card-extra .tag {
+  color: #8A5A35;
+  background: #F2E2CD;
+}
+
+.badge-extra {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  padding: 5px 9px 4px;
+  border-radius: 999px;
+  background: #B4744B;
+  color: #FFFDF7;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  box-shadow: 0 1px 4px rgba(90, 62, 40, 0.18);
+}
+
 /* ---------- about strip ---------- */
 
 .strip {
@@ -433,6 +471,26 @@ article.post {
 }
 
 .post-body h2:first-child { margin-top: 0; }
+
+.post-body h3 {
+  margin: 2.1em 0 0.7em;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* 중심(장형·가슴형·머리형)을 묶는 줄은 유형 이름보다 한 단계 낮게 */
+.post-body h3.type-group {
+  margin: 2.5em 0 0.7em;
+  padding-bottom: 0.45em;
+  border-bottom: 1px dashed var(--line-strong);
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+  font-weight: 650;
+  color: var(--wood);
+}
 
 .post-body figure {
   margin: 2em 0 2.2em;
@@ -1076,6 +1134,8 @@ article.post {
   .site-head .wrap { min-height: 56px; }
 
   .post-body h2 { font-size: 1.08rem; }
+  .post-body h3 { font-size: 1rem; }
+  .post-body h3.type-group { font-size: 0.86rem; }
 
   .post-wrap { padding: 0 18px; }
 

@@ -54,6 +54,8 @@ POST_TAGS = [
     ("신앙", "f-faith"),
 ]
 TAG_CLASS = dict(POST_TAGS)
+# Badge printed on a card that belongs to the 번외 (side-story) series.
+EXTRA_BADGE = "번외"
 KATEX_CSS = (
     '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">'
 )
@@ -82,6 +84,11 @@ def esc_text(value: str) -> str:
 def date_label(iso: str) -> str:
     year, month, day = iso.split("-")
     return "%s. %d. %d." % (year, int(month), int(day))
+
+
+def episode_label(post: dict) -> str:
+    """How a post is numbered: '12화' normally, or its own ``label`` ('번외 1')."""
+    return post.get("label") or "%d화" % post["id"]
 
 
 def read_json(path: Path):
@@ -238,7 +245,9 @@ class Site:
         for block in post["content"]:
             kind = block["type"]
             if kind == "heading":
-                lines.append("        <h2>%s</h2>" % esc(block["text"]))
+                level = block.get("level") or "h2"
+                klass = ' class="%s"' % esc(block["class"]) if block.get("class") else ""
+                lines.append("        <%s%s>%s</%s>" % (level, klass, esc(block["text"]), level))
             elif kind == "paragraph":
                 lines.append("        <p>%s</p>" % block["html"])
             elif kind == "figure":
@@ -275,20 +284,20 @@ class Site:
         )
         if prev:
             out.append(
-                '        <a class="prev" href="%s.html">← %d화 · %s</a>'
-                % (prev["slug"], prev["id"], esc(prev["nav_title"]))
+                '        <a class="prev" href="%s.html">← %s · %s</a>'
+                % (prev["slug"], episode_label(prev), esc(prev["nav_title"]))
             )
         if nxt:
             out.append(
-                '        <a class="next" href="%s.html">%d화 · %s →</a>'
-                % (nxt["slug"], nxt["id"], esc(nxt["nav_title"]))
+                '        <a class="next" href="%s.html">%s · %s →</a>'
+                % (nxt["slug"], episode_label(nxt), esc(nxt["nav_title"]))
             )
         return "\n".join(out) + "\n"
 
     # ------------------------------------------------------------------ pages
     def post_page(self, post: dict) -> str:
         title = esc(post["title"]) + " — " + SITE
-        description = "%s %d화" % (title, post["id"])
+        description = "%s %s" % (title, episode_label(post))
         naver = (
             '<span>·</span><a href="%s" target="_blank" rel="noopener">네이버 블로그 원문 보기 ↗</a>'
             % esc(post["naver_url"])
@@ -314,10 +323,17 @@ class Site:
                     ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
                 ),
                 "footer_extra": "",
-                "ep_label": "%d화 · %s" % (post["id"], post.get("series", SERIES)),
+                "ep_label": "%s · %s" % (episode_label(post), post.get("series", SERIES)),
                 "date_label": date_label(post["date"]),
                 "title": esc(post["title"]),
-                "question": esc(post["question"]),
+                "question": esc(post.get("question") or ""),
+                # 번외 글은 연구 질문이 없어 Q. 블록을 달지 않는다.
+                "question_block": (
+                    '        <p class="post-question"><span class="q-label">Q.</span> %s</p>'
+                    % esc(post["question"])
+                    if post.get("question")
+                    else ""
+                ),
                 "naver_meta": naver,
                 "content": "\n".join(self.body_lines(post)) + "\n",
                 "nav": self.post_nav(post),
@@ -329,6 +345,7 @@ class Site:
     def card_html(self, post: dict) -> str:
         home = post["home"]
         style = home.get("style")
+        extra = bool(post.get("extra"))
         tags = post.get("tags") or []
         pills = "".join(
             '<span class="card-tag %s">%s</span>' % (TAG_CLASS[tag], esc(tag)) for tag in tags
@@ -339,10 +356,16 @@ class Site:
             "alt": home["alt"],
             "thumb_fit": thumb_fit(home["image"]),
             "style": ' style="%s"' % esc(style) if style else "",
-            "episode": "%d화" % post["id"],
+            "card_class": " card-extra" if extra else "",
+            "badge": (
+                '\n              <span class="badge-extra">%s</span>' % EXTRA_BADGE if extra else ""
+            ),
+            "q_mark": "" if extra else '<span class="q-mark">Q.</span> ',
+            # 번외 글은 아래에 붙는 카드 한 줄을 따로 적어 둔다(연구 질문이 없어서).
+            "question": esc(post.get("card_question") or post.get("question") or ""),
+            "episode": episode_label(post),
             "date_label": date_label(post["date"]),
             "title": esc_text(post["title"]),
-            "question": esc(post["question"]),
             "data_tags": esc(" ".join(tags)),
             "tag_pills": ('\n                <span class="card-tags">%s</span>' % pills) if pills else "",
         }

@@ -8,7 +8,7 @@
   "nav_title": "당신의 족쇄는 이것입니다",
   "nav": {
     "prev": "11-brain-rest",
-    "next": ""
+    "next": "extra-02-enneagram-instincts"
   },
   "question": "",
   "card_question": "에니어그램 9가지 유형은 각각 어떤 족쇄에 묶여 있고, 그게 풀리면 어떤 힘이 나올까?",
@@ -21,7 +21,7 @@
   "og_image": "assets/img/extra01-cover-shackle.png",
   "math": false,
   "home": {
-    "order": 1,
+    "order": 2,
     "image": "assets/img/extra01-cover-shackle.png",
     "alt": "한쪽 발목에 쇠사슬 족쇄를 찬 채 황금 열쇠를 든, 안경 쓰고 연구 가운을 걸친 아기 양 캐릭터 그림",
     "style": null

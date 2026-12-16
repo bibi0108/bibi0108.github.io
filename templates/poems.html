@@ -1,0 +1,43 @@
+{{> head}}
+<body class="page-poems">
+
+{{> header}}
+
+<main>
+  <div class="wrap">
+
+    <section class="hero poems-hero">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1>{{heading}}</h1>
+      <div class="rule" role="presentation"></div>
+    </section>
+
+    <section class="poem-field" aria-label="{{heading}}">
+      <ul class="poem-notes">
+{{notes}}
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+{{> footer}}
+
+<dialog class="poem-sheet" id="poem-sheet" aria-label="시 한 편">
+  <div class="sheet-paper">
+    <div class="sheet-top">
+      <p class="sheet-kicker">{{heading}} <span class="sheet-count" data-count></span></p>
+      <button class="sheet-close" type="button" data-close>닫기</button>
+    </div>
+{{sheets}}
+    <div class="sheet-foot">
+      <button class="sheet-step prev" type="button" data-prev><span aria-hidden="true">←</span> <span data-prev-title></span></button>
+      <button class="sheet-step next" type="button" data-next><span data-next-title></span> <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+</dialog>
+
+{{> poem_script}}
+
+</body>
+</html>

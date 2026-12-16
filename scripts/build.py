@@ -3,19 +3,21 @@
 
 Standard library only (Python 3.9+). No third-party packages, no install step.
 
-    python3 scripts/build.py              # write index.html, blocks.html, posts/*.html,
-                                          # sitemap.xml
+    python3 scripts/build.py              # write index.html, poems.html, blocks.html,
+                                          # posts/*.html, sitemap.xml
     python3 scripts/build.py --check      # build to a temp dir and fail if the
                                           # committed files differ
     python3 scripts/build.py --out DIR    # write somewhere else
 
 The sitemap is generated too: the home page (dated by the newest post), the
-question-block page (dated by ``blocks.json``'s ``lastmod``/``date`` when it has
-one, otherwise by the newest post its blocks link to), and every post.
+poem-drawer page (dated by ``poems.json``'s ``lastmod``), the question-block page
+(dated by ``blocks.json``'s ``lastmod``/``date`` when it has one, otherwise by the
+newest post its blocks link to), and every post.
 
 Sources
     content/posts/*.json   one file per post: metadata, body blocks, reference ids
     content/index.json     home page copy
+    content/poems.json     poem-drawer page copy and the poems themselves
     content/blocks.json    question-block page copy and blocks
     data/references.json   the shared reference database, keyed by id
     templates/             page shells and partials
@@ -56,6 +58,13 @@ POST_TAGS = [
 TAG_CLASS = dict(POST_TAGS)
 # Badge printed on a card that belongs to the 번외 (side-story) series.
 EXTRA_BADGE = "번외"
+# 시 서랍의 시는 명조로 읽는다. 사이트의 고딕 본문과 결을 달리하려고
+# jsDelivr(fontsource)에서 Nanum Myeongjo만 이 페이지에 실어 온다.
+POEM_FONTS = "\n".join(
+    '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nanum-myeongjo@5/%s.css">'
+    % weight
+    for weight in (400, 700, 800)
+) + "\n"
 KATEX_CSS = (
     '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">'
 )
@@ -186,10 +195,14 @@ class Site:
             key=lambda post: post["id"],
         )
         self.index = read_json(root / "content" / "index.json")
+        self.poems = read_json(root / "content" / "poems.json")
         self.blocks = read_json(root / "content" / "blocks.json")
 
     # ---------------------------------------------------------------- helpers
-    def page_head(self, *, title, description, og_title, og_description, og_type, og_image, url, css, math=False):
+    def page_head(
+        self, *, title, description, og_title, og_description, og_type, og_image, url, css,
+        math=False, extra_css="",
+    ):
         return {
             "page_title": title,
             "description": description,
@@ -201,6 +214,7 @@ class Site:
             "site": SITE,
             "css": css,
             "katex_css": KATEX_CSS + "\n" if math else "",
+            "extra_css": extra_css,
         }
 
     @staticmethod
@@ -320,6 +334,7 @@ class Site:
                 "brand_href": "../index.html",
                 "nav_links": self.nav_links(
                     ("../blocks.html", "질문 블록", False, False),
+                    ("../poems.html", "시 서랍", False, False),
                     ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
                 ),
                 "footer_extra": "",
@@ -412,6 +427,7 @@ class Site:
                 "brand_href": "index.html",
                 "nav_links": self.nav_links(
                     ("index.html", "본편", True, False),
+                    ("poems.html", "시 서랍", False, False),
                     ("blocks.html", "질문 블록", False, False),
                     ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
                 ),
@@ -523,6 +539,7 @@ class Site:
                 "brand_href": "index.html",
                 "nav_links": self.nav_links(
                     ("index.html", "본편", False, False),
+                    ("poems.html", "시 서랍", False, False),
                     ("blocks.html", "질문 블록", True, False),
                     ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
                 ),
@@ -538,6 +555,95 @@ class Site:
             }
         )
         return self.renderer.render("blocks.html", ctx)
+
+    # ----------------------------------------------------------------- poems
+    @staticmethod
+    def note_style(item: dict) -> str:
+        """A title's own place in the drawer: grid slot, nudge, tilt, drift and delay."""
+        parts = [
+            "--tilt:%sdeg" % item.get("tilt", 0),
+            "--shift:%dpx" % item.get("shift", 0),
+            "--x:%dpx" % item.get("x", 0),
+            "--drift:%ds" % item.get("drift", 14),
+            "--delay:%ds" % item.get("delay", 0),
+        ]
+        if item.get("col") is not None:
+            parts.append("--col:%d" % item["col"])
+            parts.append("--span:%d" % item.get("span", 4))
+        elif item.get("span") is not None:
+            parts.append("--span:%d" % item["span"])
+        if item.get("row") is not None:
+            parts.append("--row:%d" % item["row"])
+        if item.get("justify"):
+            parts.append("--justify:%s" % item["justify"])
+        if item.get("size") is not None:
+            parts.append("--size:%srem" % item["size"])
+        return ' style="%s"' % "; ".join(parts)
+
+    def note_html(self, poem: dict) -> str:
+        ctx = {
+            "style": self.note_style(poem),
+            "slug": esc(poem["slug"]),
+            "title": esc_text(poem["title"]),
+        }
+        return self.renderer.render("partials/poem_note.html", ctx).rstrip("\n")
+
+    def poem_sheet_html(self, poem: dict) -> str:
+        """One unfolded poem: title, when it was written, and its lines as they were."""
+        stanzas = []
+        number = 0
+        for stanza in poem["stanzas"]:
+            lines = []
+            for line in stanza:
+                lines.append(
+                    '            <span class="poem-line" style="--i:%d">%s</span>' % (number, esc_text(line))
+                )
+                number += 1
+            stanzas.append('          <p class="stanza">\n%s\n          </p>' % "\n".join(lines))
+        ctx = {
+            "slug": esc(poem["slug"]),
+            "title_attr": esc(poem["title"]),
+            "title": esc_text(poem["title"]),
+            "align": " is-right" if poem.get("align") == "right" else "",
+            "date_label": esc_text(poem["date_label"]),
+            "occasion": (
+                '<span>%s</span>' % esc_text(poem["occasion"]) if poem.get("occasion") else ""
+            ),
+            "body": "\n".join(stanzas),
+        }
+        return self.renderer.render("partials/poem_sheet.html", ctx).rstrip("\n")
+
+    def poems_page(self) -> str:
+        data = self.poems
+        notes = [self.note_html(poem) for poem in data["poems"]]
+        ctx = self.page_head(
+            title="%s — %s" % (data["heading"], SITE),
+            description=esc(data["description"]),
+            og_title="%s — %s" % (data["heading"], SITE),
+            og_description=esc(data["og_description"]),
+            og_type="website",
+            og_image="%s/%s" % (BASE_URL, data["og_image"]),
+            url="%s/poems.html" % BASE_URL,
+            css="style.css",
+            extra_css=POEM_FONTS,
+        )
+        ctx.update(
+            {
+                "brand_href": "index.html",
+                "nav_links": self.nav_links(
+                    ("index.html", "본편", False, False),
+                    ("poems.html", "시 서랍", True, False),
+                    ("blocks.html", "질문 블록", False, False),
+                    ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
+                ),
+                "footer_extra": "",
+                "eyebrow": esc(data["eyebrow"]),
+                "heading": esc(data["heading"]),
+                "notes": "\n".join(notes),
+                "sheets": "\n".join(self.poem_sheet_html(poem) for poem in data["poems"]),
+            }
+        )
+        return self.renderer.render("poems.html", ctx)
 
     # ---------------------------------------------------------------- sitemap
     @staticmethod
@@ -564,6 +670,7 @@ class Site:
         latest = max(self.post_lastmod(post) for post in self.posts) if self.posts else ""
         entries = [
             (BASE_URL + "/", latest),
+            (BASE_URL + "/poems.html", self.poems.get("lastmod") or latest),
             (BASE_URL + "/blocks.html", self.blocks_lastmod(latest)),
         ] + [
             ("%s/posts/%s.html" % (BASE_URL, post["slug"]), self.post_lastmod(post))
@@ -582,7 +689,11 @@ class Site:
 
     # ------------------------------------------------------------------ build
     def outputs(self) -> dict[str, str]:
-        files = {"index.html": self.index_page(), "blocks.html": self.blocks_page()}
+        files = {
+            "index.html": self.index_page(),
+            "poems.html": self.poems_page(),
+            "blocks.html": self.blocks_page(),
+        }
         for post in self.posts:
             files["posts/%s.html" % post["slug"]] = self.post_page(post)
         files["sitemap.xml"] = self.sitemap()
@@ -648,6 +759,51 @@ class Site:
                     problems.append(
                         "block %r cites %r, which %s does not list" % (title, rid, post["slug"])
                     )
+        problems += self.poem_problems()
+        return problems
+
+    def poem_problems(self) -> list[str]:
+        """Every poem needs a title, at least one stanza and a valid spot in the drawer."""
+        problems = []
+        poems = self.poems.get("poems") or []
+        if not poems:
+            problems.append("poems.json holds no poems")
+        slugs = [poem.get("slug") for poem in poems]
+        if len(set(slugs)) != len(slugs):
+            problems.append("duplicate poem slugs: %s" % slugs)
+        for poem in poems:
+            name = poem.get("slug") or poem.get("title") or "?"
+            if not poem.get("title"):
+                problems.append("poem %r: missing title" % name)
+            if poem.get("align") not in ("left", "right"):
+                problems.append("poem %r: align must be left or right" % name)
+            stanzas = poem.get("stanzas") or []
+            if not stanzas:
+                problems.append("poem %r: no stanzas" % name)
+            lines = [line for stanza in stanzas for line in stanza]
+            if not lines or any(not line.strip() for line in lines):
+                problems.append("poem %r: empty or blank line" % name)
+            if poem.get("excerpt") and lines and poem["excerpt"] not in lines:
+                problems.append(
+                    "poem %r: the quoted line %r is not one of its lines"
+                    % (name, poem["excerpt"])
+                )
+            justify = poem.get("justify")
+            if justify is not None and justify not in ("start", "center", "end"):
+                problems.append("poem %r: justify must be start, center or end" % name)
+            for key in ("col", "span", "row", "x", "size", "tilt", "shift", "drift", "delay"):
+                if key in poem and (isinstance(poem[key], bool) or not isinstance(poem[key], (int, float))):
+                    problems.append("poem %r: %s must be a number" % (name, key))
+            col = poem.get("col")
+            span = poem.get("span", 4)
+            if col is not None and not (1 <= col <= 12 and 1 <= span and col + span - 1 <= 12):
+                problems.append(
+                    "poem %r: grid slot col=%s span=%s falls outside the 12 columns"
+                    % (name, col, span)
+                )
+        image = self.poems.get("og_image")
+        if image and not (self.root / image).exists():
+            problems.append("poems.json: missing og_image %s" % image)
         return problems
 
 

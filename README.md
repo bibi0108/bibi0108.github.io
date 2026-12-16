@@ -2,7 +2,7 @@
 
 김은모의 호기심꽂이 아카이브. 네이버 블로그(blog.naver.com/bibi0108)에 연재한 글을 정적 HTML로 옮겨 둔 사이트입니다.
 
-글은 데이터(`content/`, `data/`)로, 페이지 껍데기와 레이아웃은 템플릿(`templates/`)으로 분리되어 있고, `scripts/build.py`가 이 둘을 합쳐 배포용 HTML을 만듭니다. 저장소 루트의 `index.html`, `blocks.html`, `posts/*.html`은 모두 빌드 산출물입니다. 직접 고치지 말고 원본을 고친 뒤 다시 빌드하세요.
+글은 데이터(`content/`, `data/`)로, 페이지 껍데기와 레이아웃은 템플릿(`templates/`)으로 분리되어 있고, `scripts/build.py`가 이 둘을 합쳐 배포용 HTML을 만듭니다. 저장소 루트의 `index.html`, `poems.html`, `blocks.html`, `posts/*.html`은 모두 빌드 산출물입니다. 직접 고치지 말고 원본을 고친 뒤 다시 빌드하세요.
 
 ## 구조
 
@@ -10,16 +10,17 @@
 content/
   posts/01-devices.json … 11-brain-rest.json   글 한 편 = 파일 하나
   index.json                                   홈(서랍) 문구
+  poems.json                                   시 서랍 문구와 시
   blocks.json                                  질문 블록 페이지 문구와 카드 45개
 data/
   references.json                              통합 참고문헌 DB (ID → 문헌)
 templates/
-  post.html  index.html  blocks.html           페이지 껍데기
+  post.html  index.html  poems.html  blocks.html   페이지 껍데기
   partials/                                    head·header·footer·카드·참고문헌 목록 조각
 scripts/
   build.py                                     content + data + templates → HTML
   check.py                                     빌드 결과 검증 (커밋본 / 리팩토링 전 사본과 비교)
-index.html  blocks.html  posts/*.html          빌드 산출물 (커밋 대상)
+index.html  poems.html  blocks.html  posts/*.html   빌드 산출물 (커밋 대상)
 style.css  assets/img/  sitemap.xml  robots.txt .nojekyll    그대로 서빙되는 정적 파일
 ```
 
@@ -28,7 +29,7 @@ style.css  assets/img/  sitemap.xml  robots.txt .nojekyll    그대로 서빙되
 Python 3.9 이상, 외부 패키지 없음. 저장소 루트에서:
 
 ```bash
-python3 scripts/build.py            # index.html, blocks.html, posts/*.html 다시 생성
+python3 scripts/build.py            # index.html, poems.html, blocks.html, posts/*.html 다시 생성
 python3 scripts/build.py --check    # 생성 결과가 커밋된 HTML과 같은지 검사 (다르면 exit 1)
 python3 scripts/build.py --out /tmp/site   # 다른 폴더에 생성
 python3 scripts/check.py            # 빌드 일치 + 정적 파일 존재 확인
@@ -71,6 +72,38 @@ python3 scripts/check.py --against <예전 사이트 폴더>   # 예전 HTML과 
 - `nav`를 비워 두면(`""`) 그 방향 링크를 만들지 않고, `nav` 자체를 지우면 회차 순서대로 자동 연결합니다.
 - `math`가 `true`면 KaTeX 스크립트와 CSS를 페이지에 넣습니다. 본문 수식은 `\( ... \)` 또는 `$$ ... $$`로 씁니다.
 
+## 시 데이터 (`content/poems.json`)
+
+`poems.html`(시 서랍)의 문구와 시를 담습니다. 시 한 편이 배열의 한 항목입니다.
+
+```json
+{
+  "slug": "songgot",
+  "title": "송곳",
+  "date": "2026-12-13",
+  "date_label": "2026. 12. 13.",
+  "occasion": "새벽 세 시 무렵",
+  "align": "left",
+  "tilt": 1.8,
+  "shift": 0,
+  "x": -8,
+  "drift": 12,
+  "delay": -7,
+  "col": 5,
+  "span": 4,
+  "row": 2,
+  "justify": "center",
+  "size": 1.52,
+  "stanzas": [["송곳,"], ["송곳,", "태곳적에는 잠들어 있었을"]]
+}
+```
+
+- `stanzas`는 연의 배열이고, 연 하나가 줄의 배열입니다. 빈 줄로 연을 나누고, 줄바꿈은 그대로 화면에 나갑니다.
+- `align`은 시 본문 정렬입니다(`left` 또는 `right`). 오른쪽 정렬로 쓴 시는 `right`로 둡니다.
+- 서랍 안에는 시 제목만 보입니다. `col`(12칸 격자의 시작 칸, 1~12) · `span`(차지하는 칸 수) · `row`(줄) · `justify`(`start`/`center`/`end`)로 데스크톱에서 제목이 놓일 자리를 잡고, `x`(좌우 미세 이동, px) · `shift`(아래로 내려앉는 정도, px)로 자리를 조금씩 어긋나게 합니다. `col`을 빼면 `span`만큼 빈 칸에 자동으로 흐르고, 모바일에서는 한 줄로 차곡차곡 놓입니다.
+- `tilt`(기울기, 도) · `size`(제목 글자 크기, rem) · `drift`(떠다니는 주기, 초) · `delay`(출발 시점, 초)로 제목마다 조금씩 다르게 둥실거립니다.
+- 맨 위의 `eyebrow`, `heading`, `lastmod`가 페이지 문구와 사이트맵 날짜를 정합니다.
+
 ## 참고문헌 DB (`data/references.json`)
 
 ```json
@@ -96,9 +129,9 @@ python3 scripts/check.py --against <예전 사이트 폴더>   # 예전 HTML과 
 
 1. `python3 scripts/build.py`로 페이지를 다시 만듭니다.
 2. 결과가 커밋본과 다르면 `Rebuild pages` 커밋으로 되돌려 커밋합니다(`GITHUB_TOKEN` 커밋은 새 워크플로를 부르지 않아 반복되지 않습니다).
-3. `index.html`, `blocks.html`, `posts/`, `assets/`, `style.css`, `sitemap.xml`, `robots.txt`, `.nojekyll`만 `_site`로 모아 GitHub Pages 아티팩트로 올리고 `actions/deploy-pages`로 배포합니다.
+3. `index.html`, `poems.html`, `blocks.html`, `posts/`, `assets/`, `style.css`, `sitemap.xml`, `robots.txt`, `.nojekyll`만 `_site`로 모아 GitHub Pages 아티팩트로 올리고 `actions/deploy-pages`로 배포합니다.
 
-그래서 글을 쓸 때는 `content/`·`data/`만 고쳐 push하면 되고, 로컬에서 빌드하지 않아도 됩니다. 빌드 산출물(`index.html`, `blocks.html`, `posts/*.html`)은 저장소에도 계속 남겨 두어 사이트가 서빙하는 내용을 그대로 볼 수 있습니다. Pages 설정은 `build_type: workflow`입니다(`gh api repos/bibi0108/bibi0108.github.io/pages`). pull request에서는 `build-check.yml`이 커밋본과 소스가 맞는지만 검사합니다.
+그래서 글을 쓸 때는 `content/`·`data/`만 고쳐 push하면 되고, 로컬에서 빌드하지 않아도 됩니다. 빌드 산출물(`index.html`, `poems.html`, `blocks.html`, `posts/*.html`)은 저장소에도 계속 남겨 두어 사이트가 서빙하는 내용을 그대로 볼 수 있습니다. Pages 설정은 `build_type: workflow`입니다(`gh api repos/bibi0108/bibi0108.github.io/pages`). pull request에서는 `build-check.yml`이 커밋본과 소스가 맞는지만 검사합니다.
 
 ## 확인
 

@@ -1231,3 +1231,377 @@ article.post {
   .post-body .refs-toggle > summary,
   .post-body .refs-toggle > summary::before { transition: none; }
 }
+
+/* ---------- 시 서랍 (poems) ---------- */
+
+/* 서랍 틀도 쪽지도 없이, 종이 배경 위에 시 제목 글자만 둥실 떠 있다.
+   제목을 누르면 시 한 편이 종이로 촤륵 펼쳐진다. */
+
+.page-poems .hero { padding-bottom: 0; }
+
+.poem-serif,
+.note-title,
+.poem-title,
+.poem-body {
+  font-family: "Nanum Myeongjo", "AppleMyungjo", "Batang", "바탕", Georgia, serif;
+}
+
+/* 제목들이 떠다닐 넓은 빈 종이 — 테두리도 배경도 없이 히어로 아래 구분선부터 바로 이어진다 */
+.poem-field {
+  position: relative;
+  min-height: 360px;
+  padding: 54px 20px 72px;
+}
+
+/* 12칸 격자 위에서 시마다 칸·높이·기울기를 달리해 놓는다. */
+.poem-notes {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 12px;
+  row-gap: 44px;
+  align-items: start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.note-cell {
+  grid-column: var(--col, auto) / span var(--span, 4);
+  grid-row: var(--row, auto);
+  justify-self: var(--justify, start);
+  display: flex;
+  margin-top: var(--shift, 0px);
+  margin-left: var(--x, 0px);
+  transform: rotate(var(--tilt, 0deg));
+  animation: note-drift var(--drift, 14s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  will-change: transform;
+}
+
+/* 제자리에서 아주 조금, 아주 느리게 둥실거린다 */
+@keyframes note-drift {
+  0%, 100% { transform: rotate(var(--tilt, 0deg)) translate3d(0, 0, 0); }
+  33% { transform: rotate(calc(var(--tilt, 0deg) + 0.5deg)) translate3d(4px, -9px, 0); }
+  66% { transform: rotate(calc(var(--tilt, 0deg) - 0.3deg)) translate3d(-3px, -4px, 0); }
+}
+
+.poem-note {
+  position: relative;
+  display: inline-block;
+  padding: 6px 10px 11px;
+  font-family: "Nanum Myeongjo", "AppleMyungjo", "Batang", "바탕", Georgia, serif;
+  font-size: var(--size, 1.32rem);
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: -0.012em;
+  color: var(--ink-soft);
+  text-align: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-shadow: 0 10px 16px rgba(112, 78, 48, 0.14);
+  transition: color 0.28s ease, text-shadow 0.28s ease, transform 0.28s ease;
+}
+
+/* 호버·포커스 때만 글자 아래 옅은 밑줄이 그어진다 */
+.poem-note::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 4px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(180, 116, 75, 0) 0%,
+    rgba(180, 116, 75, 0.55) 18%,
+    rgba(180, 116, 75, 0.85) 50%,
+    rgba(180, 116, 75, 0.55) 82%,
+    rgba(180, 116, 75, 0) 100%
+  );
+  opacity: 0;
+  transform: scaleX(0.55);
+  transition: opacity 0.28s ease, transform 0.28s ease;
+  pointer-events: none;
+}
+
+.poem-note:hover,
+.poem-note:focus-visible {
+  color: var(--wood);
+  text-shadow: 0 14px 18px rgba(140, 86, 48, 0.22);
+  transform: translateY(-3px);
+}
+
+.poem-note:hover::after,
+.poem-note:focus-visible::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.poem-note:active {
+  transform: translateY(-1px);
+  color: #9A5F3B;
+}
+
+.poem-note:focus-visible {
+  outline: 2px solid var(--wood);
+  outline-offset: 2px;
+}
+
+/* ---------- 펼쳐진 시 (dialog) ---------- */
+
+.poem-sheet {
+  width: min(660px, calc(100% - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 40px);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+}
+
+.poem-sheet::backdrop {
+  background: rgba(52, 40, 30, 0.36);
+  backdrop-filter: blur(3px);
+}
+
+.sheet-paper {
+  max-height: calc(100dvh - 40px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 26px 36px 0;
+  background: linear-gradient(180deg, #FFFDF8 0%, var(--paper) 38%, #FBF5E9 100%);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 44px 76px -46px rgba(50, 36, 24, 0.65);
+  transform-origin: 50% 0;
+}
+
+.poem-sheet.is-open .sheet-paper {
+  animation: sheet-unfold 0.52s cubic-bezier(0.22, 0.7, 0.2, 1) both;
+}
+
+/* 접혀 있던 종이가 위쪽을 축으로 촤륵 펴진다 */
+@keyframes sheet-unfold {
+  from {
+    transform: perspective(1100px) rotateX(-13deg) scaleY(0.955);
+    opacity: 0.3;
+  }
+  to {
+    transform: perspective(1100px) rotateX(0deg) scaleY(1);
+    opacity: 1;
+  }
+}
+
+.sheet-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 13px;
+  border-bottom: 1px dashed var(--line-strong);
+}
+
+.sheet-kicker {
+  margin: 0;
+  font-size: 0.74rem;
+  font-weight: 650;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--wood);
+}
+
+.sheet-count {
+  margin-left: 6px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+
+.sheet-close {
+  flex: none;
+  padding: 7px 13px 6px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  color: var(--muted);
+  background: var(--paper-2);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.sheet-close:hover,
+.sheet-close:focus-visible {
+  color: var(--wood);
+  border-color: var(--wood-soft);
+  background: var(--wood-soft);
+}
+
+.poem {
+  padding: 26px 0 4px;
+}
+
+.poem-title {
+  margin: 0;
+  font-size: clamp(1.34rem, 3.6vw, 1.68rem);
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.poem-meta {
+  margin: 9px 0 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.poem-meta span + span::before {
+  content: "·";
+  margin: 0 8px;
+  color: var(--line-strong);
+}
+
+.poem-body {
+  font-size: 1.01rem;
+  line-height: 1.92;
+  letter-spacing: 0;
+  color: var(--ink-soft);
+}
+
+.poem-body.is-right,
+.poem.is-right .poem-body { text-align: right; }
+
+.poem-body .stanza { margin: 0 0 1.4em; }
+.poem-body .stanza:last-child { margin-bottom: 0.4em; }
+
+.poem-line { display: block; }
+
+.poem-sheet.is-open .poem-line {
+  animation: line-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: calc(var(--i, 0) * 45ms + 110ms);
+}
+
+@keyframes line-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sheet-foot {
+  position: sticky;
+  bottom: 0;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 12px 0 14px;
+  background: #FBF5E9;
+  border-top: 1px dashed var(--line-strong);
+}
+
+/* 종이가 더 남아 있으면 넘김 줄 위로 시가 옅게 사라진다 */
+.sheet-foot::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -26px;
+  height: 26px;
+  background: linear-gradient(180deg, rgba(251, 245, 233, 0) 0%, #FBF5E9 92%);
+  pointer-events: none;
+}
+
+.sheet-step {
+  max-width: 47%;
+  padding: 8px 2px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.sheet-step.next { margin-left: auto; text-align: right; }
+.sheet-step:hover { color: var(--wood); }
+
+.sheet-step:focus-visible,
+.sheet-close:focus-visible {
+  outline: 2px solid var(--wood-soft);
+  outline-offset: 2px;
+  border-radius: 8px;
+  color: var(--wood);
+}
+
+@media (max-width: 760px) {
+  .page-poems .hero { padding-bottom: 0; }
+
+  .poem-field {
+    min-height: 0;
+    padding: 28px 6px 56px;
+  }
+
+  .poem-notes { grid-template-columns: 1fr; row-gap: 26px; }
+
+  .note-cell {
+    grid-column: auto / span 1;
+    grid-row: auto;
+    margin-top: calc(var(--shift, 0px) * 0.36);
+    margin-left: 0;
+  }
+
+  .poem-note {
+    padding: 5px 8px 10px;
+    font-size: calc(var(--size, 1.32rem) * 0.9);
+  }
+  .poem-note::after { left: 8px; right: 8px; bottom: 3px; }
+  .sheet-paper { padding: 20px 20px 0; }
+  .poem { padding-top: 20px; }
+  .poem-meta { margin-bottom: 20px; }
+  /* 긴 줄도 접히지 않게 화면 폭에 맞춰 아주 조금씩 줄인다 */
+  .poem-body {
+    font-size: clamp(0.8rem, calc((100vw - 74px) / 20.6), 0.99rem);
+    line-height: 1.98;
+  }
+  .poem-body .stanza { margin-bottom: 1.35em; }
+}
+
+@media (max-width: 430px) {
+  .site-head .wrap {
+    flex-wrap: wrap;
+    min-height: 52px;
+    row-gap: 2px;
+  }
+
+  .head-links { gap: 9px; font-size: 0.76rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .note-cell { animation: none; }
+  .poem-note,
+  .poem-note::after { transition: none; }
+  .poem-note:hover,
+  .poem-note:focus-visible,
+  .poem-note:active { transform: none; }
+  .poem-sheet.is-open .sheet-paper { animation: none; }
+  .poem-sheet.is-open .poem-line { animation: none; }
+}

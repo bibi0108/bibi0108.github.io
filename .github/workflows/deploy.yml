@@ -45,8 +45,7 @@ jobs:
       - name: Stage the site
         run: |
           mkdir -p _site
-          cp -r index.html poems.html 
-          blocks.html posts assets style.css sitemap.xml robots.txt .nojekyll _site/
+          cp -r index.html poems.html blocks.html posts assets style.css sitemap.xml robots.txt .nojekyll _site/
 
       - uses: actions/configure-pages@v5
 

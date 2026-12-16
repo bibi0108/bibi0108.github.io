@@ -649,7 +649,7 @@ class Site:
         return self.renderer.render("partials/poem_note.html", ctx).rstrip("\n")
 
     def poem_sheet_html(self, poem: dict) -> str:
-        """One unfolded poem: title, when it was written, and its lines as they were."""
+        """One unfolded poem: its title and its lines as they were."""
         stanzas = []
         number = 0
         for stanza in poem["stanzas"]:
@@ -665,10 +665,6 @@ class Site:
             "title_attr": esc(poem["title"]),
             "title": esc_text(poem["title"]),
             "align": " is-right" if poem.get("align") == "right" else "",
-            "date_label": esc_text(poem["date_label"]),
-            "occasion": (
-                '<span>%s</span>' % esc_text(poem["occasion"]) if poem.get("occasion") else ""
-            ),
             "body": "\n".join(stanzas),
         }
         return self.renderer.render("partials/poem_sheet.html", ctx).rstrip("\n")

@@ -1527,10 +1527,12 @@
       "html": "Riso, D. R., &amp; Hudson, R. (2000), Understanding the Enneagram, revised ed., Houghton Mifflin (이차조의 열정·고정관념·덕 표를 정리한 출처. 표 전체는 2차 정리본으로 대조)"
     },
     "ichazo-1982": {
-      "text": "Ichazo, O. (1982), Between Metaphysics and Protoanalysis: A Theory for Analyzing the Human Psyche, Arica Institute Press",
-      "links": [],
+      "text": "Ichazo, O. (1982), Between Metaphysics and Protoanalysis: A Theory for Analyzing the Human Psyche, Arica Institute Press (1982년 1차 문헌. Internet Archive 대출 열람본 {0}에서 확인. 세 본능의 뼈대는 나란조(1994)와 체스넛(2013)의 정리를 통해 확인)",
+      "links": [
+        "https://archive.org/details/betweenmetaphysi00icha"
+      ],
       "year": 1982,
-      "html": "Ichazo, O. (1982), Between Metaphysics and Protoanalysis: A Theory for Analyzing the Human Psyche, Arica Institute Press"
+      "html": "Ichazo, O. (1982), Between Metaphysics and Protoanalysis: A Theory for Analyzing the Human Psyche, Arica Institute Press (1982년 1차 문헌. Internet Archive 대출 열람본 <a href=\"https://archive.org/details/betweenmetaphysi00icha\" target=\"_blank\" rel=\"noopener\">https://archive.org/details/betweenmetaphysi00icha</a>에서 확인. 세 본능의 뼈대는 나란조(1994)와 체스넛(2013)의 정리를 통해 확인)"
     },
     "naranjo-1994-instincts": {
       "text": "Naranjo, C. (1994), Character and Neurosis: An Integrative View, Gateways/IDHHB (12~13페이지의 세 변형 구분과 각주 3, 155페이지 7번의 세 하위유형 직접 확인)",
@@ -1557,10 +1559,12 @@
       "html": "Riso, D. R., &amp; Hudson, R. (1999), The Wisdom of the Enneagram, Bantam Books (70~74쪽 `The Instinctual Variants`와 유형별 본능 절 직접 확인)"
     },
     "hudson-2020-instinct-notes": {
-      "text": "Hudson, R. (2020), 본능 세 구역 강의 노트 공개 배포본 (one-to-one 명칭과 성적 본능 3구역)",
-      "links": [],
+      "text": "Hudson, R. (2020), \"Enneagram Instincts (SP, SX, SO) and Subtypes\" (2020년 트위터/X에 올린 본능·하위유형 설명을 모은 공개 PDF, one-to-one 명칭과 성적 본능 3구역), {0}",
+      "links": [
+        "https://www.docdroid.net/file/download/QTXfwgk/hudson-subtypes-pdf.pdf"
+      ],
       "year": 2020,
-      "html": "Hudson, R. (2020), 본능 세 구역 강의 노트 공개 배포본 (one-to-one 명칭과 성적 본능 3구역)"
+      "html": "Hudson, R. (2020), &quot;Enneagram Instincts (SP, SX, SO) and Subtypes&quot; (2020년 트위터/X에 올린 본능·하위유형 설명을 모은 공개 PDF, one-to-one 명칭과 성적 본능 3구역), <a href=\"https://www.docdroid.net/file/download/QTXfwgk/hudson-subtypes-pdf.pdf\" target=\"_blank\" rel=\"noopener\">https://www.docdroid.net/file/download/QTXfwgk/hudson-subtypes-pdf.pdf</a>"
     },
     "luckovich-2021-instinctual-drives": {
       "text": "Luckovich, J. (2021), The Instinctual Drives and the Enneagram, ISBN 978-0-578-78497-7",
@@ -1585,10 +1589,12 @@
       "html": "Luckovich, J. (2024), \"The Sexual Instinct is not a 'One-on-One', 'Intimacy', 'Eros', or 'Transmitting' Instinct\", <a href=\"https://www.johnluckovich.com/articles/the-sexual-instinct-is-not-a-one-on-one-intimacy-eros-or-transmitting-instinct\" target=\"_blank\" rel=\"noopener\">https://www.johnluckovich.com/articles/the-sexual-instinct-is-not-a-one-on-one-intimacy-eros-or-transmitting-instinct</a>"
     },
     "sikora-2017-instinctual-biases": {
-      "text": "Sikora, M. (2017), \"The Three Instinctual Biases and How they Shape Your Behavior at Home and Work\", LinkedIn",
-      "links": [],
+      "text": "Sikora, M. (2017), \"The Three Instinctual Biases and How they Shape Your Behavior at Home and Work\", LinkedIn Pulse, 2017년 8월 8일, {0}",
+      "links": [
+        "https://www.linkedin.com/pulse/three-instinctual-biases-how-shape-your-behavior-home-mario-sikora"
+      ],
       "year": 2017,
-      "html": "Sikora, M. (2017), \"The Three Instinctual Biases and How they Shape Your Behavior at Home and Work\", LinkedIn"
+      "html": "Sikora, M. (2017), &quot;The Three Instinctual Biases and How they Shape Your Behavior at Home and Work&quot;, LinkedIn Pulse, 2017년 8월 8일, <a href=\"https://www.linkedin.com/pulse/three-instinctual-biases-how-shape-your-behavior-home-mario-sikora\" target=\"_blank\" rel=\"noopener\">https://www.linkedin.com/pulse/three-instinctual-biases-how-shape-your-behavior-home-mario-sikora</a>"
     },
     "sikora-2024-instinctual-biases": {
       "text": "Sikora, M. (2024), \"The First Descriptive Element of the ATA Enneagram: The Three Instinctual Biases\", {0}",

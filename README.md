@@ -87,8 +87,11 @@ python3 scripts/check.py --against <예전 사이트 폴더>   # 예전 HTML과 
   "tilt": 1.8,
   "shift": 0,
   "x": -8,
-  "drift": 12,
-  "delay": -7,
+  "drift": 6.9,
+  "float_x": -12,
+  "float_y": -14,
+  "spin": 1.2,
+  "delay": -4.2,
   "col": 5,
   "span": 4,
   "row": 2,
@@ -101,7 +104,9 @@ python3 scripts/check.py --against <예전 사이트 폴더>   # 예전 HTML과 
 - `stanzas`는 연의 배열이고, 연 하나가 줄의 배열입니다. 빈 줄로 연을 나누고, 줄바꿈은 그대로 화면에 나갑니다.
 - `align`은 시 본문 정렬입니다(`left` 또는 `right`). 오른쪽 정렬로 쓴 시는 `right`로 둡니다.
 - 서랍 안에는 시 제목만 보입니다. `col`(12칸 격자의 시작 칸, 1~12) · `span`(차지하는 칸 수) · `row`(줄) · `justify`(`start`/`center`/`end`)로 데스크톱에서 제목이 놓일 자리를 잡고, `x`(좌우 미세 이동, px) · `shift`(아래로 내려앉는 정도, px)로 자리를 조금씩 어긋나게 합니다. `col`을 빼면 `span`만큼 빈 칸에 자동으로 흐르고, 모바일에서는 한 줄로 차곡차곡 놓입니다.
-- `tilt`(기울기, 도) · `size`(제목 글자 크기, rem) · `drift`(떠다니는 주기, 초) · `delay`(출발 시점, 초)로 제목마다 조금씩 다르게 둥실거립니다.
+- `tilt`(기울기, 도) · `size`(제목 글자 크기, rem) · `drift`(한 바퀴 도는 주기, 초) · `delay`(출발 시점, 초)로 제목마다 조금씩 다르게 둥실거립니다.
+- `float_x`(좌우로 떠다니는 폭, px) · `float_y`(위아래로 떠다니는 폭, px) · `spin`(떠다니며 흔들리는 기울기, 도)로 유영의 크기와 방향을 정합니다. 음수를 넣으면 반대 방향으로 돕니다. 기본값은 `15` · `-17` · `1.4`이고, 작은 화면에서는 자동으로 0.6배로 줄어듭니다.
+- `card_question`은 홈 카드에 붙는 한 줄입니다. 비우면 카드에 제목만 남고 그 줄 자체가 사라집니다(`templates/partials/card.html`의 `{{#question_block}}…{{/question_block}}` 구역 — 값이 비면 템플릿에서 통째로 빠집니다).
 - 맨 위의 `eyebrow`, `heading`, `lastmod`가 페이지 문구와 사이트맵 날짜를 정합니다.
 
 ## 참고문헌 DB (`data/references.json`)

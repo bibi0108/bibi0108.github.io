@@ -182,6 +182,14 @@ class Renderer:
             lambda m: self.render("partials/%s.html" % m.group(1), ctx).rstrip("\n"),
             text,
         )
+        # {{#name}} ... {{/name}} — 값이 비어 있으면 통째로 사라진다(카드의 질문 줄처럼
+        # 있을 때만 그리는 자리).
+        text = re.sub(
+            r"\{\{#\s*([\w.]+)\s*\}\}(.*?)\{\{/\s*\1\s*\}\}",
+            lambda m: m.group(2) if str(ctx.get(m.group(1), "")).strip() else "",
+            text,
+            flags=re.S,
+        )
         return re.sub(r"\{\{\s*([\w.]+)\s*\}\}", lambda m: str(ctx.get(m.group(1), "")), text)
 
 
@@ -365,6 +373,9 @@ class Site:
         pills = "".join(
             '<span class="card-tag %s">%s</span>' % (TAG_CLASS[tag], esc(tag)) for tag in tags
         )
+        # 번외 글은 아래에 붙는 카드 한 줄을 따로 적어 둔다. 비어 있으면 그 줄
+        # 자체를 만들지 않아 제목만 깔끔하게 남는다.
+        question = (post.get("card_question") or post.get("question") or "").strip()
         card = {
             "slug": post["slug"],
             "image": home["image"],
@@ -376,8 +387,9 @@ class Site:
                 '\n              <span class="badge-extra">%s</span>' % EXTRA_BADGE if extra else ""
             ),
             "q_mark": "" if extra else '<span class="q-mark">Q.</span> ',
-            # 번외 글은 아래에 붙는 카드 한 줄을 따로 적어 둔다(연구 질문이 없어서).
-            "question": esc(post.get("card_question") or post.get("question") or ""),
+            # 번외 글은 아래에 붙는 카드 한 줄을 따로 적어 둔다. 비어 있으면 템플릿의
+            # {{#question_block}} 구역이 통째로 사라져 제목만 깔끔하게 남는다.
+            "question_block": esc(question) if question else "",
             "episode": episode_label(post),
             "date_label": date_label(post["date"]),
             "title": esc_text(post["title"]),
@@ -564,8 +576,11 @@ class Site:
             "--tilt:%sdeg" % item.get("tilt", 0),
             "--shift:%dpx" % item.get("shift", 0),
             "--x:%dpx" % item.get("x", 0),
-            "--drift:%ds" % item.get("drift", 14),
-            "--delay:%ds" % item.get("delay", 0),
+            "--drift:%ss" % item.get("drift", 8),
+            "--fx:%spx" % item.get("float_x", 15),
+            "--fy:%spx" % item.get("float_y", -17),
+            "--spin:%sdeg" % item.get("spin", 1.4),
+            "--delay:%ss" % item.get("delay", 0),
         ]
         if item.get("col") is not None:
             parts.append("--col:%d" % item["col"])
@@ -791,7 +806,10 @@ class Site:
             justify = poem.get("justify")
             if justify is not None and justify not in ("start", "center", "end"):
                 problems.append("poem %r: justify must be start, center or end" % name)
-            for key in ("col", "span", "row", "x", "size", "tilt", "shift", "drift", "delay"):
+            for key in (
+                "col", "span", "row", "x", "size", "tilt", "shift", "drift", "delay",
+                "float_x", "float_y", "spin",
+            ):
                 if key in poem and (isinstance(poem[key], bool) or not isinstance(poem[key], (int, float))):
                     problems.append("poem %r: %s must be a number" % (name, key))
             col = poem.get("col")

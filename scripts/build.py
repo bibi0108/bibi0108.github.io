@@ -3,11 +3,17 @@
 
 Standard library only (Python 3.9+). No third-party packages, no install step.
 
-    python3 scripts/build.py              # write index.html, poems.html, blocks.html,
-                                          # posts/*.html, sitemap.xml
+    python3 scripts/build.py              # write index.html, poems/index.html,
+                                          # blocks/index.html, posts/<slug>/index.html,
+                                          # the old .html redirects, sitemap.xml
     python3 scripts/build.py --check      # build to a temp dir and fail if the
                                           # committed files differ
     python3 scripts/build.py --out DIR    # write somewhere else
+
+Addresses carry no ``.html``: the home page is ``/``, the poem drawer ``/poems/``,
+the question blocks ``/blocks/`` and each post ``/posts/<slug>/``. The old
+``.html`` addresses still exist as small redirect pages, so links shared before
+the switch (Naver, Threads, old comments) keep working.
 
 The sitemap is generated too: the home page (dated by the newest post), the
 poem-drawer page (dated by ``poems.json``'s ``lastmod``), the question-block page
@@ -98,6 +104,44 @@ def date_label(iso: str) -> str:
 def episode_label(post: dict) -> str:
     """How a post is numbered: '12화' normally, or its own ``label`` ('번외 1')."""
     return post.get("label") or "%d화" % post["id"]
+
+
+def post_url(slug: str) -> str:
+    """Where a post lives: the clean ``/posts/<slug>/``.
+
+    Written from the site root, so it reads the same from any depth.
+    """
+    return "/posts/%s/" % slug
+
+
+def post_slug(href: str) -> str | None:
+    """The slug a post link points at, in either the clean or the old form."""
+    match = re.match(r"(?:/)?posts/([^/]+?)(?:/|\.html)?$", (href or "").strip())
+    return match.group(1) if match else None
+
+
+def block_href(href: str) -> str:
+    """A question block's link to its post, as the clean address."""
+    slug = post_slug(href)
+    return post_url(slug) if slug else href
+
+
+def asset_path(src: str) -> str:
+    """A body picture as a site-root path.
+
+    Post bodies write pictures relative to ``posts/`` (``../assets/img/…``). A
+    post page now sits two levels down at ``/posts/<slug>/``, so the leading
+    step is dropped and the path is read from the root instead of gaining
+    another one.
+    """
+    if src.startswith("../"):
+        return "/" + src[3:]
+    return src
+
+
+def asset_file(src: str) -> str:
+    """Where a picture sits in the repository (``assets/img/x.png``)."""
+    return asset_path(src).lstrip("/")
 
 
 def read_json(path: Path):
@@ -274,7 +318,7 @@ class Site:
                 lines.append("        <p>%s</p>" % block["html"])
             elif kind == "figure":
                 img = '<img src="%s" alt="%s" loading="%s">' % (
-                    block["src"],
+                    asset_path(block["src"]),
                     block["alt"],
                     block.get("loading") or "lazy",
                 )
@@ -306,13 +350,13 @@ class Site:
         )
         if prev:
             out.append(
-                '        <a class="prev" href="%s.html">← %s · %s</a>'
-                % (prev["slug"], episode_label(prev), esc(prev["nav_title"]))
+                '        <a class="prev" href="%s">← %s · %s</a>'
+                % (post_url(prev["slug"]), episode_label(prev), esc(prev["nav_title"]))
             )
         if nxt:
             out.append(
-                '        <a class="next" href="%s.html">%s · %s →</a>'
-                % (nxt["slug"], episode_label(nxt), esc(nxt["nav_title"]))
+                '        <a class="next" href="%s">%s · %s →</a>'
+                % (post_url(nxt["slug"]), episode_label(nxt), esc(nxt["nav_title"]))
             )
         return "\n".join(out) + "\n"
 
@@ -333,16 +377,16 @@ class Site:
             og_description=description,
             og_type="article",
             og_image="%s/%s" % (BASE_URL, post["og_image"]),
-            url="%s/posts/%s.html" % (BASE_URL, post["slug"]),
-            css="../style.css",
+            url="%s%s" % (BASE_URL, post_url(post["slug"])),
+            css="/style.css",
             math=post.get("math", False),
         )
         ctx.update(
             {
-                "brand_href": "../index.html",
+                "brand_href": "/",
                 "nav_links": self.nav_links(
-                    ("../blocks.html", "질문 블록", False, False),
-                    ("../poems.html", "시 서랍", False, False),
+                    ("/blocks/", "질문 블록", False, False),
+                    ("/poems/", "시 서랍", False, False),
                     ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
                 ),
                 "footer_extra": "",
@@ -377,6 +421,7 @@ class Site:
         # 자체를 만들지 않아 제목만 깔끔하게 남는다.
         question = (post.get("card_question") or post.get("question") or "").strip()
         card = {
+            "href": post_url(post["slug"]),
             "slug": post["slug"],
             "image": home["image"],
             "alt": home["alt"],
@@ -431,16 +476,16 @@ class Site:
             og_type="website",
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
             url="%s/" % BASE_URL,
-            css="style.css",
+            css="/style.css",
         )
         strip = "\n".join("        <p>%s</p>" % para for para in data["strip_paragraphs"])
         ctx.update(
             {
-                "brand_href": "index.html",
+                "brand_href": "/",
                 "nav_links": self.nav_links(
-                    ("index.html", "본편", True, False),
-                    ("poems.html", "시 서랍", False, False),
-                    ("blocks.html", "질문 블록", False, False),
+                    ("/", "본편", True, False),
+                    ("/poems/", "시 서랍", False, False),
+                    ("/blocks/", "질문 블록", False, False),
                     ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
                 ),
                 "footer_extra": "",
@@ -478,7 +523,7 @@ class Site:
         the post's ``#references`` list. ``ref_url`` is an explicit override for
         a block whose post keeps no reference list at all.
         """
-        href = item.get("ref_url") or ""
+        href = block_href(item.get("ref_url") or "")
         title = item.get("ref_title") or ""
         year = item.get("ref_year") or ""
         rid = item.get("ref_id")
@@ -490,9 +535,9 @@ class Site:
             if links:
                 href = links[0]
             elif not href:
-                href = "%s#ref-%s" % (item["href"], rid)
+                href = "%s#ref-%s" % (block_href(item["href"]), rid)
         if not href:
-            href = item["href"] + "#references"
+            href = block_href(item["href"]) + "#references"
         if not title:
             title = "이 글로" if item.get("ref_url") else "이 글의 참고한 자료"
         return href, title, str(year) if year else ""
@@ -520,7 +565,7 @@ class Site:
                 "weight": item["weight"],
                 "category": item["category"],
                 "category_label": labels[item["category"]],
-                "href": item["href"],
+                "href": esc(block_href(item["href"])),
                 "episode": esc(item["episode"]),
                 "state": esc(item["state"]),
                 "title": item["title_html"],
@@ -543,16 +588,16 @@ class Site:
             og_description=esc(self.fill_total(data["og_description"], total)),
             og_type="website",
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
-            url="%s/blocks.html" % BASE_URL,
-            css="style.css",
+            url="%s/blocks/" % BASE_URL,
+            css="/style.css",
         )
         ctx.update(
             {
-                "brand_href": "index.html",
+                "brand_href": "/",
                 "nav_links": self.nav_links(
-                    ("index.html", "본편", False, False),
-                    ("poems.html", "시 서랍", False, False),
-                    ("blocks.html", "질문 블록", True, False),
+                    ("/", "본편", False, False),
+                    ("/poems/", "시 서랍", False, False),
+                    ("/blocks/", "질문 블록", True, False),
                     ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
                 ),
                 "footer_extra": "    <span>© 2026 김은모 (bibi0108)</span>\n",
@@ -638,17 +683,17 @@ class Site:
             og_description=esc(data["og_description"]),
             og_type="website",
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
-            url="%s/poems.html" % BASE_URL,
-            css="style.css",
+            url="%s/poems/" % BASE_URL,
+            css="/style.css",
             extra_css=POEM_FONTS,
         )
         ctx.update(
             {
-                "brand_href": "index.html",
+                "brand_href": "/",
                 "nav_links": self.nav_links(
-                    ("index.html", "본편", False, False),
-                    ("poems.html", "시 서랍", True, False),
-                    ("blocks.html", "질문 블록", False, False),
+                    ("/", "본편", False, False),
+                    ("/poems/", "시 서랍", True, False),
+                    ("/blocks/", "질문 블록", False, False),
                     ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
                 ),
                 "footer_extra": "",
@@ -675,8 +720,12 @@ class Site:
         explicit = self.blocks.get("lastmod") or self.blocks.get("date")
         if explicit:
             return explicit
-        by_href = {"posts/%s.html" % post["slug"]: post for post in self.posts}
-        linked = [by_href[item["href"]] for item in self.blocks["items"] if item.get("href") in by_href]
+        by_slug = {post["slug"]: post for post in self.posts}
+        linked = [
+            by_slug[slug]
+            for slug in (post_slug(item["href"]) for item in self.blocks["items"])
+            if slug in by_slug
+        ]
         if not linked:
             return latest
         return max(self.post_lastmod(post) for post in linked)
@@ -685,10 +734,10 @@ class Site:
         latest = max(self.post_lastmod(post) for post in self.posts) if self.posts else ""
         entries = [
             (BASE_URL + "/", latest),
-            (BASE_URL + "/poems.html", self.poems.get("lastmod") or latest),
-            (BASE_URL + "/blocks.html", self.blocks_lastmod(latest)),
+            (BASE_URL + "/poems/", self.poems.get("lastmod") or latest),
+            (BASE_URL + "/blocks/", self.blocks_lastmod(latest)),
         ] + [
-            ("%s/posts/%s.html" % (BASE_URL, post["slug"]), self.post_lastmod(post))
+            ("%s%s" % (BASE_URL, post_url(post["slug"])), self.post_lastmod(post))
             for post in self.posts
         ]
         lines = [
@@ -703,14 +752,48 @@ class Site:
         return "\n".join(lines) + "\n"
 
     # ------------------------------------------------------------------ build
+    @staticmethod
+    def redirect(to_path: str, title: str) -> str:
+        """A light page on an old ``.html`` address that sends the reader on.
+
+        The meta refresh covers browsers with JavaScript off, the script
+        replaces rather than adds a history entry, and the canonical link and
+        ``noindex`` keep search engines on the clean address.
+        """
+        return "\n".join(
+            [
+                "<!DOCTYPE html>",
+                '<html lang="ko">',
+                "<head>",
+                '<meta charset="utf-8">',
+                '<meta name="viewport" content="width=device-width, initial-scale=1">',
+                "<title>%s</title>" % esc(title),
+                '<link rel="canonical" href="%s">' % esc(BASE_URL + to_path),
+                '<meta name="robots" content="noindex">',
+                '<meta http-equiv="refresh" content="0; url=%s">' % esc(to_path),
+                "<script>location.replace(%s);</script>" % json.dumps(to_path),
+                "</head>",
+                "<body>",
+                '<p><a href="%s">%s</a></p>' % (esc(to_path), esc(title)),
+                "</body>",
+                "</html>",
+            ]
+        ) + "\n"
+
     def outputs(self) -> dict[str, str]:
         files = {
             "index.html": self.index_page(),
-            "poems.html": self.poems_page(),
-            "blocks.html": self.blocks_page(),
+            "poems/index.html": self.poems_page(),
+            "blocks/index.html": self.blocks_page(),
+            # Old addresses, kept as redirects so shared links do not rot.
+            "poems.html": self.redirect("/poems/", "시 서랍 — %s" % SITE),
+            "blocks.html": self.redirect("/blocks/", "질문 블록 — %s" % SITE),
         }
         for post in self.posts:
-            files["posts/%s.html" % post["slug"]] = self.post_page(post)
+            files["posts/%s/index.html" % post["slug"]] = self.post_page(post)
+            files["posts/%s.html" % post["slug"]] = self.redirect(
+                post_url(post["slug"]), "%s — %s" % (post["title"], SITE)
+            )
         files["sitemap.xml"] = self.sitemap()
         return files
 
@@ -729,7 +812,7 @@ class Site:
                     problems.append("%s cites unknown reference id %r" % (post["slug"], rid))
             for block in post["content"]:
                 if block["type"] == "figure":
-                    path = self.root / block["src"].replace("../", "")
+                    path = self.root / asset_file(block["src"])
                     if not path.exists():
                         problems.append("%s: missing image %s" % (post["slug"], block["src"]))
             if post.get("home") and post["home"].get("image"):
@@ -758,12 +841,13 @@ class Site:
                 if tag not in known_tags:
                     problems.append("%s: unknown tag %r" % (post["slug"], tag))
         by_href = {"posts/%s.html" % post["slug"]: post for post in self.posts}
+        by_slug = {post["slug"]: post for post in self.posts}
         filters = {f["filter"] for f in self.blocks["filters"]}
         for item in self.blocks["items"]:
             title = item.get("title_html", "?")
             if item["category"] not in filters or item["category"] == "all":
                 problems.append("block %r has unknown category %r" % (title, item["category"]))
-            post = by_href.get(item["href"])
+            post = by_slug.get(post_slug(item["href"])) or by_href.get(item["href"])
             if post is None:
                 problems.append("block %r links to unknown post %r" % (title, item["href"]))
             rid = item.get("ref_id")

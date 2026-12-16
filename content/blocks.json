@@ -38,18 +38,18 @@
     {
       "weight": "w3",
       "category": "eng",
-      "href": "posts/01-devices.html",
+      "href": "posts/01-devices/",
       "episode": "1화",
       "state": "답 있음",
       "title_html": "몸에서 저항 역할은 무엇이 할까?",
       "body_html": "혈압을 잡는 일은 모세혈관 앞의 세동맥이 맡는다. 혈류 저항은 혈관 반지름의 네제곱에 반비례해서, 고혈압이 오래가면 세동맥이 좁고 딱딱해지며 혈압을 더 밀어 올린다.",
-      "ref_url": "posts/01-devices.html",
+      "ref_url": "posts/01-devices/",
       "ref_title": "이 질문이 나온 글로"
     },
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "방금 들은 전화번호는 왜 앞자리부터 사라질까?",
@@ -59,7 +59,7 @@
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/03-fullbody-network.html",
+      "href": "posts/03-fullbody-network/",
       "episode": "3화",
       "state": "답 있음",
       "title_html": "머릿속 생각은 왜 말로 나오면 일부만 전해질까?",
@@ -68,7 +68,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "하던 이야기로 못 돌아오는 이유는?",
@@ -78,7 +78,7 @@
     {
       "weight": "w2",
       "category": "psych",
-      "href": "posts/07-meaning-of-life.html",
+      "href": "posts/07-meaning-of-life/",
       "episode": "7화",
       "state": "답 있음",
       "title_html": "의미를 느끼는 것과 의미를 찾는 것은 다른가?",
@@ -88,18 +88,18 @@
     {
       "weight": "w3",
       "category": "eng",
-      "href": "posts/01-devices.html",
+      "href": "posts/01-devices/",
       "episode": "1화",
       "state": "답 있음",
       "title_html": "몸에서 가변저항과 스트레인 게이지 역할은 무엇이 할까?",
       "body_html": "R=ρL/A라서 물체가 조금만 휘어도 저항이 변한다. 몸에서는 메르켈 촉각수용기와 근방추가 늘어남을 전기 신호로 바꾼다. 측정 범위를 넘게 당기면 센서가 늘어난 채로 굳고, 계속 눌린 수용기는 조용해지다가 아래 신경이 상한다.",
-      "ref_url": "posts/01-devices.html",
+      "ref_url": "posts/01-devices/",
       "ref_title": "이 질문이 나온 글로"
     },
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "기억은 서랍일까, 그물일까?",
@@ -109,7 +109,7 @@
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/03-fullbody-network.html",
+      "href": "posts/03-fullbody-network/",
       "episode": "3화",
       "state": "답 있음",
       "title_html": "마침표와 ㅋㅋ와 이모티콘은 왜 붙일까?",
@@ -119,18 +119,18 @@
     {
       "weight": "w2",
       "category": "eng",
-      "href": "posts/01-devices.html",
+      "href": "posts/01-devices/",
       "episode": "1화",
       "state": "답 있음",
       "title_html": "몸에서 커패시터 역할은 무엇이 할까?",
       "body_html": "지질이중층이 절연체, 안팎의 이온이 전하라서 -70mV에서 쉬다가 문턱에 이르면 활동전위가 오른다. 정격을 넘기면 절연이 뚫기듯, 활동전위 뒤 불응기에는 다음 신호가 잠시 막힌다.",
-      "ref_url": "posts/01-devices.html",
+      "ref_url": "posts/01-devices/",
       "ref_title": "이 질문이 나온 글로"
     },
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "자주 쓰는 기억은 왜 빨리 나오고, 안 쓰는 기억은 어디로 갈까?",
@@ -140,7 +140,7 @@
     {
       "weight": "w3",
       "category": "psych",
-      "href": "posts/07-meaning-of-life.html",
+      "href": "posts/07-meaning-of-life/",
       "episode": "7화",
       "state": "답 있음",
       "title_html": "의미를 찾아 헤매는 사람은 어떤 사람들일까?",
@@ -150,7 +150,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "해마는 기억 창고일까?",
@@ -160,7 +160,7 @@
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/04-language-dialect.html",
+      "href": "posts/04-language-dialect/",
       "episode": "4화",
       "state": "답 있음",
       "title_html": "모국어는 왜 생각이 끝나기 전에 나올까?",
@@ -169,7 +169,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "잠자는 동안 기억은 어떻게 옮겨질까?",
@@ -179,18 +179,18 @@
     {
       "weight": "w2",
       "category": "eng",
-      "href": "posts/01-devices.html",
+      "href": "posts/01-devices/",
       "episode": "1화",
       "state": "답 있음",
       "title_html": "몸에서 인덕터 역할은 무엇이 할까?",
       "body_html": "인덕터는 이미 돌아가는 흐름의 속도가 갑자기 바뀌지 않게 붙잡는 관성이다. 미주신경이 갑자기 세게 작동하면 심박이 뚝 떨어지는 것도 그런 성질이다.",
-      "ref_url": "posts/01-devices.html",
+      "ref_url": "posts/01-devices/",
       "ref_title": "이 질문이 나온 글로"
     },
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "내 작업기억은 정말 네 칸일까?",
@@ -200,18 +200,18 @@
     {
       "weight": "w3",
       "category": "eng",
-      "href": "posts/01-devices.html",
+      "href": "posts/01-devices/",
       "episode": "1화",
       "state": "답 있음",
       "title_html": "몸에서 다이오드 역할은 무엇이 할까?",
       "body_html": "실리콘 다이오드는 순방향으로 0.7V쯤 지나야 열린다. 판막은 압력 차이로만 열리고 닫히며, 역류하는 순간이 곧 병이다.",
-      "ref_url": "posts/01-devices.html",
+      "ref_url": "posts/01-devices/",
       "ref_title": "이 질문이 나온 글로"
     },
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/04-language-dialect.html",
+      "href": "posts/04-language-dialect/",
       "episode": "4화",
       "state": "답 있음",
       "title_html": "사투리는 왜 뜻보다 정서를 먼저 건드릴까?",
@@ -221,7 +221,7 @@
     {
       "weight": "w2",
       "category": "psych",
-      "href": "posts/07-meaning-of-life.html",
+      "href": "posts/07-meaning-of-life/",
       "episode": "7화",
       "state": "답 있음",
       "title_html": "점술을 좋아하는 사람은 자기초월이 낮을까?",
@@ -231,7 +231,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "자전거 타는 법은 왜 말로 설명이 안 될까?",
@@ -241,18 +241,18 @@
     {
       "weight": "w3",
       "category": "eng",
-      "href": "posts/01-devices.html",
+      "href": "posts/01-devices/",
       "episode": "1화",
       "state": "답 있음",
       "title_html": "몸에서 BJT 역할은 무엇이 할까?",
       "body_html": "베이스에 전류가 실제로 흘러야 큰 전류가 열리는 소자라 계속 전력을 먹는다. 몸에서는 물질을 직접 주고받는 화학 시냅스가 그렇다. 전달물질이 바닥나면 피로해지지만 다시 채울 수 있어 느리고 오래 간다.",
-      "ref_url": "posts/01-devices.html",
+      "ref_url": "posts/01-devices/",
       "ref_title": "이 질문이 나온 글로"
     },
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "뇌에는 왜 저장과 연산이 따로 없을까?",
@@ -262,7 +262,7 @@
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/04-language-dialect.html",
+      "href": "posts/04-language-dialect/",
       "episode": "4화",
       "state": "답 있음",
       "title_html": "다 큰 뇌도 언어를 배우면 변할까?",
@@ -272,7 +272,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/02-brain-ram.html",
+      "href": "posts/02-brain-ram/",
       "episode": "2화",
       "state": "답 있음",
       "title_html": "목격자 진술은 왜 서로 다를까?",
@@ -282,18 +282,18 @@
     {
       "weight": "w2",
       "category": "eng",
-      "href": "posts/01-devices.html",
+      "href": "posts/01-devices/",
       "episode": "1화",
       "state": "답 있음",
       "title_html": "몸에서 MOSFET 역할은 무엇이 할까?",
       "body_html": "게이트가 산화막으로 절연되어 전류 없이 전압만으로 문을 여는 소자다. 몸에서는 전압 개폐 이온 채널이 그 일을 한다. 산화막이 얇아 정격보다 센 전압 한 번에 뚫리듯, 채널 하나가 계속 열려 있으면 그 세포의 신호 균형이 깨진다.",
-      "ref_url": "posts/01-devices.html",
+      "ref_url": "posts/01-devices/",
       "ref_title": "이 질문이 나온 글로"
     },
     {
       "weight": "w3",
       "category": "psych",
-      "href": "posts/07-meaning-of-life.html",
+      "href": "posts/07-meaning-of-life/",
       "episode": "7화",
       "state": "답 있음",
       "title_html": "불안하면 과학도 믿게 될까?",
@@ -303,7 +303,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/03-fullbody-network.html",
+      "href": "posts/03-fullbody-network/",
       "episode": "3화",
       "state": "답 있음",
       "title_html": "대화는 어떻게 0.2초 만에 주고받을까?",
@@ -313,7 +313,7 @@
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/04-language-dialect.html",
+      "href": "posts/04-language-dialect/",
       "episode": "4화",
       "state": "답 있음",
       "title_html": "어른이 되어 사투리를 익히는 건 외국어와 같을까?",
@@ -323,7 +323,7 @@
     {
       "weight": "w2",
       "category": "eng",
-      "href": "posts/03-fullbody-network.html",
+      "href": "posts/03-fullbody-network/",
       "episode": "3화",
       "state": "답 있음",
       "title_html": "컴퓨터는 왜 사람처럼 같이 말하지 못할까?",
@@ -333,7 +333,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/03-fullbody-network.html",
+      "href": "posts/03-fullbody-network/",
       "episode": "3화",
       "state": "답 있음",
       "title_html": "만지면 정말 덜 아플까?",
@@ -343,7 +343,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/06-sweet-umami.html",
+      "href": "posts/06-sweet-umami/",
       "episode": "6화",
       "state": "답 있음",
       "title_html": "단맛과 감칠맛이 T1R3를 같이 쓴다는 게 무슨 뜻일까?",
@@ -353,7 +353,7 @@
     {
       "weight": "w3",
       "category": "eng",
-      "href": "posts/08-fly-brain-verilog.html",
+      "href": "posts/08-fly-brain-verilog/",
       "episode": "8화",
       "state": "답 있음",
       "title_html": "C로 내려가거나 GPU를 쓰면 빨라질까?",
@@ -363,7 +363,7 @@
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/04-language-dialect.html",
+      "href": "posts/04-language-dialect/",
       "episode": "4화",
       "state": "답 있음",
       "title_html": "다 큰 내가 외국어를 배우는 법은?",
@@ -373,7 +373,7 @@
     {
       "weight": "w2",
       "category": "psych",
-      "href": "posts/07-meaning-of-life.html",
+      "href": "posts/07-meaning-of-life/",
       "episode": "7화",
       "state": "답 있음",
       "title_html": "같은 신앙 안에서도 질문을 안고 사는 사람이 있을까?",
@@ -383,7 +383,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/06-sweet-umami.html",
+      "href": "posts/06-sweet-umami/",
       "episode": "6화",
       "state": "답 있음",
       "title_html": "같은 단맛 수용체를 쓰는데 감미료마다 뒷맛이 다른 이유는?",
@@ -393,7 +393,7 @@
     {
       "weight": "w3",
       "category": "eng",
-      "href": "posts/08-fly-brain-verilog.html",
+      "href": "posts/08-fly-brain-verilog/",
       "episode": "8화",
       "state": "답 있음",
       "title_html": "벡터 명령어까지 쓰면?",
@@ -403,7 +403,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/06-sweet-umami.html",
+      "href": "posts/06-sweet-umami/",
       "episode": "6화",
       "state": "답 있음",
       "title_html": "설탕을 안 넣은 새우는 왜 달까?",
@@ -413,7 +413,7 @@
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/05-culture-pragmatics.html",
+      "href": "posts/05-culture-pragmatics/",
       "episode": "5화",
       "state": "답 있음",
       "title_html": "일본인은 왜 고맙다고 할 때도 '스미마셍'을 쓸까?",
@@ -423,7 +423,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/06-sweet-umami.html",
+      "href": "posts/06-sweet-umami/",
       "episode": "6화",
       "state": "답 있음",
       "title_html": "감칠맛도 보상 회로를 자극할까?",
@@ -433,7 +433,7 @@
     {
       "weight": "w2",
       "category": "eng",
-      "href": "posts/08-fly-brain-verilog.html",
+      "href": "posts/08-fly-brain-verilog/",
       "episode": "8화",
       "state": "답 있음",
       "title_html": "베릴로그로 회로를 구우면?",
@@ -443,7 +443,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/06-sweet-umami.html",
+      "href": "posts/06-sweet-umami/",
       "episode": "6화",
       "state": "답 있음",
       "title_html": "사람마다 감칠맛을 다르게 느끼는 이유는?",
@@ -453,7 +453,7 @@
     {
       "weight": "w3",
       "category": "eng",
-      "href": "posts/08-fly-brain-verilog.html",
+      "href": "posts/08-fly-brain-verilog/",
       "episode": "8화",
       "state": "답 있음",
       "title_html": "뇌를 몸에 붙이면 진짜 걷고 먹을까?",
@@ -463,7 +463,7 @@
     {
       "weight": "w2",
       "category": "lang",
-      "href": "posts/05-culture-pragmatics.html",
+      "href": "posts/05-culture-pragmatics/",
       "episode": "5화",
       "state": "답 있음",
       "title_html": "그릇이 깨졌다고 말하는 방식이 기억도 바꿀까?",
@@ -473,7 +473,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/07-meaning-of-life.html",
+      "href": "posts/07-meaning-of-life/",
       "episode": "7화",
       "state": "답 있음",
       "title_html": "찾는 동안 뇌에서는 무슨 일이 일어날까?",
@@ -483,7 +483,7 @@
     {
       "weight": "w2",
       "category": "eng",
-      "href": "posts/08-fly-brain-verilog.html",
+      "href": "posts/08-fly-brain-verilog/",
       "episode": "8화",
       "state": "답 있음",
       "title_html": "왜 어느 층에서도 메모리가 발목을 잡을까?",
@@ -493,7 +493,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/09-hat-headache.html",
+      "href": "posts/09-hat-headache/",
       "episode": "9화",
       "state": "답 있음",
       "title_html": "모자를 벗으면 왜 한 시간 안에 사라질까?",
@@ -503,7 +503,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/09-hat-headache.html",
+      "href": "posts/09-hat-headache/",
       "episode": "9화",
       "state": "답 있음",
       "title_html": "모자가 누르는 곳은 머리뼈 안쪽일까?",
@@ -513,7 +513,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/09-hat-headache.html",
+      "href": "posts/09-hat-headache/",
       "episode": "9화",
       "state": "답 있음",
       "title_html": "같은 헬멧인데 사람마다 다른 곳이 눌리는 이유는?",
@@ -523,7 +523,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/09-hat-headache.html",
+      "href": "posts/09-hat-headache/",
       "episode": "9화",
       "state": "답 있음",
       "title_html": "두피에서 가장 예민한 곳은 어디일까?",
@@ -533,7 +533,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/09-hat-headache.html",
+      "href": "posts/09-hat-headache/",
       "episode": "9화",
       "state": "답 있음",
       "title_html": "가벼운 모자만 쓰면 머리가 안 아플까?",
@@ -543,7 +543,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/09-hat-headache.html",
+      "href": "posts/09-hat-headache/",
       "episode": "9화",
       "state": "답 있음",
       "title_html": "편두통이 있으면 모자 두통도 더 잘 올까?",
@@ -553,7 +553,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/09-hat-headache.html",
+      "href": "posts/09-hat-headache/",
       "episode": "9화",
       "state": "답 있음",
       "title_html": "모자 두통은 얼마나 흔할까?",
@@ -563,7 +563,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/09-hat-headache.html",
+      "href": "posts/09-hat-headache/",
       "episode": "9화",
       "state": "답 있음",
       "title_html": "묶은 머리 두통은 모자 두통과 뭐가 다를까?",
@@ -573,7 +573,7 @@
     {
       "weight": "w3",
       "category": "psych",
-      "href": "posts/10-god-the-father.html",
+      "href": "posts/10-god-the-father/",
       "episode": "10화",
       "state": "답 있음",
       "title_html": "하나님과의 관계도 애착이라고 부를 수 있을까?",
@@ -583,7 +583,7 @@
     {
       "weight": "w2",
       "category": "psych",
-      "href": "posts/10-god-the-father.html",
+      "href": "posts/10-god-the-father/",
       "episode": "10화",
       "state": "답 있음",
       "title_html": "위협을 만나면 누구나 하나님께 가까워질까?",
@@ -593,7 +593,7 @@
     {
       "weight": "w3",
       "category": "psych",
-      "href": "posts/10-god-the-father.html",
+      "href": "posts/10-god-the-father/",
       "episode": "10화",
       "state": "답 있음",
       "title_html": "갑작스러운 회심은 누구에게 일어날까?",
@@ -603,7 +603,7 @@
     {
       "weight": "w2",
       "category": "psych",
-      "href": "posts/10-god-the-father.html",
+      "href": "posts/10-god-the-father/",
       "episode": "10화",
       "state": "답 있음",
       "title_html": "신앙을 수단으로 쓰는 사람과 목적으로 쓰는 사람은 다를까?",
@@ -613,7 +613,7 @@
     {
       "weight": "w3",
       "category": "psych",
-      "href": "posts/10-god-the-father.html",
+      "href": "posts/10-god-the-father/",
       "episode": "10화",
       "state": "답 있음",
       "title_html": "신앙이 삶의 목적과 이어질까?",
@@ -623,7 +623,7 @@
     {
       "weight": "w2",
       "category": "psych",
-      "href": "posts/10-god-the-father.html",
+      "href": "posts/10-god-the-father/",
       "episode": "10화",
       "state": "답 있음",
       "title_html": "즉흥 기도와 주기도문은 뇌에서 다를까?",
@@ -633,7 +633,7 @@
     {
       "weight": "w3",
       "category": "psych",
-      "href": "posts/10-god-the-father.html",
+      "href": "posts/10-god-the-father/",
       "episode": "10화",
       "state": "답 있음",
       "title_html": "기도는 불안을 낮춰 줄까?",
@@ -643,7 +643,7 @@
     {
       "weight": "w2",
       "category": "psych",
-      "href": "posts/10-god-the-father.html",
+      "href": "posts/10-god-the-father/",
       "episode": "10화",
       "state": "답 있음",
       "title_html": "하나님께 안정적으로 붙어 있으면 신학 탐구도 깊어질까?",
@@ -653,7 +653,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "과부하는 감각에서 올까, 머릿속에서 올까?",
@@ -663,7 +663,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "하루 종일 머리를 쓰면 뇌에 뭐가 쌓일까?",
@@ -673,7 +673,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "과부하를 느껴도 실제 수행은 괜찮을 수 있을까?",
@@ -683,7 +683,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "자연을 걸으면 머리가 회복될까?",
@@ -693,7 +693,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "자연 노출은 얼마나 효과가 있을까?",
@@ -703,7 +703,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "자연 회복 연구는 믿을 만할까?",
@@ -713,7 +713,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "짧은 휴식은 왜 효과가 있을까?",
@@ -723,7 +723,7 @@
     {
       "weight": "w2",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "3분짜리 휴식은 만능일까?",
@@ -733,7 +733,7 @@
     {
       "weight": "w3",
       "category": "brain",
-      "href": "posts/11-brain-rest.html",
+      "href": "posts/11-brain-rest/",
       "episode": "11화",
       "state": "답 있음",
       "title_html": "초록이 많은 곳에서 폰을 보면 쉬는 걸까?",

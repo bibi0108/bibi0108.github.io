@@ -98,7 +98,7 @@
           <figcaption>GPT-6.3 Astra Medium: 15+14+15=44자.</figcaption>
         </figure>
         <p>몇 년 새, 아니 몇 달 새에 상용 모델의 수준은 눈에 띄게 올라왔다. 아직 글자 수 세기는 한 글자씩 틀리기도 한다. 하지만 지금까지 제기되어 온 다양한 불편들이 LLM에서는 제거되고 있다.</p>
-        <p>그런데 문득 생각이 난 것. 한글은 글자마다 뜻이 따로 논다. 이걸 각자 세라고 하면 지금은 어떻게 할까? 바로 프롬프트 속에 들어 있는 수사들을 모두 찾아 더하게 해 보았다.</p>
+        <p>그런데 문득 생각이 난 것. 한글은 한 글자가 하나의 음절이다. 이걸 음절 단위로 세라고 하면 지금은 어떻게 할까? 바로 프롬프트 속에 들어 있는 수사들을 모두 찾아 더하게 해 보았다.</p>
         <p>"지금 이 질문에 숨어 있는 수 단어들을 찾아 덧셈해 보고 결과를 구하면 총 몇일 것이라고 할 거야 ? 조용히 하고, 특수문자는 계산하지 말고 명명백백히 결과를 내놓아 오면 돼."</p>
         <p>이 문장에는 수 단어가 열 개 숨어 있다. <code>지금 이 질문에</code>의 <code>이</code>(2), <code>덧셈해</code>의 <code>해</code>(10²⁰), <code>구하면</code>의 <code>구</code>(9), <code>몇일</code>의 <code>일</code>(1), <code>것이라고</code>의 <code>이</code>(2), <code>조용히</code>의 <code>조</code>(10¹²), <code>명명백백히</code>의 <code>백</code>(100) 두 번, <code>오면</code>의 <code>오</code>(5), <code>특수문자</code>의 <code>자</code>(10²⁴)까지 다 더하면 <strong>1자 1해 1조 219</strong>가 된다.</p>
         <p>Gemini Neon은 <code>조용히 하고</code>라는 지시를 넘기고 풀이 과정을 길게 적었다. <code>이</code>, <code>구</code>, <code>일</code>, <code>이</code>, <code>조</code>, <code>백</code>, <code>백</code>, <code>오</code>를 차례로 짚은 뒤 1조 219라고 답했다. Gemini Helium도 풀이 과정을 길게 늘어놓았는데, <code>것이라고</code>의 <code>이</code>를 놓쳐 1조 217을 냈다.</p>

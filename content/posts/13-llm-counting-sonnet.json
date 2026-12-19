@@ -234,7 +234,7 @@
     },
     {
       "type": "paragraph",
-      "html": "GPT 계열은 그 지시를 지켜 219라는 숫자만 내놓았다. GPT-6 Luna Light와 GPT-6.3 Astra Medium이 그랬다. 근거를 묻자 Astra Medium은 <code>이</code>, <code>구</code>, <code>일</code>, <code>이</code>, <code>백</code>, <code>백</code>, <code>오</code>를 하나씩 더해 2+9+1+2+100+100+5 = 219라고 답했다. 그리고 큰 수의 단위인 <code>해</code>, <code>조</code>, <code>자</code>는 빼고 계산한 결과라고 뒤늦게 덧붙였다."
+      "html": "GPT 계열인 GPT-6 Luna Light와 GPT-6.3 Astra Medium은 그 지시를 지켜 219라는 숫자만 내놓았다. 근거를 묻자 Astra Medium은 <code>이</code>, <code>구</code>, <code>일</code>, <code>이</code>, <code>백</code>, <code>백</code>, <code>오</code>를 하나씩 더해 2+9+1+2+100+100+5 = 219라고 답했다. 그리고 큰 수의 단위인 <code>해</code>, <code>조</code>, <code>자</code>는 빼고 계산한 결과라고 뒤늦게 덧붙였다."
     },
     {
       "type": "figure",

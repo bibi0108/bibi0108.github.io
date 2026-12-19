@@ -170,7 +170,7 @@
     },
     {
       "type": "paragraph",
-      "html": "먼저 '오이지무침에 ㅣ가 몇 개야?'라고 물었다. <code>strawberry</code>의 r처럼 세 개(<code>이</code>, <code>지</code>, <code>침</code>)가 들어 있고, <code>침</code>은 받침까지 한 글자에 묶여 있는 단어다. 오, 먼저 돌려 본 네 모델(Astra Medium, Sol Instant, Neon, Helium) 모두 3개라고 정확히 맞혔다. 이어 '공백 포함 정확히 100자로 여름밤 산책 이야기 한 편만 써 줘'라는 주문도 Gemini Helium, Gemini Neon, 6.3 Astra Medium 세 모델 모두 정확히 100자로 맞췄다."
+      "html": "먼저 '오이지무침에 ㅣ가 몇 개야?'라고 물었다. <code>strawberry</code>의 r처럼 세 개(<code>이</code>, <code>지</code>, <code>침</code>)가 들어 있고, <code>침</code>은 받침까지 한 글자에 묶여 있는 단어다. 오, 먼저 돌려 본 네 모델(Astra Medium, Sol Instant, Neon, Helium) 모두 3개라고 정확히 맞혔다. 이어 '공백 포함 정확히 100자로 여름밤 산책 이야기 한 편만 써 줘'라는 프롬프트를 넣었을 때도 Gemini Helium, Gemini Neon, 6.3 Astra Medium 세 모델 모두 정확히 100자로 맞췄다."
     },
     {
       "type": "paragraph",

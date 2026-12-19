@@ -104,7 +104,7 @@
     },
     {
       "type": "paragraph",
-      "html": "그렇다고 무작정 다음 단어만 찍는 것도 아니다. Anthropic 연구팀의 \"On the Biology of a Large Language Model\"(Lindsey 등, 2025)에 \"Planning in Poems\"라는 절이 있다. Claude 3.5 Haiku에게 \"He saw a carrot and had to grab it\"에 이어지는 행을 쓰라고 했다. 그랬더니 둘째 행이 시작되기 전 줄바꿈 토큰에서 이미 계획이 잡혔다. 'rabbit'이나 'habit' 같은 끝단어 후보와 맞물린 특징이 작동하고 있었던 것이다. 시 25편에 이 특징을 주입하자 70퍼센트에서 그 단어로 행을 끝냈다. 저자들은 특정 사례에 대한 관찰이라고 못 박았다."
+      "html": "실제로 미리 계획을 잡는 사례도 있다. Anthropic 연구팀의 \"On the Biology of a Large Language Model\"(Lindsey 등, 2025)에 \"Planning in Poems\"라는 절이 있다. Claude 3.5 Haiku에게 \"He saw a carrot and had to grab it\"에 이어지는 행을 쓰라고 했다. 그랬더니 둘째 행이 시작되기 전 줄바꿈 토큰에서 이미 계획이 잡혔다. 'rabbit'이나 'habit' 같은 끝단어 후보와 맞물린 특징이 작동하고 있었던 것이다. 시 25편에 이 특징을 주입하자 70퍼센트에서 그 단어로 행을 끝냈다."
     },
     {
       "type": "heading",

@@ -90,7 +90,7 @@
       "src": "../assets/img/09-cap-pressure.png",
       "alt": "왼쪽은 테가 좁은 볼캡을 눌러쓴 공대생 양의 정수리와 이마에 빨간 화살표가 좁게 몰리고, 오른쪽은 큰 비니를 느슨하게 쓴 양 주위로 파란 화살표가 사방으로 고르게 퍼지는 두 컷 그림",
       "loading": "lazy",
-      "caption": "좁은 테에 힘이 몰리는 모자와, 힘이 넓게 퍼지는 모자."
+      "caption": null
     },
     {
       "type": "paragraph",
@@ -137,7 +137,7 @@
       "src": "../assets/img/09-shoe-hat.png",
       "alt": "왼쪽은 발에 꽉 낀 신발을 두 손으로 잡아당기며 찡그린 양, 오른쪽은 앞뒤로 긴 머리에 베레모가 꽉 끼어 이마와 뒤통수 털을 누르고 있는 옆모습 양",
       "loading": "lazy",
-      "caption": "안 맞는 신발처럼, 안 맞는 모자도 이마와 뒤통수를 누른다."
+      "caption": null
     },
     {
       "type": "paragraph",
@@ -220,7 +220,7 @@
       "src": "../assets/img/09-late-morning-cap.png",
       "alt": "자명종이 가리키는 늦은 아침, 이불을 박차고 나온 양이 볼캡을 눌러쓰며 이마에 땀방울을 띄운 그림",
       "loading": "lazy",
-      "caption": "늦잠 잔 날 아침, 모자를 눌러쓰는 그 선택."
+      "caption": null
     }
   ],
   "references": {

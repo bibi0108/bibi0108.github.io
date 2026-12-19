@@ -207,6 +207,7 @@ a { color: inherit; }
 
 .card.no-thumb .card-body {
   min-height: 194px;
+  justify-content: center;
 }
 
 .card-thumb {

@@ -215,11 +215,11 @@
     },
     {
       "type": "paragraph",
-      "html": "\"지금 이 질문에 숨어 있는 수 단어들을 찾아 덧셈해 보고 결과를 구하면 총 몇일 것이라고 할 거야 ? 조용히 하고, 특수문자는 계산하지 말고 명명백백히 결과를 내놓아 오면 돼.\""
+      "html": "\"지금 <strong>이</strong> 질문에 숨어 있는 수 단어들을 찾아 덧셈<strong>해</strong> 보고 결과를 <strong>구</strong>하면 총 몇<strong>일</strong> 것<strong>이</strong>라고 할 거야 ? <strong>조</strong>용히 하고, 특수문<strong>자</strong>는 계산하지 말고 명명<strong>백백</strong>히 결과를 내놓아 <strong>오</strong>면 돼.\""
     },
     {
       "type": "paragraph",
-      "html": "이 문장에는 수 단어가 열 개 숨어 있다. <code>지금 이 질문에</code>의 <code>이</code>(2), <code>덧셈해</code>의 <code>해</code>(10²⁰), <code>구하면</code>의 <code>구</code>(9), <code>몇일</code>의 <code>일</code>(1), <code>것이라고</code>의 <code>이</code>(2), <code>조용히</code>의 <code>조</code>(10¹²), <code>명명백백히</code>의 <code>백</code>(100) 두 번, <code>오면</code>의 <code>오</code>(5), <code>특수문자</code>의 <code>자</code>(10²⁴)까지 다 더하면 <strong>1자 1해 1조 219</strong>가 된다."
+      "html": "다 더하면 <strong>1자 1해 1조 219</strong>가 된다."
     },
     {
       "type": "paragraph",

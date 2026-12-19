@@ -118,7 +118,7 @@
     },
     {
       "type": "paragraph",
-      "html": "그렇다고 마냥 내뱉기만 하는 건 아니었다. Anthropic 연구팀이 2025년에 낸 \"On the Biology of a Large Language Model\"에 \"Planning in Poems\"라는 절이 있다. Claude 3.5 Haiku에게 \"He saw a carrot and had to grab it\"에 이어지는 행을 쓰라고 했다. 그랬더니 둘째 행이 시작되기 전, 줄바꿈 토큰에서 이미 계획이 잡혀 있었다. 'rabbit'이나 'habit' 같은 끝단어 후보와 맞물린 특징이 작동하고 있었던 거다. 시 25편에 이 특징을 주입했더니 70퍼센트에서 그 단어로 행을 끝냈다."
+      "html": "그렇다고 마냥 내뱉기만 하는 건 아니었다. Anthropic 연구팀이 2025년에 낸 \"On the Biology of a Large Language Model\"에 \"Planning in Poems\"라는 절이 있다. Claude 3.5 Haiku에게 \"He saw a carrot and had to grab it\"에 이어지는 행을 쓰라고 했다. 그랬더니 둘째 행이 시작되기 전, 줄바꿈 토큰에서 이미 계획이 잡혀 있었다. 'rabbit'이나 'habit' 같은 끝단어 후보와 맞물린 특징이 작동하고 있었던 거다. 줄바꿈 자리에서 다른 시 25편에도 'rabbit'이나 'green' 같은 단어 신호를 강제로 넣어 주었더니, 70퍼센트가 문장 전체를 새로 짜서 그 단어로 행을 끝냈다."
     },
     {
       "type": "heading",

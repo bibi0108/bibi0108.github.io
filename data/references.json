@@ -1803,6 +1803,145 @@
       ],
       "year": 1999,
       "html": "Baker, F. C., Driver, H. S., Rogers, G. G., Paiker, J., &amp; Mitchell, D. (1999), \"High nocturnal body temperatures and disturbed sleep in women with primary dysmenorrhea\", American Journal of Physiology 277(6), E1013–E1021, <a href=\"https://doi.org/10.1152/ajpendo.1999.277.6.E1013\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1152/ajpendo.1999.277.6.E1013</a>"
+    },
+    "silberling-2024": {
+      "text": "Silberling, A. (2024), \"Why AI can't spell 'strawberry'\", TechCrunch, {0}",
+      "links": [
+        "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/"
+      ],
+      "year": 2024,
+      "html": "Silberling, A. (2024), \"Why AI can't spell 'strawberry'\", TechCrunch, <a href=\"https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/\" target=\"_blank\" rel=\"noopener\">https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/</a>"
+    },
+    "eaton-2024": {
+      "text": "Eaton, K. (2024), \"How Many R's in 'Strawberry'? This AI Doesn't Know\", Inc., {0}",
+      "links": [
+        "https://www.inc.com/kit-eaton/how-many-rs-in-strawberry-this-ai-cant-tell-you.html"
+      ],
+      "year": 2024,
+      "html": "Eaton, K. (2024), \"How Many R's in 'Strawberry'? This AI Doesn't Know\", Inc., <a href=\"https://www.inc.com/kit-eaton/how-many-rs-in-strawberry-this-ai-cant-tell-you.html\" target=\"_blank\" rel=\"noopener\">https://www.inc.com/kit-eaton/how-many-rs-in-strawberry-this-ai-cant-tell-you.html</a>"
+    },
+    "flop-labs-2026": {
+      "text": "FLOP Labs (2026), technocore-sonnet-challenge (Sonnet Challenge GitHub 저장소, 2026년 9월 11일~18일 개최), {0}, {1}",
+      "links": [
+        "https://github.com/flop-labs/technocore-sonnet-challenge",
+        "https://floppysol.xyz/sonnet"
+      ],
+      "year": 2026,
+      "html": "FLOP Labs (2026), technocore-sonnet-challenge (Sonnet Challenge GitHub 저장소, 2026년 9월 11일~18일 개최), <a href=\"https://github.com/flop-labs/technocore-sonnet-challenge\" target=\"_blank\" rel=\"noopener\">https://github.com/flop-labs/technocore-sonnet-challenge</a>, <a href=\"https://floppysol.xyz/sonnet\" target=\"_blank\" rel=\"noopener\">https://floppysol.xyz/sonnet</a>"
+    },
+    "walsh-2024": {
+      "text": "Walsh, M., Preus, A., & Gronski, E. (2024), \"Does ChatGPT Have a Poetic Style?\", CHR 2024: Computational Humanities Research Conference, arXiv:2410.15299, {0}",
+      "links": [
+        "https://arxiv.org/abs/2410.15299"
+      ],
+      "year": 2024,
+      "html": "Walsh, M., Preus, A., &amp; Gronski, E. (2024), \"Does ChatGPT Have a Poetic Style?\", CHR 2024: Computational Humanities Research Conference, arXiv:2410.15299, <a href=\"https://arxiv.org/abs/2410.15299\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2410.15299</a>"
+    },
+    "agirrezabal-2024": {
+      "text": "Agirrezabal, M., & Gonçalo Oliveira, H. (2024), \"Zero-Shot Metrical Poetry Generation with Open Language Models: a Quantitative Analysis\", ICCC 2024, {0}",
+      "links": [
+        "https://computationalcreativity.net/iccc24/papers/ICCC24_paper_164.pdf"
+      ],
+      "year": 2024,
+      "html": "Agirrezabal, M., &amp; Gonçalo Oliveira, H. (2024), \"Zero-Shot Metrical Poetry Generation with Open Language Models: a Quantitative Analysis\", ICCC 2024, <a href=\"https://computationalcreativity.net/iccc24/papers/ICCC24_paper_164.pdf\" target=\"_blank\" rel=\"noopener\">https://computationalcreativity.net/iccc24/papers/ICCC24_paper_164.pdf</a>"
+    },
+    "heuser-2025": {
+      "text": "Heuser, R. (2025), \"Generative Aesthetics: On formal stuckness in AI verse\", Journal of Cultural Analytics 10(3), {0}",
+      "links": [
+        "https://doi.org/10.22148/001c.144825"
+      ],
+      "year": 2025,
+      "html": "Heuser, R. (2025), \"Generative Aesthetics: On formal stuckness in AI verse\", Journal of Cultural Analytics 10(3), <a href=\"https://doi.org/10.22148/001c.144825\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.22148/001c.144825</a>"
+    },
+    "sennrich-2016": {
+      "text": "Sennrich, R., Haddow, B., & Birch, A. (2016), \"Neural Machine Translation of Rare Words with Subword Units\", Proceedings of ACL 2016, 1715–1725, {0}, {1}",
+      "links": [
+        "https://doi.org/10.18653/v1/P16-1162",
+        "https://aclanthology.org/P16-1162/"
+      ],
+      "year": 2016,
+      "html": "Sennrich, R., Haddow, B., &amp; Birch, A. (2016), \"Neural Machine Translation of Rare Words with Subword Units\", Proceedings of ACL 2016, 1715–1725, <a href=\"https://doi.org/10.18653/v1/P16-1162\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.18653/v1/P16-1162</a>, <a href=\"https://aclanthology.org/P16-1162/\" target=\"_blank\" rel=\"noopener\">https://aclanthology.org/P16-1162/</a>"
+    },
+    "conde-2025": {
+      "text": "Conde, J., Martínez, G., Reviriego, P., Gao, Z., Liu, S., & Lombardi, F. (2025), \"Can ChatGPT Learn to Count Letters?\", IEEE Computer 58(3), {0}, {1}",
+      "links": [
+        "https://doi.org/10.1109/MC.2024.3488313",
+        "https://arxiv.org/abs/2502.16705"
+      ],
+      "year": 2025,
+      "html": "Conde, J., Martínez, G., Reviriego, P., Gao, Z., Liu, S., &amp; Lombardi, F. (2025), \"Can ChatGPT Learn to Count Letters?\", IEEE Computer 58(3), <a href=\"https://doi.org/10.1109/MC.2024.3488313\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1109/MC.2024.3488313</a>, <a href=\"https://arxiv.org/abs/2502.16705\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2502.16705</a>"
+    },
+    "zhang-2024": {
+      "text": "Zhang, X., Cao, J., & You, C. (2024), \"Counting Ability of Large Language Models and Impact of Tokenization\", arXiv:2410.19730, {0}",
+      "links": [
+        "https://arxiv.org/abs/2410.19730"
+      ],
+      "year": 2024,
+      "html": "Zhang, X., Cao, J., &amp; You, C. (2024), \"Counting Ability of Large Language Models and Impact of Tokenization\", arXiv:2410.19730, <a href=\"https://arxiv.org/abs/2410.19730\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2410.19730</a>"
+    },
+    "fu-2024": {
+      "text": "Fu, T., Ferrando, R., Conde, J., Arriaga, C., & Reviriego, P. (2024), \"Why Do Large Language Models (LLMs) Struggle to Count Letters?\", arXiv:2412.18626, {0}",
+      "links": [
+        "https://arxiv.org/abs/2412.18626"
+      ],
+      "year": 2024,
+      "html": "Fu, T., Ferrando, R., Conde, J., Arriaga, C., &amp; Reviriego, P. (2024), \"Why Do Large Language Models (LLMs) Struggle to Count Letters?\", arXiv:2412.18626, <a href=\"https://arxiv.org/abs/2412.18626\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2412.18626</a>"
+    },
+    "lindsey-2025": {
+      "text": "Lindsey, J., et al. (2025), \"On the Biology of a Large Language Model\", § Planning in Poems, Anthropic, {0}",
+      "links": [
+        "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+      ],
+      "year": 2025,
+      "html": "Lindsey, J., et al. (2025), \"On the Biology of a Large Language Model\", § Planning in Poems, Anthropic, <a href=\"https://transformer-circuits.pub/2025/attribution-graphs/biology.html\" target=\"_blank\" rel=\"noopener\">https://transformer-circuits.pub/2025/attribution-graphs/biology.html</a>"
+    },
+    "moon-2024": {
+      "text": "Moon, H., & So, A. (2024), \"Korean Penalty of Large Language Models Derived by the Tokenizer\", ICICPE 2024, {0}",
+      "links": [
+        "https://hiai.korea.ac.kr/wp-content/uploads/2024/12/Korean-Penalty-of-Large-Language-Models-Derived-by-the-Tokenizer_ICICPE_2024.pdf"
+      ],
+      "year": 2024,
+      "html": "Moon, H., &amp; So, A. (2024), \"Korean Penalty of Large Language Models Derived by the Tokenizer\", ICICPE 2024, <a href=\"https://hiai.korea.ac.kr/wp-content/uploads/2024/12/Korean-Penalty-of-Large-Language-Models-Derived-by-the-Tokenizer_ICICPE_2024.pdf\" target=\"_blank\" rel=\"noopener\">https://hiai.korea.ac.kr/wp-content/uploads/2024/12/Korean-Penalty-of-Large-Language-Models-Derived-by-the-Tokenizer_ICICPE_2024.pdf</a>"
+    },
+    "zhao-2025": {
+      "text": "Zhao, C., Wang, X., Huang, Y., Lu, J., & Liu, Z. (2025), \"TASE: Token Awareness and Structured Evaluation for Multilingual Language Models\", arXiv:2508.05468, {0}",
+      "links": [
+        "https://arxiv.org/abs/2508.05468"
+      ],
+      "year": 2025,
+      "html": "Zhao, C., Wang, X., Huang, Y., Lu, J., &amp; Liu, Z. (2025), \"TASE: Token Awareness and Structured Evaluation for Multilingual Language Models\", arXiv:2508.05468, <a href=\"https://arxiv.org/abs/2508.05468\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2508.05468</a>"
+    },
+    "김민규-2026": {
+      "text": "김민규, 김동연, 김민준, & 임경태 (2026), 「LLM의 한국어 글자수 제어 실패 진단: 토크나이저 단편화의 영향」, 한국정보과학회 2026 한국컴퓨터종합학술대회 논문집, 810–812, {0}",
+      "links": [
+        "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929468"
+      ],
+      "year": 2026,
+      "html": "김민규, 김동연, 김민준, &amp; 임경태 (2026), 「LLM의 한국어 글자수 제어 실패 진단: 토크나이저 단편화의 영향」, 한국정보과학회 2026 한국컴퓨터종합학술대회 논문집, 810–812, <a href=\"https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929468\" target=\"_blank\" rel=\"noopener\">https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929468</a>"
+    },
+    "김남규-2023": {
+      "text": "김남규 (2023), 「예술하는 기계 AI와 시조 리듬의 가능성: ChatGPT와 Google Bard를 중심으로」, 시조학논총 59, 7–32, {0}",
+      "links": [
+        "https://doi.org/10.35610/keosls.2023.07.59.7"
+      ],
+      "year": 2023,
+      "html": "김남규 (2023), 「예술하는 기계 AI와 시조 리듬의 가능성: ChatGPT와 Google Bard를 중심으로」, 시조학논총 59, 7–32, <a href=\"https://doi.org/10.35610/keosls.2023.07.59.7\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.35610/keosls.2023.07.59.7</a>"
+    },
+    "li-2026": {
+      "text": "Li, B., Wang, H., & Wilkinson, H. (2026), \"POEMetric: The Last Stanza of Humanity\", arXiv:2604.03695, {0}",
+      "links": [
+        "https://arxiv.org/abs/2604.03695"
+      ],
+      "year": 2026,
+      "html": "Li, B., Wang, H., &amp; Wilkinson, H. (2026), \"POEMetric: The Last Stanza of Humanity\", arXiv:2604.03695, <a href=\"https://arxiv.org/abs/2604.03695\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2604.03695</a>"
+    },
+    "larni-2026": {
+      "text": "Larni, M., Ebrahimi Azar, S., Nahed, P., & Taghva, K. (2026), \"SyntaxBench: A Statistical Diagnostic Framework for Character-Level Reasoning in Large Language Models\", arXiv:2610.03329, {0}",
+      "links": [
+        "https://arxiv.org/abs/2610.03329"
+      ],
+      "year": 2026,
+      "html": "Larni, M., Ebrahimi Azar, S., Nahed, P., &amp; Taghva, K. (2026), \"SyntaxBench: A Statistical Diagnostic Framework for Character-Level Reasoning in Large Language Models\", arXiv:2610.03329, <a href=\"https://arxiv.org/abs/2610.03329\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2610.03329</a>"
     }
   }
 }

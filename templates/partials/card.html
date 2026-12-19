@@ -1,9 +1,9 @@
         <li data-tags="{{data_tags}}">
           <a class="card{{card_class}}" href="{{href}}">
-            <div class="card-thumb{{thumb_fit}}">
+{{#thumb}}            <div class="card-thumb{{thumb_fit}}">
               <img src="{{image}}" alt="{{alt}}" loading="lazy"{{style}}>{{badge}}
             </div>
-            <div class="card-body">
+{{/thumb}}            <div class="card-body">
               <div class="card-top">
                 <span class="tag">{{episode}}</span>
                 <span class="card-date">{{date_label}}</span>{{tag_pills}}

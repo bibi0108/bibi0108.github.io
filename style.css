@@ -459,6 +459,14 @@ article.post {
   color: var(--ink);
 }
 
+.post-body code {
+  padding: 0.08em 0.34em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: var(--paper-3);
+  border-radius: 4px;
+}
+
 .post-body h2 {
   margin: 2.5em 0 1em;
   font-size: 1.16rem;

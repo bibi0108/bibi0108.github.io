@@ -376,7 +376,7 @@ class Site:
             og_title=title,
             og_description=description,
             og_type="article",
-            og_image="%s/%s" % (BASE_URL, post["og_image"]),
+            og_image=("%s/%s" % (BASE_URL, post["og_image"])) if post.get("og_image") else "",
             url="%s%s" % (BASE_URL, post_url(post["slug"])),
             css="/style.css",
             math=post.get("math", False),
@@ -413,6 +413,8 @@ class Site:
         home = post["home"]
         style = home.get("style")
         extra = bool(post.get("extra"))
+        # 삽화 없이 올린 글은 썸네일 칸을 비우고 글자만으로 카드를 만든다.
+        image = home.get("image") or ""
         tags = post.get("tags") or []
         pills = "".join(
             '<span class="card-tag %s">%s</span>' % (TAG_CLASS[tag], esc(tag)) for tag in tags
@@ -423,11 +425,12 @@ class Site:
         card = {
             "href": post_url(post["slug"]),
             "slug": post["slug"],
-            "image": home["image"],
+            "image": image,
             "alt": home["alt"],
-            "thumb_fit": thumb_fit(home["image"]),
+            "thumb_fit": thumb_fit(image) if image else "",
+            "thumb": "1" if image else "",
             "style": ' style="%s"' % esc(style) if style else "",
-            "card_class": " card-extra" if extra else "",
+            "card_class": (" card-extra" if extra else "") + ("" if image else " no-thumb"),
             "badge": (
                 '\n              <span class="badge-extra">%s</span>' % EXTRA_BADGE if extra else ""
             ),
@@ -465,7 +468,7 @@ class Site:
     def index_page(self) -> str:
         data = self.index
         home_posts = sorted(
-            (p for p in self.posts if p.get("home") and p["home"].get("image")),
+            (p for p in self.posts if p.get("home")),
             key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
         )
         ctx = self.page_head(
@@ -819,7 +822,7 @@ class Site:
         if len({order for order, _ in orders}) != len(orders):
             problems.append("two posts share the same home.order: %s" % sorted(orders))
         home_posts = sorted(
-            (p for p in self.posts if p.get("home") and p["home"].get("image")),
+            (p for p in self.posts if p.get("home")),
             key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
         )
         home_ids = [post["id"] for post in home_posts]

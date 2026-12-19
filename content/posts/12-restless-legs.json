@@ -7,7 +7,7 @@
   "nav_title": "잠 못 잔 날, 다리가 시큰거리는 이유",
   "nav": {
     "prev": "11-brain-rest",
-    "next": ""
+    "next": "13-llm-counting-sonnet"
   },
   "question": "잠을 못 자면 왜 다리가 시큰거리고, 피곤한 날에는 하루 종일 사라지지 않는 근육통이 남을까?",
   "date": "2026-12-15",
@@ -20,7 +20,7 @@
   "og_image": "assets/img/12-cover-baby-lamb.png",
   "math": false,
   "home": {
-    "order": 1,
+    "order": 2,
     "image": "assets/img/12-cover-baby-lamb.png",
     "alt": "노란 잠옷을 입은 아기 양이 초승달이 뜬 밤에 앉아 눈물을 글썽이며 빨갛게 부어오른 무릎을 감싸 쥐고 있는 그림",
     "style": null

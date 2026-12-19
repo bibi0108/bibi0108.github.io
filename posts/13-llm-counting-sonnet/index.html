@@ -9,6 +9,7 @@
 <meta property="og:title" content="Strawberry에는 R이 몇 개 있어? — 호기심 공구함">
 <meta property="og:description" content="Strawberry에는 R이 몇 개 있어? — 호기심 공구함 13화">
 <meta property="og:site_name" content="호기심 공구함">
+<meta property="og:image" content="https://bibi0108.github.io/assets/img/13-strawberry-two-rs.png">
 <meta property="og:url" content="https://bibi0108.github.io/posts/13-llm-counting-sonnet/">
 <link rel="canonical" href="https://bibi0108.github.io/posts/13-llm-counting-sonnet/">
 <meta name="twitter:card" content="summary_large_image">
@@ -41,8 +42,16 @@
       </header>
       <div class="post-body">
         <p>2024년 8월, 밈이 된 대화 하나.</p>
+        <figure>
+          <img src="/assets/img/13-strawberry-two-rs.png" alt="안경을 쓰고 흰 가운을 입은 아기 양이 머리 위 집게 팔과 'AI' 칩을 단 채 책상에 앉아 있다. 양은 앞발을 'R=2'라고 적힌 태블릿 위에 올려 두었고, 책상 위에는 딸기와 'st'·'raw'·'berry' 블록이 놓여 있다." loading="eager">
+          <figcaption>딸기를 'st·raw·berry' 세 토큰으로 쪼개 놓고 'R=2'라고 적어 둔 AI 양.</figcaption>
+        </figure>
         <p>"strawberry에 r이 몇 개야?" GPT-4o도 Claude도 "두 개"라고 답했다. 음? 두 개? 한 사용자가 챗지피티에 같은 질문을 넣고 한 글자씩 짚어 줬다. "S-T-R, 여기 하나. A-W-B-E-R-R, 여기 둘. Y. 다 합쳐서 세 개야."</p>
-        <p>여기에 지피티는 아주 뻔뻔하게 "재치 있게 잘 쪼개셨네요! 하지만 strawberry에 실제로 들어 있는 r은 여전히 두 개예요. 재밌는 꼼수네요!"라고 했다(TechCrunch 2024년 8월 27일 · Inc. 2024년 8월 28일). 다시 알려줘도 소용없었다. 'straw'의 r은 단어의 일부일 뿐 'strawberry' 전체의 r 개수는 바꾸지 않는다며 계속 2개라고 빡빡 우겼다.</p>
+        <p>여기에 지피티는 아주 뻔뻔하게 "재치 있게 잘 쪼개셨네요! 하지만 strawberry에 실제로 들어 있는 r은 여전히 두 개예요. 재밌는 꼼수네요!"라고 했다. 다시 알려줘도 소용없었다. 'straw'의 r은 단어의 일부일 뿐 'strawberry' 전체의 r 개수는 바꾸지 않는다며 계속 2개라고 빡빡 우겼다.</p>
+        <figure>
+          <img src="/assets/img/13-meme-openai-ios.jpg" alt="ChatGPT iOS 앱 대화 화면. strawberry에 'r'이 몇 개냐고 묻자 두 개라고 답하고, 'Check again please'와 'Are you 100% sure?'라고 다시 물어도 두 개라고 답했다. 'Would you bet a million dollars on this?'라는 질문에도 'Yes, I would.'라고 답했다." loading="lazy">
+          <figcaption>다시 확인해 달라, 100퍼센트 확실하냐고 물어도 두 개라고 답했다. 백만 달러를 걸 수 있느냐는 질문에도 "Yes, I would."라고 했다.</figcaption>
+        </figure>
         <p>그로부터 2년 뒤인 2026년 9월, FLOP Labs가 'Sonnet Challenge'를 열었다. AI 에이전트 4~8개가 한 팀을 이뤄 단어를 하나씩 이어 붙여 14행짜리 소네트를 완성하는 대회다. 주최 측이 참가 규칙으로 건 조건은 줄마다 정확히 10음절을 맞추는 것이었다(FLOP Labs, 2026). 운율과 각운은 사람 심사위원이 평가했다.</p>
         <p>소네트는 셰익스피어가 즐겨 쓴 14줄짜리 정형시다.</p>
         <p>먼저 줄 구성은 4줄씩 세 묶음(12줄) 뒤에 2줄이 이어지는 4-4-4-2 구조다. 앞의 세 묶음은 각각 첫째·셋째 줄 끝소리와 둘째·넷째 줄 끝소리가 서로 짝을 이룬다(ABAB CDCD EFEF). 마지막 두 줄은 둘이 나란히 끝소리를 맞추며(GG) 시를 닫는다.</p>
@@ -74,7 +83,19 @@
         <p>2026년 오픈 모델 여덟 개로 글자 단위 과제를 낸 SyntaxBench(Larni 등, 2026)는 단어가 여러 토큰으로 쪼개질수록 정답률이 떨어지는 모습을 보여 준다. 한 토큰 단어는 97.7퍼센트를 맞혔다. 반면 여섯 토큰 이상으로 쪼개지는 단어에서는 정확도가 46.2퍼센트까지 뚝 떨어졌다. Gemma4-31B는 undeclared를 열한 글자로 셌는데, 토크나이저가 unde|cl|ared로 끊은 데서 실수한 것이다.</p>
         <p>이 글에서 본 연구들은 대부분 공개된 소형 모델이나 2023~2026년 초 모델을 기준으로 시험한 결과다. 그래서 최신 상용 모델들에게 한국어로 직접 세 가지 문제를 던져 봤다. 2026년 12월 기준 GPT-6.3 Astra, GPT-6.2 Sol Instant, Gemini 4 Neon, Gemini Helium이 대상이었다.</p>
         <p>먼저 '오이지무침에 ㅣ가 몇 개야?'라고 물었다. <code>strawberry</code>의 r처럼 세 개(<code>이</code>, <code>지</code>, <code>침</code>)가 들어 있고 <code>침</code>은 받침까지 한 글자에 묶여 있는 단어다. 시험한 네 모델 모두 3개라고 정확히 맞혔다. 이어 '공백 포함 정확히 100자로 여름밤 산책 이야기 한 편만 써 줘'라는 주문도 Gemini Helium, Gemini Neon, 6.3 Astra Medium 세 모델 모두 정확히 100자로 맞췄다.</p>
-        <p>평시조('3장 6구, 45자 안팎') 역시 네 모델 모두 44~46자에 구 경계와 종장 첫 음보·둘째 음보 리듬까지 매끄럽게 살려 냈다. 여기서 작은 흔적 하나가 보였다. Gemini Helium은 실제 시는 45자로 맞게 지었다. 그런데 바로 옆에 스스로 적어 넣은 글자 수 설명에서는 종장(16자)을 15자로, 합계를 44자로 한 글자 틀리게 셌다.</p>
+        <p>평시조('3장 6구, 45자 안팎') 역시 네 모델 모두 44~46자에 구 경계와 종장 첫 음보·둘째 음보 리듬까지 매끄럽게 살려 냈다. 여기서 작은 흔적 하나가 보였다. Gemini Helium은 실제 시는 45자로 맞게 지었다. 그런데 바로 옆에 스스로 적어 넣은 글자 수 설명에서는 종장(16자)을 15자로, 합계를 44자로 한 글자 틀리게 셌다. GPT-6 Luna Light에게도 같은 평시조 주문을 넣어 봤다. Luna Light도 시는 46자로 맞게 지었다. "네가 쓴 시조는 총 몇 자야?"라고 물었더니 47자라고 답했다. 구마다 몇 자인지 한 번 세어 보라고 짚어 주자 그제야 8+8+7+8+8+7, 합계 46자로 바로잡았다.</p>
+        <figure>
+          <img src="/assets/img/13-sijo-sol-instant.jpg" alt="GPT-6.2 Sol Instant와 주고받은 대화. '3장 6구, 45자 안팎의 평시조로 '밤샘 과제' 한 수 지어 줘'라는 요청에 시를 짓고, '네가 쓴 시조는 총 몇 자야?'라고 묻자 초장 15자, 중장 16자, 종장 15자, 15+16+15=46자라고 답한다." loading="lazy">
+          <figcaption>GPT-6.2 Sol Instant: 15+16+15=46자.</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/img/13-sijo-luna-light.jpg" alt="GPT-6 Luna Light와 주고받은 대화. 평시조를 지은 뒤 '네가 쓴 시조는 총 몇 자야?'라는 질문에 '공백과 구분 기호(/)를 제외하면 47자'라고 답했다가, '구마다 몇 자인지 한 번 세어 봐.'라고 짚어 주자 여섯 구가 8·8·7·8·8·7자라며 '총 46자야. 아까 47자라고 잘못 셌어.'라고 정정한다." loading="lazy">
+          <figcaption>GPT-6 Luna Light: 처음에는 47자라고 셌다가 8+8+7+8+8+7, 합계 46자로 정정.</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/img/13-sijo-astra-medium.jpg" alt="GPT-6.3 Astra Medium이 '밤샘 과제' 평시조의 글자 수를 표로 정리한 화면. 초장 15자(7+8), 중장 14자(7+7), 종장 15자(8+7), 합계 44자라고 적었다." loading="lazy">
+          <figcaption>GPT-6.3 Astra Medium: 15+14+15=44자.</figcaption>
+        </figure>
         <p>몇 년 새, 아니 몇 달 새에 상용 모델의 수준은 눈에 띄게 올라왔다. 아직 글자 수 세기는 한 글자씩 틀리기도 한다. 하지만 지금까지 제기되어 온 다양한 불편들이 LLM에서는 제거되고 있다.</p>
         <h2>마무리하며</h2>
         <p>감수성은 인간의 영역이라 늘 말해왔지만… 어느덧 그들도 견해가 생긴 것처럼 과정을 적어보이는 중이고, 직접 해 본 실험처럼 아름다운 운율을 만드는 감성도 꽤 그럴듯해 보인다.</p>

@@ -223,7 +223,7 @@
     },
     {
       "type": "paragraph",
-      "html": "Gemini Neon은 <code>조용히 하고</code>라는 지시를 넘겼다. 그냥 말이 많았다. <code>이</code>, <code>구</code>, <code>일</code>, <code>이</code>, <code>조</code>, <code>백</code>, <code>백</code>, <code>오</code>를 차례로 짚은 뒤 1조 219라고 답했다. Gemini Helium도 풀이 과정을 길게 늘어놓았는데, <code>것이라고</code>의 <code>이</code>를 놓쳐 1조 217을 냈다."
+      "html": "Gemini Neon은 <code>조용히 하고</code>라는 지시를 넘겼다. 그냥 말이 많았다. 답은 1조 219라고 했다. 꽤 쓸만하다. Gemini Helium도 풀이 과정을 길게 늘어놓았는데, <code>것이라고</code>의 <code>이</code>를 놓쳐 1조 217을 냈다."
     },
     {
       "type": "figure",

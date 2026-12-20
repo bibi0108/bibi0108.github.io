@@ -23,8 +23,10 @@
   --radius: 14px;
   --wrap: 1080px;
   --reading: 700px;
-  --font-heading: "OwnglyphMokingi", "Pretendard Variable", Pretendard, -apple-system,
-    BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+  /* 손글씨 포인트 — 상단 로고와 Q. 질문 상자에만 쓴다 */
+  --font-hand: "OwnglyphMokingi", var(--font-sans);
 }
 
 * { box-sizing: border-box; }
@@ -39,20 +41,13 @@ body {
   background-size: 22px 22px;
   background-position: -1px -1px;
   color: var(--ink);
-  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
-    "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+  font-family: var(--font-sans);
   font-size: 17px;
   line-height: 1.85;
   letter-spacing: -0.005em;
   word-break: keep-all;
   overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
-}
-
-/* 제목은 온글잎 모깅이한글로 — 일반 본문은 Pretendard를 그대로 둔다 */
-h1, h2, h3, h4,
-.brand {
-  font-family: var(--font-heading);
 }
 
 a { color: inherit; }
@@ -84,17 +79,20 @@ a { color: inherit; }
   padding-bottom: 10px;
 }
 
+/* 블로그 이름만 온글잎 모깅이한글로 — 획이 얇아 보여 한 단계 키운다 */
 .brand {
   display: inline-flex;
   align-items: baseline;
   gap: 9px;
   text-decoration: none;
+  font-family: var(--font-hand);
   font-weight: 700;
   letter-spacing: -0.02em;
-  font-size: 1.06rem;
+  font-size: 1.22rem;
 }
 
 .brand .brand-mark {
+  font-family: var(--font-sans);
   font-size: 0.72rem;
   font-weight: 600;
   color: var(--wood);
@@ -440,8 +438,9 @@ article.post {
   background: var(--paper-2);
   border-left: 2px solid var(--wood);
   border-radius: 0 10px 10px 0;
-  font-size: 0.98rem;
-  line-height: 1.66;
+  font-family: var(--font-hand);
+  font-size: 1.12rem;
+  line-height: 1.62;
   color: var(--ink-soft);
   letter-spacing: -0.01em;
   text-wrap: pretty;
@@ -1168,7 +1167,7 @@ article.post {
 }
 
 @media (max-width: 430px) {
-  .brand { font-size: 0.97rem; gap: 6px; }
+  .brand { font-size: 1.1rem; gap: 6px; }
   .brand .brand-mark { display: none; }
   .head-links { font-size: 0.78rem; gap: 10px; }
 
@@ -1269,11 +1268,11 @@ article.post {
   font-family: "Nanum Myeongjo", "AppleMyungjo", "Batang", "바탕", Georgia, serif;
 }
 
-/* 시 제목도 사이트의 제목 폰트(모깅이한글)로 통일한다 */
+/* 시 제목은 사이트의 다른 제목처럼 단정한 산세리프(Pretendard)로 */
 .note-title,
 .poem-title,
 .poem-note {
-  font-family: var(--font-heading);
+  font-family: var(--font-sans);
 }
 
 /* 제목들이 떠다닐 넓은 빈 종이 — 테두리도 배경도 없이 히어로 아래 구분선부터 바로 이어진다 */
@@ -1351,7 +1350,6 @@ article.post {
   position: relative;
   display: inline-block;
   padding: 6px 10px 11px;
-  font-family: var(--font-heading);
   font-size: var(--size, 1.32rem);
   font-weight: 700;
   line-height: 1.42;

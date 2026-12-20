@@ -1,6 +1,14 @@
 /* 호기심 공구함 — 김은모의 호기심꽂이 아카이브
    warm cream paper · charcoal ink · tool-drawer lines */
 
+@font-face {
+  font-family: "OwnglyphMokingi";
+  src: url("assets/fonts/ownglyph-mokingi.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --paper: #FFFDF7;
   --paper-2: #FAF7F0;
@@ -15,6 +23,8 @@
   --radius: 14px;
   --wrap: 1080px;
   --reading: 700px;
+  --font-heading: "OwnglyphMokingi", "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -37,6 +47,12 @@ body {
   word-break: keep-all;
   overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
+}
+
+/* 제목은 온글잎 모깅이한글로 — 일반 본문은 Pretendard를 그대로 둔다 */
+h1, h2, h3, h4,
+.brand {
+  font-family: var(--font-heading);
 }
 
 a { color: inherit; }
@@ -1249,10 +1265,15 @@ article.post {
 .page-poems .hero { padding-bottom: 0; }
 
 .poem-serif,
-.note-title,
-.poem-title,
 .poem-body {
   font-family: "Nanum Myeongjo", "AppleMyungjo", "Batang", "바탕", Georgia, serif;
+}
+
+/* 시 제목도 사이트의 제목 폰트(모깅이한글)로 통일한다 */
+.note-title,
+.poem-title,
+.poem-note {
+  font-family: var(--font-heading);
 }
 
 /* 제목들이 떠다닐 넓은 빈 종이 — 테두리도 배경도 없이 히어로 아래 구분선부터 바로 이어진다 */
@@ -1330,7 +1351,7 @@ article.post {
   position: relative;
   display: inline-block;
   padding: 6px 10px 11px;
-  font-family: "Nanum Myeongjo", "AppleMyungjo", "Batang", "바탕", Georgia, serif;
+  font-family: var(--font-heading);
   font-size: var(--size, 1.32rem);
   font-weight: 700;
   line-height: 1.42;

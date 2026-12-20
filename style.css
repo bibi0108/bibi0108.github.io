@@ -448,8 +448,6 @@ article.post {
   border-left: 2px solid var(--wood);
   border-radius: 0 10px 10px 0;
   font-family: var(--font-hand);
-  -webkit-text-stroke: 0.45px currentColor;
-  paint-order: stroke fill;
   font-size: 1.12rem;
   line-height: 1.62;
   color: var(--ink-soft);

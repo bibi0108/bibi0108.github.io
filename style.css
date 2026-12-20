@@ -25,7 +25,7 @@
   --reading: 700px;
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
     "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
-  /* 손글씨 포인트 — 상단 로고와 Q. 질문 상자에만 쓴다 */
+  /* 손글씨 포인트 — 상단 로고, 큰 제목(h1), Q. 질문 상자에만 쓴다 */
   --font-hand: "OwnglyphMokingi", var(--font-sans);
 }
 
@@ -79,7 +79,7 @@ a { color: inherit; }
   padding-bottom: 10px;
 }
 
-/* 블로그 이름만 온글잎 모깅이한글로 — 획이 얇아 보여 한 단계 키운다 */
+/* 블로그 이름만 온글잎 모깅이한글로 — 획이 얇아 보여 한 단계 키우고, 같은 색 외곽선으로 살짝 굵게 */
 .brand {
   display: inline-flex;
   align-items: baseline;
@@ -87,12 +87,15 @@ a { color: inherit; }
   text-decoration: none;
   font-family: var(--font-hand);
   font-weight: 700;
+  -webkit-text-stroke: 0.5px currentColor;
+  paint-order: stroke fill;
   letter-spacing: -0.02em;
   font-size: 1.22rem;
 }
 
 .brand .brand-mark {
   font-family: var(--font-sans);
+  -webkit-text-stroke: 0;
   font-size: 0.72rem;
   font-weight: 600;
   color: var(--wood);
@@ -137,6 +140,9 @@ a { color: inherit; }
 
 .hero h1 {
   margin: 0;
+  font-family: var(--font-hand);
+  -webkit-text-stroke: 0.5px currentColor;
+  paint-order: stroke fill;
   font-size: clamp(2.1rem, 5.6vw, 3.1rem);
   line-height: 1.28;
   letter-spacing: -0.035em;
@@ -426,6 +432,9 @@ article.post {
 
 .post-head h1 {
   margin: 0;
+  font-family: var(--font-hand);
+  -webkit-text-stroke: 0.5px currentColor;
+  paint-order: stroke fill;
   font-size: clamp(1.6rem, 4.4vw, 2.16rem);
   line-height: 1.42;
   letter-spacing: -0.03em;
@@ -439,6 +448,8 @@ article.post {
   border-left: 2px solid var(--wood);
   border-radius: 0 10px 10px 0;
   font-family: var(--font-hand);
+  -webkit-text-stroke: 0.45px currentColor;
+  paint-order: stroke fill;
   font-size: 1.12rem;
   line-height: 1.62;
   color: var(--ink-soft);

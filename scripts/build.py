@@ -36,6 +36,7 @@ body HTML or math are left untouched.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import re
@@ -144,6 +145,17 @@ def asset_file(src: str) -> str:
     return asset_path(src).lstrip("/")
 
 
+def style_version(root: Path = ROOT) -> str:
+    """Short content hash of style.css, attached to its link as ``?v=…``.
+
+    GitHub Pages serves style.css with a ten-minute cache (``max-age=600``),
+    and an in-app browser keeps the old copy until it expires. Changing the
+    link whenever the file changes makes the next deploy load the new styles
+    straight away.
+    """
+    return hashlib.sha256((root / "style.css").read_bytes()).hexdigest()[:8]
+
+
 def read_json(path: Path):
     with path.open(encoding="utf-8") as handle:
         return json.load(handle)
@@ -240,6 +252,7 @@ class Renderer:
 class Site:
     def __init__(self, root: Path = ROOT):
         self.root = root
+        self.stylesheet = "/style.css?v=%s" % style_version(root)
         self.renderer = Renderer(root)
         self.refs = read_json(root / "data" / "references.json")["references"]
         self.posts = sorted(
@@ -378,7 +391,7 @@ class Site:
             og_type="article",
             og_image=("%s/%s" % (BASE_URL, post["og_image"])) if post.get("og_image") else "",
             url="%s%s" % (BASE_URL, post_url(post["slug"])),
-            css="/style.css",
+            css=self.stylesheet,
             math=post.get("math", False),
         )
         ctx.update(
@@ -479,7 +492,7 @@ class Site:
             og_type="website",
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
             url="%s/" % BASE_URL,
-            css="/style.css",
+            css=self.stylesheet,
         )
         strip = "\n".join("        <p>%s</p>" % para for para in data["strip_paragraphs"])
         ctx.update(
@@ -592,7 +605,7 @@ class Site:
             og_type="website",
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
             url="%s/blocks/" % BASE_URL,
-            css="/style.css",
+            css=self.stylesheet,
         )
         ctx.update(
             {
@@ -683,7 +696,7 @@ class Site:
             og_type="website",
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
             url="%s/poems/" % BASE_URL,
-            css="/style.css",
+            css=self.stylesheet,
             extra_css=POEM_FONTS,
         )
         ctx.update(

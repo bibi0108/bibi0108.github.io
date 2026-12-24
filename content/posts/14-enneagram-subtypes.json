@@ -21,8 +21,8 @@
   "math": false,
   "home": {
     "order": 0,
-    "image": null,
-    "alt": "",
+    "image": "assets/img/14-naranjo-footnote.png",
+    "alt": "두꺼운 책의 노란 형광펜 자리를 돋보기로 들여다보며 어이없어하는, 안경 쓴 공대생 양",
     "style": null
   },
   "content": [
@@ -89,6 +89,13 @@
     {
       "type": "paragraph",
       "html": "하위유형의 출발점은 클라우디오 나란조의 책 Character and Neurosis다. 1994년에 나왔다. 아홉 유형을 각각 자기보존·사회적·성적 충동으로 나눠 변형을 만든다. 본능을 나눈 뼈대는 오스카 이차조에게서 왔다고 밝힌다. 그런데 이 책 12~13쪽 각주 3에서 나란조는 이렇게 적는다. 하위유형을 본격적으로 다루지 않겠다. 6번 유형의 변형들만 서로 너무 달라서 일부 다룬다는 것이다."
+    },
+    {
+      "type": "figure",
+      "src": "../assets/img/14-naranjo-footnote.png",
+      "alt": "안경 쓴 공대생 양이 책상에 놓인 두꺼운 책을 돋보기로 들여다보며 어이없어하고 있다. 책에는 노란 형광펜이 그어진 자리가 있고, 머리 옆에는 말줄임표가 떠 있다. 흰 가운 차림에 머리에는 'AI' 칩과 작은 집게 팔이 달려 있다.",
+      "loading": "lazy",
+      "caption": null
     },
     {
       "type": "paragraph",

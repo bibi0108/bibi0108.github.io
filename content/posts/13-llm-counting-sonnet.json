@@ -7,7 +7,7 @@
   "nav_title": "Strawberry에는 R이 몇 개 있어?",
   "nav": {
     "prev": "12-restless-legs",
-    "next": ""
+    "next": "14-enneagram-subtypes"
   },
   "question": "왜 LLM은 글자 수나 시의 운율을 못 맞출까?",
   "date": "2026-12-19",
@@ -20,7 +20,7 @@
   "og_image": "assets/img/13-strawberry-two-rs.png",
   "math": false,
   "home": {
-    "order": 0,
+    "order": 1,
     "image": "assets/img/13-strawberry-two-rs.png",
     "alt": "안경을 쓰고 흰 가운을 입은 아기 양이 머리 위 집게 팔과 'AI' 칩을 단 채 책상에 앉아, 'R=2'라고 적힌 태블릿과 딸기, 'st'·'raw'·'berry' 토큰 블록을 앞에 두고 있는 그림",
     "style": null

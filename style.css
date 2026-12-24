@@ -1660,3 +1660,239 @@ article.post {
   .poem-sheet.is-open .sheet-paper { animation: none; }
   .poem-sheet.is-open .poem-line { animation: none; }
 }
+
+
+
+/* ===== PAPER-PCB-V11-BEGIN (local mockup only) ===== */
+:root {
+  --pcb-trace: #CDBB98;
+  --pcb-trace-extra: #D8BE9B;
+  --pcb-gold: #D9B26C;
+  --pcb-copper: #B07745;
+  --pcb-hole: #FAF6EE;
+  --pcb-silk: #9A9082;
+}
+
+/* ---------- corner buses (viewport corners) ---------- */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='260' viewBox='0 0 120 260'%3E%3Cpath d='M31.50 247.80 L31.50 143.00 L79.00 95.50 L120.00 95.50' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M42.11 247.80 L42.11 147.39 L83.39 106.11 L120.00 106.11' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M52.71 247.80 L52.71 151.79 L87.79 116.71 L120.00 116.71' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M63.32 247.80 L63.32 156.18 L92.18 127.32 L120.00 127.32' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Ccircle cx='31.50' cy='247.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='31.50' cy='247.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='31.50' cy='247.80' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='42.11' cy='247.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='42.11' cy='247.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='42.11' cy='247.80' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='52.71' cy='247.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='52.71' cy='247.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='52.71' cy='247.80' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='63.32' cy='247.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='63.32' cy='247.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='63.32' cy='247.80' r='1.6' fill='%23FAF6EE'/%3E%3C/svg%3E") right top / 120px 260px no-repeat;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='175' viewBox='0 0 140 175'%3E%3Cpath d='M124.00 20.60 L76.90 20.60 L15.75 81.75 L15.75 175.00' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M124.00 31.21 L81.29 31.21 L26.36 86.14 L26.36 175.00' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M124.00 41.81 L85.69 41.81 L36.96 90.54 L36.96 175.00' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M124.00 52.42 L90.08 52.42 L47.57 94.93 L47.57 175.00' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M124.00 63.03 L94.47 63.03 L58.18 99.32 L58.18 175.00' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Ccircle cx='124.00' cy='20.60' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='20.60' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='20.60' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='124.00' cy='31.21' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='31.21' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='31.21' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='124.00' cy='41.81' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='41.81' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='41.81' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='124.00' cy='52.42' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='52.42' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='52.42' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='124.00' cy='63.03' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='63.03' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='124.00' cy='63.03' r='1.6' fill='%23FAF6EE'/%3E%3C/svg%3E") left bottom / 140px 175px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='180' viewBox='0 0 140 180'%3E%3Cpath d='M15.50 137.80 L15.50 69.00 L71.00 13.50 L140.00 13.50' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M26.11 137.80 L26.11 73.39 L75.39 24.11 L140.00 24.11' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M36.71 137.80 L36.71 77.79 L79.79 34.71 L140.00 34.71' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M47.32 137.80 L47.32 82.18 L84.18 45.32 L140.00 45.32' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Cpath d='M57.93 137.80 L57.93 86.57 L88.57 55.93 L140.00 55.93' fill='none' stroke='%23C2A577' stroke-opacity='0.62' stroke-width='1.8' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3Ccircle cx='15.50' cy='137.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='15.50' cy='137.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='15.50' cy='137.80' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='26.11' cy='137.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='26.11' cy='137.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='26.11' cy='137.80' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='36.71' cy='137.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='36.71' cy='137.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='36.71' cy='137.80' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='47.32' cy='137.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='47.32' cy='137.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='47.32' cy='137.80' r='1.6' fill='%23FAF6EE'/%3E%3Ccircle cx='57.93' cy='137.80' r='3.3' fill='%23C2A577' fill-opacity='0.62'/%3E%3Ccircle cx='57.93' cy='137.80' r='2.3' fill='%23C08935' fill-opacity='0.62'/%3E%3Ccircle cx='57.93' cy='137.80' r='1.6' fill='%23FAF6EE'/%3E%3C/svg%3E") right bottom / 140px 180px no-repeat;
+}
+@media (max-width: 1279.98px) {
+  body::after { display: none; }
+}
+@media (max-width: 1359.98px) {
+  body::before { display: none; }
+}
+
+/* ---------- hero: rule with end vias + ◎ SIG ---------- */
+.hero { position: relative; }
+.hero::after {
+  content: "SIG";
+  position: absolute;
+  right: 26.2px;
+  top: 79.75px;
+  padding-left: 18.75px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12.1' height='12.1' viewBox='0 0 12.1 12.1'%3E%3Ccircle cx='6.05' cy='6.05' r='6.05' fill='%23B07745'/%3E%3Ccircle cx='6.05' cy='6.05' r='4.85' fill='%23D9B26C'/%3E%3Ccircle cx='6.05' cy='6.05' r='2.35' fill='%23FAF6EE'/%3E%3C/svg%3E") left center / 12.1px 12.1px no-repeat;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 12.1px;
+  letter-spacing: 0.19em;
+  color: var(--pcb-silk);
+  pointer-events: none;
+}
+.rule {
+  position: relative;
+  height: 12.1px;
+  margin: 27px 0 0;
+  border: 0;
+  background: linear-gradient(var(--pcb-trace), var(--pcb-trace)) center / 100% 2px no-repeat;
+}
+.rule::before,
+.rule::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 12.1px;
+  height: 12.1px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12.1' height='12.1' viewBox='0 0 12.1 12.1'%3E%3Ccircle cx='6.05' cy='6.05' r='6.05' fill='%23B07745'/%3E%3Ccircle cx='6.05' cy='6.05' r='4.85' fill='%23D9B26C'/%3E%3Ccircle cx='6.05' cy='6.05' r='2.35' fill='%23FAF6EE'/%3E%3C/svg%3E") center / 12.1px 12.1px no-repeat;
+}
+.rule::before { left: -6.05px; }
+.rule::after { right: -6.05px; }
+
+/* ---------- shelf head line + end via ---------- */
+.shelf-head::after {
+  content: "";
+  flex: 1;
+  height: 12.1px;
+  margin-right: -6.05px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12.1' height='12.1' viewBox='0 0 12.1 12.1'%3E%3Ccircle cx='6.05' cy='6.05' r='6.05' fill='%23B07745'/%3E%3Ccircle cx='6.05' cy='6.05' r='4.85' fill='%23D9B26C'/%3E%3Ccircle cx='6.05' cy='6.05' r='2.35' fill='%23FAF6EE'/%3E%3C/svg%3E") right center / 12.1px 12.1px no-repeat,
+    linear-gradient(var(--pcb-trace), var(--pcb-trace)) left center / calc(100% - 6.05px) 2px no-repeat;
+}
+
+/* ---------- home cards: 45° chamfer trace frame only (no vias) ---------- */
+.cards { counter-reset: pcbcard 0; }
+.cards > li { counter-increment: pcbcard; }
+.card {
+  position: relative;
+  border: 0;
+  border-radius: 0;
+  background: var(--paper);
+  clip-path: polygon(
+    14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
+    calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px
+  );
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 16px solid transparent;
+  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M14.75 0.75 H49.25 L63.25 14.75 V49.25 L49.25 63.25 H14.75 L0.75 49.25 V14.75 Z' fill='none' stroke='%23CDBB98' stroke-width='1.5'/%3E%3C/svg%3E") 16 / 16px stretch;
+  pointer-events: none;
+  z-index: 2;
+}
+.card.card-extra {
+  background: #FBF4EB;
+}
+.card.card-extra::before {
+  border-image-source: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M14.75 0.75 H49.25 L63.25 14.75 V49.25 L49.25 63.25 H14.75 L0.75 49.25 V14.75 Z' fill='none' stroke='%23D8BE9B' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+.card:hover {
+  border-color: transparent;
+  box-shadow: none;
+}
+.card-body { position: relative; }
+@media (min-width: 980px) {
+  .card-body { padding: 15px 18px 17px; }
+}
+.card-top {
+  position: relative;
+  padding-left: 36px;
+}
+.card-top::before {
+  content: "U" counter(pcbcard, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 12.1px;
+  letter-spacing: 0.19em;
+  color: var(--pcb-silk);
+  pointer-events: none;
+}
+
+/* ---------- post: head line + via, Q. box (10px chamfer + 1 diagonal via) ---------- */
+.post-head {
+  position: relative;
+  border-bottom: 0;
+  padding-bottom: 28px;
+  margin-bottom: 36px;
+}
+.post-head::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: -6.05px;
+  bottom: 0;
+  height: 12.1px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12.1' height='12.1' viewBox='0 0 12.1 12.1'%3E%3Ccircle cx='6.05' cy='6.05' r='6.05' fill='%23B07745'/%3E%3Ccircle cx='6.05' cy='6.05' r='4.85' fill='%23D9B26C'/%3E%3Ccircle cx='6.05' cy='6.05' r='2.35' fill='%23FAF6EE'/%3E%3C/svg%3E") right center / 12.1px 12.1px no-repeat,
+    linear-gradient(var(--pcb-trace), var(--pcb-trace)) left center / calc(100% - 6.05px) 2px no-repeat;
+}
+.post-question {
+  position: relative;
+  margin: 18px 0 0;
+  padding: 12px 30px 13px 18px;
+  border: 0;
+  border-radius: 0;
+  background:
+    linear-gradient(var(--wood), var(--wood)) 8px 50% / 3px 32px no-repeat,
+    var(--paper-2);
+  clip-path: polygon(
+    10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px),
+    calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px
+  );
+}
+.post-question::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 12px solid transparent;
+  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M10.75 0.75 H37.25 L47.25 10.75 V37.25 L37.25 47.25 H10.75 L0.75 37.25 V10.75 Z' fill='none' stroke='%23CDBB98' stroke-width='1.5'/%3E%3C/svg%3E") 12 / 12px stretch;
+  pointer-events: none;
+}
+/* single via ring: top-right chamfer c=10px; diagonal u+v=10; centre at u=v=14.90px
+   (perpendicular distance d=14.0px from the diagonal cut), box top/right = 8.85px */
+.post-question::after {
+  content: "";
+  position: absolute;
+  top: 8.85px;
+  right: 8.85px;
+  width: 12.1px;
+  height: 12.1px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12.1' height='12.1' viewBox='0 0 12.1 12.1'%3E%3Ccircle cx='6.05' cy='6.05' r='6.05' fill='%23B07745'/%3E%3Ccircle cx='6.05' cy='6.05' r='4.85' fill='%23D9B26C'/%3E%3Ccircle cx='6.05' cy='6.05' r='2.35' fill='%23FAF6EE'/%3E%3C/svg%3E") center / 12.1px 12.1px no-repeat;
+  pointer-events: none;
+}
+
+/* ---------- post body h2: copper square + trace underline with via ---------- */
+.post-body h2 {
+  position: relative;
+  margin: 2.6em 0 1.05em;
+  padding-left: 25px;
+  padding-bottom: 0.55em;
+  border-bottom: 0;
+}
+.post-body h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.46em;
+  width: 10.5px;
+  height: 10.5px;
+  background: var(--pcb-gold);
+  border: 1.5px solid var(--pcb-copper);
+}
+.post-body h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: -6.05px;
+  bottom: 0;
+  height: 12.1px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12.1' height='12.1' viewBox='0 0 12.1 12.1'%3E%3Ccircle cx='6.05' cy='6.05' r='6.05' fill='%23B07745'/%3E%3Ccircle cx='6.05' cy='6.05' r='4.85' fill='%23D9B26C'/%3E%3Ccircle cx='6.05' cy='6.05' r='2.35' fill='%23FAF6EE'/%3E%3C/svg%3E") right center / 12.1px 12.1px no-repeat,
+    linear-gradient(var(--pcb-trace), var(--pcb-trace)) left center / calc(100% - 6.05px) 2px no-repeat;
+}
+
+/* ---------- footer GND ---------- */
+.site-foot .wrap::after {
+  content: "GND";
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 12.1px;
+  letter-spacing: 0.19em;
+  color: var(--pcb-silk);
+  align-self: center;
+}
+/* ===== PAPER-PCB-V11-END ===== */

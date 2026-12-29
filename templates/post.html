@@ -1,29 +1,31 @@
 {{> head}}
-<body>
+<body class="page-post">
 
 {{> header}}
 
-<main>
-  <div class="post-wrap">
-    <p class="crumbs"><a href="/">← 호기심 공구함</a> / {{ep_label}}</p>
-    <article class="post">
-      <header class="post-head">
-        <div class="post-ep"><span class="tag">{{ep_label}}</span><span class="card-date">{{date_label}}</span></div>
-        <h1>{{title}}</h1>
-{{question_block}}
-        <p class="post-meta"><span>김은모</span>{{naver_meta}}</p>
-      </header>
-      <div class="post-body">
-{{content}}      </div>
-      <nav class="post-end">
-{{nav}}      </nav>
-    </article>
-  </div>
+<main id="view" class="view">
+  <article class="reader view-in">
+    <a class="back" href="/">← 호기심꽂이로</a>
+    <header class="reader-head">
+      <p class="eyebrow"><span class="spark">✦</span><span class="sq"></span><span class="eyebrow-night">{{eyebrow_night}}</span><span class="eyebrow-day">{{eyebrow_day}}</span></p>
+      <h1 class="reader-title mokingi">{{title_display}}</h1>
+{{qbook}}      <p class="hero-meta">{{date_label}}<span class="dot">·</span>{{chapter_label}}</p>
+    </header>
+    <div class="reader-body">
+{{content}}    </div>
+    <nav class="reader-foot" aria-label="글 이동">
+      <div class="reader-nav">
+{{nav}}      </div>
+      <div class="reader-links">
+        <a class="all-link" href="{{index_href}}">목차 보기 →</a>
+{{naver_link}}      </div>
+    </nav>
+  </article>
 </main>
 
 {{> footer}}
 
-{{scripts}}<script>
+{{scripts}}{{> theme_script}}<script>
 (function () {
   var hash = window.location.hash;
   if (hash !== '#references' && hash.indexOf('#ref-') !== 0) return;

@@ -1,42 +1,32 @@
 {{> head}}
-<body>
+<body class="page-blocks">
 
 {{> header}}
 
-<main>
-  <div class="wrap">
+<main id="view" class="view">
+  <section class="page wide view-in">
+    <a class="back" href="/">← 호기심꽂이로</a>
+    <header class="page-head">
+      <p class="eyebrow"><span class="spark">✦</span><span class="sq"></span><span class="eyebrow-night">Q. BLOCKS</span><span class="eyebrow-day">Q. BLOCKS</span></p>
+      <h1 class="page-title mokingi">{{heading}}</h1>
+    </header>
 
-    <section class="hero">
-      <p class="eyebrow">{{eyebrow}}</p>
-      <h1>{{heading}}</h1>
-      <p class="subtitle">{{subtitle}}</p>
-      <p class="hero-note">{{hero_note}}</p>
-      <div class="rule" role="presentation"></div>
-    </section>
+    <div class="filters" role="group" aria-label="주제 필터">
+{{filters}}    </div>
 
-    <section class="shelf">
-
-      <div class="filters" role="group" aria-label="주제 필터">
-{{filters}}        <span class="filter-sep"></span>
-        <span class="filter-count" id="block-count" aria-live="polite">{{total}}개 보는 중</span>
-      </div>
-
-      <ul class="block-grid">
+    <div class="blk-list">
 
 {{blocks}}
 
-      </ul>
+    </div>
 
-      <p class="blocks-note">{{note}}</p>
-
-    </section>
-
-  </div>
+    <p class="blocks-note">{{note}}</p>
+  </section>
 </main>
 
 {{> footer}}
 
 {{> block_filter_script}}
-
+{{> theme_script}}
 </body>
 </html>

@@ -1,7 +1,16 @@
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="{{brand_href}}"><span class="brand-mark">호기심꽂이</span> 호기심 공구함</a>
-    <nav class="head-links">
+{{sky}}<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/" aria-label="호기심꽂이 홈">
+      <span class="brand-mark mokingi">호기심꽂이</span>
+      <span class="brand-sub">호기심 아카이브</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
 {{nav_links}}    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="다크·라이트 모드 전환" aria-pressed="false" title="다크 · 라이트 전환">
+      <span class="tt-icon tt-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8Z" fill="currentColor"/></svg></span>
+      <span class="tt-icon tt-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1" fill="currentColor"/><g stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 2.2v2.4M12 19.4v2.4M2.2 12h2.4M19.4 12h2.4M5.1 5.1l1.7 1.7M17.2 17.2l1.7 1.7M18.9 5.1l-1.7 1.7M6.8 17.2l-1.7 1.7"/></g></svg></span>
+      <span class="tt-knob" aria-hidden="true"></span>
+    </button>
+    <div class="ribbon" aria-hidden="true"></div>
   </div>
 </header>

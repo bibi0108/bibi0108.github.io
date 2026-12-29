@@ -1,49 +1,65 @@
 {{> head}}
-<body>
+<body class="page-home">
 
 {{> header}}
 
-<main>
-  <div class="wrap">
-
-    <section class="hero">
-      <p class="eyebrow">{{eyebrow}}</p>
-      <h1>{{heading}}</h1>
-      <p class="subtitle">{{subtitle}}</p>
-      <div class="rule" role="presentation"></div>
-    </section>
-
-    <section class="shelf">
-      <div class="shelf-head">
-        <h2>꽂이</h2>
-        <span class="count">글 {{post_count}}편</span>
+<main id="view" class="view">
+  <section class="home view-in">
+    <div class="container hero-grid">
+      <div class="hero">
+        <div class="hero-main">
+          <div class="hero-top">
+            <p class="eyebrow"><span class="spark">✦</span><span class="sq"></span><span class="eyebrow-night">NIGHT ESSAY · {{featured_ch}}</span><span class="eyebrow-day">ESSAY · {{featured_ch}}</span></p>
+            <div class="no-stamp" aria-label="{{stamp_label}} 스탬프"><span class="stamp-no">CH.</span><span class="stamp-num">{{stamp_num}}</span></div>
+          </div>
+          <h1 class="hero-title mokingi"><a href="{{featured_href}}">{{featured_title}}</a></h1>
+          <p class="hero-meta">{{featured_date}}<span class="dot">·</span>{{featured_chapter}}</p>
+        </div>
+        <div class="qbook">
+          <span class="qb-spine" aria-hidden="true"></span>
+          <span class="qb-ribbon" aria-hidden="true"></span>
+          <div class="qb-left">
+            <span class="q-mark mokingi" aria-hidden="true">Q.</span>
+            <span class="qb-cap" aria-hidden="true">QUESTION</span>
+          </div>
+          <div class="qb-right">
+            <p class="q-text">{{featured_question}}</p>
+          </div>
+        </div>
+        <div class="hero-foot">
+          <a class="next-link prev-link" href="{{prev_href}}"><span class="next-arrow" aria-hidden="true">←</span><span class="next-label">이전 장</span><span class="next-title">{{prev_title}}</span></a>
+          <a class="all-link" href="/posts/">목차 보기 →</a>
+        </div>
       </div>
 
-      <div class="filters tag-filters" role="group" aria-label="태그 필터">
-{{tag_filters}}        <span class="filter-sep"></span>
-        <span class="filter-count" id="post-count" aria-live="polite">{{post_count}}편 보는 중</span>
-      </div>
-
-      <ul class="cards">
-
-{{cards}}
-
-
-      </ul>
-
-      <div class="strip">
-        <p class="strip-label">{{strip_label}}</p>
-{{strip}}
-      </div>
-
-    </section>
-
-  </div>
+      <aside class="side" aria-label="사이드">
+        <div class="side-sec side-dark">
+          <div class="side-head"><h2>시 서랍 <span class="spark">✦</span></h2><span class="side-label">POEMS</span></div>
+          <ol class="poem-list">
+{{side_poems}}
+          </ol>
+        </div>
+        <div class="side-sec side-dark">
+          <div class="side-head"><h2>질문</h2><span class="side-label">Q. BLOCKS</span></div>
+          <ul class="q-list">
+{{side_questions}}
+          </ul>
+        </div>
+        <div class="side-sec side-light">
+          <div class="side-head"><h2 class="mokingi">차례</h2><span class="side-label">CONTENTS</span></div>
+          <ol class="toc">
+{{side_toc}}
+          </ol>
+          <div class="toc-foot"><a href="/posts/">목차 보기 →</a></div>
+        </div>
+      </aside>
+    </div>
+    <div class="dune" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,40 C220,16 420,54 700,34 C960,16 1180,48 1440,28"/></svg></div>
+  </section>
 </main>
 
 {{> footer}}
 
-{{> post_filter_script}}
-
+{{> theme_script}}
 </body>
 </html>

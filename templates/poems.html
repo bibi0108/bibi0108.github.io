@@ -3,22 +3,20 @@
 
 {{> header}}
 
-<main>
-  <div class="wrap">
-
-    <section class="hero poems-hero">
-      <p class="eyebrow">{{eyebrow}}</p>
-      <h1>{{heading}}</h1>
-      <div class="rule" role="presentation"></div>
-    </section>
+<main id="view" class="view">
+  <section class="page view-in">
+    <a class="back" href="/">← 호기심꽂이로</a>
+    <header class="page-head">
+      <p class="eyebrow"><span class="spark">✦</span><span class="sq"></span><span class="eyebrow-night">POEM DRAWER</span><span class="eyebrow-day">POEM DRAWER</span></p>
+      <h1 class="page-title mokingi">{{heading}}</h1>
+    </header>
 
     <section class="poem-field" aria-label="{{heading}}">
       <ul class="poem-notes">
 {{notes}}
       </ul>
     </section>
-
-  </div>
+  </section>
 </main>
 
 {{> footer}}
@@ -38,6 +36,6 @@
 </dialog>
 
 {{> poem_script}}
-
+{{> theme_script}}
 </body>
 </html>

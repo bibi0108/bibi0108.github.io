@@ -1,0 +1,18 @@
+<script>
+(function () {
+  var KEY = 'curiosity-blog-theme';
+  var root = document.documentElement;
+  var btn = document.getElementById('themeToggle');
+  function sync() {
+    if (btn) btn.setAttribute('aria-pressed', root.dataset.theme === 'light' ? 'true' : 'false');
+  }
+  sync();
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var next = root.dataset.theme === 'light' ? 'dark' : 'light';
+    root.dataset.theme = next;
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    sync();
+  });
+})();
+</script>

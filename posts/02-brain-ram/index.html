@@ -1,47 +1,73 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조) — 호기심 공구함</title>
-<meta name="description" content="내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조) — 호기심 공구함 2화">
+<meta name="color-scheme" content="dark light">
+<title>내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조) — 호기심꽂이</title>
+<meta name="description" content="내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조) — 호기심꽂이 2장">
 <meta property="og:type" content="article">
-<meta property="og:title" content="내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조) — 호기심 공구함">
-<meta property="og:description" content="내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조) — 호기심 공구함 2화">
-<meta property="og:site_name" content="호기심 공구함">
+<meta property="og:title" content="내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조) — 호기심꽂이">
+<meta property="og:description" content="내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조) — 호기심꽂이 2장">
+<meta property="og:site_name" content="호기심꽂이">
 <meta property="og:image" content="https://bibi0108.github.io/assets/img/02-timetable.jpg">
 <meta property="og:url" content="https://bibi0108.github.io/posts/02-brain-ram/">
 <link rel="canonical" href="https://bibi0108.github.io/posts/02-brain-ram/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/style.css?v=340c37b4">
+<script>(function(){try{var t=localStorage.getItem('curiosity-blog-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/style.css?v=3ad2b2df">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFFDF7' stroke='%23B4744B'/%3E%3Cpath d='M9 21l6-11 5 8 3-4' fill='none' stroke='%23B4744B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141923'/%3E%3Ccircle cx='15' cy='15' r='7.2' fill='none' stroke='%23FF5CA8' stroke-width='2.1'/%3E%3Cpath d='M19 19l4.2 4.2' stroke='%23FF5CA8' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
-<body>
+<body class="page-post">
 
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="/"><span class="brand-mark">호기심꽂이</span> 호기심 공구함</a>
-    <nav class="head-links">
-      <a href="/blocks/">질문 블록</a>
-      <a href="/poems/">시 서랍</a>
-      <a href="https://blog.naver.com/bibi0108" target="_blank" rel="noopener">네이버 블로그 ↗</a>
+<div class="sky" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><circle cx="978.4" cy="715.6" r="0.75" fill="#F1EADB" opacity="0.43"/><circle cx="978.4" cy="570.1" r="0.55" fill="#F1EADB" opacity="0.2"/><circle cx="707.8" cy="514.9" r="1.1" fill="#FF5CA8" opacity="0.35"/><circle cx="1136.4" cy="415.5" r="0.65" fill="#F1EADB" opacity="0.6"/><circle cx="410.3" cy="510.5" r="1.1" fill="#FF5CA8" opacity="0.35"/><circle cx="566.2" cy="399.7" r="0.95" fill="#F1EADB" opacity="0.66"/><circle cx="861.0" cy="577.4" r="0.75" fill="#FF5CA8" opacity="0.32"/><circle cx="551.0" cy="313.7" r="0.95" fill="#F1EADB" opacity="0.6"/><circle cx="957.6" cy="495.7" r="0.95" fill="#F1EADB" opacity="0.26"/><circle cx="580.8" cy="241.9" r="0.55" fill="#F1EADB" opacity="0.31"/><circle cx="200.3" cy="691.1" r="1.3" fill="#F1EADB" opacity="0.57"/><circle cx="7.7" cy="453.9" r="1.3" fill="#F1EADB" opacity="0.59"/><circle cx="204.5" cy="310.1" r="0.75" fill="#F1EADB" opacity="0.21"/><circle cx="431.8" cy="229.3" r="0.95" fill="#F1EADB" opacity="0.38"/><circle cx="136.0" cy="187.3" r="1.3" fill="#FF5CA8" opacity="0.35"/><circle cx="253.8" cy="644.5" r="1.3" fill="#F1EADB" opacity="0.62"/><circle cx="1336.7" cy="424.4" r="0.65" fill="#F1EADB" opacity="0.58"/><circle cx="50.2" cy="89.6" r="1.1" fill="#F1EADB" opacity="0.31"/><circle cx="255.7" cy="109.5" r="0.85" fill="#F1EADB" opacity="0.25"/><circle cx="1258.1" cy="369.7" r="0.65" fill="#F1EADB" opacity="0.61"/><circle cx="1156.7" cy="420.2" r="1.3" fill="#F1EADB" opacity="0.63"/><circle cx="1153.1" cy="207.9" r="1.1" fill="#F1EADB" opacity="0.65"/><circle cx="846.4" cy="685.3" r="1.1" fill="#F1EADB" opacity="0.56"/><circle cx="878.9" cy="545.7" r="0.55" fill="#F1EADB" opacity="0.69"/><circle cx="1010.9" cy="61.1" r="0.65" fill="#F1EADB" opacity="0.39"/><circle cx="1313.7" cy="100.3" r="0.65" fill="#FF5CA8" opacity="0.19"/><circle cx="567.0" cy="494.3" r="0.85" fill="#FF5CA8" opacity="0.29"/><circle cx="238.0" cy="632.4" r="0.55" fill="#F1EADB" opacity="0.46"/><circle cx="738.3" cy="309.6" r="0.85" fill="#F1EADB" opacity="0.68"/><circle cx="118.0" cy="19.7" r="1.3" fill="#FF5CA8" opacity="0.39"/><circle cx="159.2" cy="339.4" r="0.75" fill="#F1EADB" opacity="0.19"/><circle cx="980.0" cy="506.2" r="0.55" fill="#F1EADB" opacity="0.59"/><circle cx="393.8" cy="529.4" r="1.3" fill="#F1EADB" opacity="0.61"/><circle cx="822.6" cy="778.8" r="1.1" fill="#F1EADB" opacity="0.4"/><circle cx="1431.0" cy="125.8" r="0.55" fill="#F1EADB" opacity="0.27"/><circle cx="659.2" cy="201.5" r="0.55" fill="#F1EADB" opacity="0.64"/><circle cx="993.8" cy="100.1" r="0.75" fill="#F1EADB" opacity="0.5"/><circle cx="294.6" cy="484.4" r="1.1" fill="#F1EADB" opacity="0.33"/><circle cx="414.1" cy="139.9" r="1.3" fill="#F1EADB" opacity="0.36"/><circle cx="534.1" cy="414.7" r="0.55" fill="#F1EADB" opacity="0.59"/><circle cx="782.0" cy="597.8" r="0.55" fill="#F1EADB" opacity="0.69"/><circle cx="887.4" cy="576.3" r="0.65" fill="#FF5CA8" opacity="0.3"/><circle cx="847.6" cy="690.1" r="0.85" fill="#F1EADB" opacity="0.6"/><circle cx="1139.1" cy="639.0" r="1.1" fill="#F1EADB" opacity="0.33"/><circle cx="468.1" cy="883.0" r="0.85" fill="#F1EADB" opacity="0.39"/><circle cx="173.4" cy="885.9" r="0.75" fill="#F1EADB" opacity="0.33"/><circle cx="877.2" cy="744.8" r="0.75" fill="#FF5CA8" opacity="0.16"/><circle cx="78.3" cy="207.3" r="0.85" fill="#FF5CA8" opacity="0.42"/><circle cx="302.1" cy="786.3" r="0.65" fill="#F1EADB" opacity="0.44"/><circle cx="458.1" cy="606.8" r="0.55" fill="#F1EADB" opacity="0.26"/><circle cx="962.1" cy="502.1" r="0.65" fill="#FF5CA8" opacity="0.13"/><circle cx="1206.2" cy="758.2" r="0.65" fill="#F1EADB" opacity="0.5"/><circle cx="292.7" cy="345.0" r="0.75" fill="#F1EADB" opacity="0.26"/><circle cx="1012.6" cy="90.8" r="0.65" fill="#F1EADB" opacity="0.65"/><circle cx="1087.9" cy="344.2" r="1.1" fill="#F1EADB" opacity="0.69"/><circle cx="189.9" cy="748.7" r="0.65" fill="#F1EADB" opacity="0.44"/><circle cx="10.6" cy="811.1" r="1.1" fill="#F1EADB" opacity="0.32"/><circle cx="66.0" cy="330.1" r="0.65" fill="#F1EADB" opacity="0.47"/><circle cx="332.0" cy="780.2" r="0.85" fill="#F1EADB" opacity="0.41"/><circle cx="82.5" cy="566.6" r="0.65" fill="#F1EADB" opacity="0.43"/><circle cx="1330.0" cy="305.9" r="0.65" fill="#F1EADB" opacity="0.53"/><circle cx="133.8" cy="24.1" r="1.1" fill="#F1EADB" opacity="0.3"/><circle cx="741.2" cy="878.4" r="1.1" fill="#F1EADB" opacity="0.53"/><circle cx="1227.6" cy="118.0" r="1.1" fill="#F1EADB" opacity="0.45"/><circle cx="680.5" cy="403.4" r="0.75" fill="#F1EADB" opacity="0.46"/><circle cx="101.8" cy="137.4" r="0.65" fill="#F1EADB" opacity="0.55"/><circle cx="1112.7" cy="467.2" r="0.55" fill="#FF5CA8" opacity="0.22"/><circle cx="1433.8" cy="145.1" r="0.55" fill="#F1EADB" opacity="0.5"/><circle cx="1073.7" cy="471.8" r="0.55" fill="#FF5CA8" opacity="0.39"/><circle cx="1176.1" cy="183.9" r="1.1" fill="#F1EADB" opacity="0.42"/><circle cx="754.0" cy="119.9" r="1.3" fill="#F1EADB" opacity="0.26"/><circle cx="658.8" cy="268.0" r="0.55" fill="#F1EADB" opacity="0.55"/><circle cx="865.9" cy="68.9" r="1.1" fill="#F1EADB" opacity="0.28"/><circle cx="1112.4" cy="232.1" r="0.55" fill="#FF5CA8" opacity="0.14"/><circle cx="1006.1" cy="871.8" r="0.95" fill="#F1EADB" opacity="0.41"/><circle cx="589.9" cy="344.9" r="0.75" fill="#F1EADB" opacity="0.61"/><circle cx="1407.0" cy="160.6" r="0.65" fill="#F1EADB" opacity="0.39"/><circle cx="591.6" cy="158.0" r="0.65" fill="#F1EADB" opacity="0.58"/><circle cx="1277.2" cy="723.7" r="1.3" fill="#F1EADB" opacity="0.31"/><circle cx="535.4" cy="312.4" r="0.95" fill="#FF5CA8" opacity="0.4"/><circle cx="95.7" cy="51.7" r="0.65" fill="#F1EADB" opacity="0.36"/><circle cx="711.9" cy="741.2" r="0.65" fill="#F1EADB" opacity="0.56"/><circle cx="1052.2" cy="800.2" r="0.75" fill="#F1EADB" opacity="0.67"/><circle cx="1303.0" cy="130.5" r="0.55" fill="#F1EADB" opacity="0.29"/><circle cx="1108.6" cy="856.8" r="0.55" fill="#FF5CA8" opacity="0.29"/><circle cx="629.3" cy="553.2" r="1.3" fill="#F1EADB" opacity="0.34"/><circle cx="545.9" cy="337.7" r="0.85" fill="#F1EADB" opacity="0.42"/><circle cx="523.6" cy="791.7" r="0.55" fill="#F1EADB" opacity="0.19"/><circle cx="182.8" cy="365.2" r="0.85" fill="#FF5CA8" opacity="0.23"/><circle cx="877.3" cy="508.0" r="0.75" fill="#FF5CA8" opacity="0.27"/><circle cx="1408.6" cy="473.3" r="0.65" fill="#FF5CA8" opacity="0.35"/><circle cx="1129.7" cy="649.9" r="0.85" fill="#F1EADB" opacity="0.48"/><circle cx="1317.3" cy="888.1" r="0.95" fill="#F1EADB" opacity="0.2"/><circle cx="1002.3" cy="715.2" r="0.55" fill="#F1EADB" opacity="0.24"/><circle cx="625.7" cy="552.0" r="0.75" fill="#F1EADB" opacity="0.28"/><circle cx="1255.9" cy="723.7" r="0.85" fill="#F1EADB" opacity="0.67"/><circle cx="439.4" cy="282.5" r="0.75" fill="#F1EADB" opacity="0.34"/><circle cx="947.4" cy="105.1" r="0.95" fill="#F1EADB" opacity="0.19"/><circle cx="419.3" cy="265.3" r="1.3" fill="#F1EADB" opacity="0.54"/><circle cx="506.3" cy="317.1" r="0.95" fill="#F1EADB" opacity="0.53"/><circle cx="478.5" cy="656.0" r="1.1" fill="#F1EADB" opacity="0.67"/><circle cx="633.1" cy="494.7" r="1.3" fill="#F1EADB" opacity="0.5"/><circle cx="1183.5" cy="615.6" r="0.85" fill="#F1EADB" opacity="0.39"/><circle cx="1187.8" cy="372.0" r="0.55" fill="#F1EADB" opacity="0.65"/><circle cx="1152.3" cy="355.8" r="0.55" fill="#F1EADB" opacity="0.39"/><circle cx="735.3" cy="875.3" r="0.75" fill="#F1EADB" opacity="0.58"/><circle cx="441.2" cy="362.8" r="1.3" fill="#F1EADB" opacity="0.54"/><circle cx="206.3" cy="723.4" r="0.65" fill="#FF5CA8" opacity="0.32"/><circle cx="941.2" cy="680.6" r="1.3" fill="#F1EADB" opacity="0.3"/><circle cx="539.2" cy="530.0" r="0.85" fill="#F1EADB" opacity="0.58"/><circle cx="268.0" cy="603.9" r="0.95" fill="#FF5CA8" opacity="0.34"/><circle cx="877.9" cy="350.1" r="0.55" fill="#F1EADB" opacity="0.65"/><circle cx="1153.8" cy="447.8" r="0.95" fill="#F1EADB" opacity="0.56"/><circle cx="1337.4" cy="460.5" r="0.65" fill="#F1EADB" opacity="0.3"/><circle cx="913.7" cy="821.3" r="0.75" fill="#F1EADB" opacity="0.43"/><circle cx="1090.8" cy="130.1" r="0.85" fill="#F1EADB" opacity="0.2"/><circle cx="1053.0" cy="453.2" r="1.1" fill="#F1EADB" opacity="0.32"/><circle cx="346.3" cy="18.5" r="0.65" fill="#F1EADB" opacity="0.4"/><circle cx="1168.7" cy="464.7" r="1.3" fill="#F1EADB" opacity="0.53"/><circle cx="702.3" cy="408.3" r="1.3" fill="#FF5CA8" opacity="0.37"/><path d="M233 188.4 Q233 194 238 194 Q233 194 233 199.6 Q233 194 227 194 Q233 194 233 188.4 Z" fill="#FF5CA8" opacity="0.63"/><path d="M355 83.9 Q355 89 360 89 Q355 89 355 94.1 Q355 89 349 89 Q355 89 355 83.9 Z" fill="#FF5CA8" opacity="0.74"/><path d="M1231 198.4 Q1231 203 1235 203 Q1231 203 1231 207.6 Q1231 203 1226 203 Q1231 203 1231 198.4 Z" fill="#FF5CA8" opacity="0.51"/><path d="M903 651.4 Q903 658 909 658 Q903 658 903 664.6 Q903 658 896 658 Q903 658 903 651.4 Z" fill="#FF5CA8" opacity="0.74"/><path d="M699 736.5 Q699 743 705 743 Q699 743 699 749.5 Q699 743 692 743 Q699 743 699 736.5 Z" fill="#FF5CA8" opacity="0.52"/><path d="M547 615.9 Q547 622 553 622 Q547 622 547 628.1 Q547 622 540 622 Q547 622 547 615.9 Z" fill="#FF5CA8" opacity="0.62"/><path d="M114 741.8 Q114 747 119 747 Q114 747 114 752.2 Q114 747 108 747 Q114 747 114 741.8 Z" fill="#FF5CA8" opacity="0.58"/><path d="M569 838.3 Q569 843 573 843 Q569 843 569 847.7 Q569 843 564 843 Q569 843 569 838.3 Z" fill="#FF5CA8" opacity="0.78"/><path d="M154 76.1 Q154 81 158 81 Q154 81 154 85.9 Q154 81 149 81 Q154 81 154 76.1 Z" fill="#FF5CA8" opacity="0.69"/></svg></div>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="/" aria-label="호기심꽂이 홈">
+      <span class="brand-mark mokingi">호기심꽂이</span>
+      <span class="brand-sub">호기심 아카이브</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/posts/" class="active" aria-current="page">글</a>
+      <a href="/posts/extras/">부록</a>
+      <a href="/poems/">시</a>
+      <a href="/blocks/">질문</a>
+      <a href="/posts/books/">책장</a>
     </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="다크·라이트 모드 전환" aria-pressed="false" title="다크 · 라이트 전환">
+      <span class="tt-icon tt-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8Z" fill="currentColor"/></svg></span>
+      <span class="tt-icon tt-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1" fill="currentColor"/><g stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 2.2v2.4M12 19.4v2.4M2.2 12h2.4M19.4 12h2.4M5.1 5.1l1.7 1.7M17.2 17.2l1.7 1.7M18.9 5.1l-1.7 1.7M6.8 17.2l-1.7 1.7"/></g></svg></span>
+      <span class="tt-knob" aria-hidden="true"></span>
+    </button>
+    <div class="ribbon" aria-hidden="true"></div>
   </div>
 </header>
 
-<main>
-  <div class="post-wrap">
-    <p class="crumbs"><a href="/">← 호기심 공구함</a> / 2화 · 호기심꽂이</p>
-    <article class="post">
-      <header class="post-head">
-        <div class="post-ep"><span class="tag">2화 · 호기심꽂이</span><span class="card-date">2026. 12. 2.</span></div>
-        <h1>내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조)</h1>
-        <p class="post-question"><span class="q-label">Q.</span> 인간의 정보 처리 방식을 자료구조와 네트워크 관점에서 설명할 수 있을까?</p>
-        <p class="post-meta"><span>김은모</span><span>·</span><a href="https://blog.naver.com/bibi0108/224501653426" target="_blank" rel="noopener">네이버 블로그 원문 보기 ↗</a></p>
-      </header>
-      <div class="post-body">
+<main id="view" class="view">
+  <article class="reader view-in">
+    <a class="back" href="/">← 호기심꽂이로</a>
+    <header class="reader-head">
+      <p class="eyebrow"><span class="spark">✦</span><span class="sq"></span><span class="eyebrow-night">NIGHT ESSAY · CH. 002</span><span class="eyebrow-day">ESSAY · CH. 002</span></p>
+      <h1 class="reader-title mokingi">내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조)</h1>
+      <div class="qbook">
+        <span class="qb-spine" aria-hidden="true"></span>
+        <span class="qb-ribbon" aria-hidden="true"></span>
+        <div class="qb-left">
+          <span class="q-mark mokingi" aria-hidden="true">Q.</span>
+          <span class="qb-cap" aria-hidden="true">QUESTION</span>
+        </div>
+        <div class="qb-right">
+          <p class="q-text">인간의 정보 처리 방식을 자료구조와 네트워크 관점에서 설명할 수 있을까?</p>
+        </div>
+      </div>
+      <p class="hero-meta">2026. 12. 2.<span class="dot">·</span>2장</p>
+    </header>
+    <div class="reader-body">
         <p>컴퓨터구조를 공부하면 데이터의 흐름과 저장, 병렬 처리를 각각 플로우 차트, 메모리 계층, 스레드라는 개념을 가지고 추상적으로 다루게 된다. 꽤나 흥미롭고 유익하지만, 듣는 순간은 학교를 그만두고 싶다는 생각 또한 꽤나 했었다. 교수님 조금만 천천히 해주세요!!!는 동시에 노베로 생리학과 신경생물학, 디지털시스템, 감각및지각심리학, 계산이론을 한 학기에 신청했던 나를 기억하고 자중하자. 그리고 그 때의 시간표….</p>
         <figure><img src="/assets/img/02-timetable.jpg" alt="생리학·신경생물학·디지털시스템·감각및지각심리학·계산이론을 한 학기에 몰아 들은 시간표 사진" loading="lazy"></figure>
         <p>할튼 헉헉거리며 한 학기를 마치고 뇌인지개론과 학습심리학 등 뇌과학 수업을 잔뜩 듣는 다음 학기를 맞았더랬다. 시험기간에 깨달은 건데, 인간 기억을 이해하는 방식이 그냥 컴퓨터가 기억하는 방식과 같았다. 기계에 빗대어 설명하니 이해가 쏙쏙 된다..!</p>
@@ -114,19 +140,42 @@
           <li id="ref-yang-2024">최신 기억 공고화 연구: Wannan Yang et al. (2024), "Selection of experience for memory by hippocampal sharp wave ripples", Science, <a href="https://doi.org/10.1126/science.adk8261" target="_blank" rel="noopener">https://doi.org/10.1126/science.adk8261</a> / Heath L. Robinson et al. (2025), "Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep", Neuron, <a href="https://doi.org/10.1016/j.neuron.2025.10.003" target="_blank" rel="noopener">https://doi.org/10.1016/j.neuron.2025.10.003</a></li>
           </ul>
         </details>
+    </div>
+    <nav class="reader-foot" aria-label="글 이동">
+      <div class="reader-nav">
+        <a class="next-link prev-link" href="/posts/01-devices/"><span class="next-arrow" aria-hidden="true">←</span><span class="next-label">이전 장</span><span class="next-title">1장 · 전자소자 7명에게 내 몸을 설명해달라고 했다</span></a>
+        <a class="next-link go-next" href="/posts/03-fullbody-network/"><span class="next-label">다음 장</span><span class="next-title">3장 · 우리는 원래 전신으로 통신한다</span><span class="next-arrow" aria-hidden="true">→</span></a>
       </div>
-      <nav class="post-end">
-        <a class="prev" href="/posts/01-devices/">← 1화 · 전자소자 7명에게 내 몸을 설명해달라고 했다</a>
-        <a class="next" href="/posts/03-fullbody-network/">3화 · 우리는 원래 전신으로 통신한다 →</a>
-      </nav>
-    </article>
-  </div>
+      <div class="reader-links">
+        <a class="all-link" href="/posts/">목차 보기 →</a>
+        <a class="all-link naver-link" href="https://blog.naver.com/bibi0108/224501653426" target="_blank" rel="noopener">네이버 원문 ↗</a>
+      </div>
+    </nav>
+  </article>
 </main>
 
-<footer class="site-foot">
-  <div class="wrap">
-    <span>호기심 공구함 · 김은모</span>
-    <span><a href="https://blog.naver.com/bibi0108" target="_blank" rel="noopener">네이버 블로그</a> · <a href="https://github.com/bibi0108" target="_blank" rel="noopener">GitHub</a></span>
+<footer class="site-footer">
+  <div class="inner">
+    <span class="foot-left">호기심꽂이</span>
+    <span class="foot-right">
+      <a class="foot-link" href="https://blog.naver.com/bibi0108" target="_blank" rel="noopener">네이버 블로그</a>
+      <a class="foot-link" href="https://github.com/bibi0108" target="_blank" rel="noopener">GitHub</a>
+      <span class="foot-url">bibi0108.github.io</span>
+      <span class="seal" aria-label="양양이 각인 도장" title="양양이 도장">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.3" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="15.7" stroke-width=".55" stroke-dasharray="1 2.4"/>
+          <path d="M12.1 15.6c-2.4-1.9-4.5-.2-3.9 1.9.5 1.8 2.9 2.4 4.7 1.5" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M27.9 15.6c2.4-1.9 4.5-.2 3.9 1.9-.5 1.8-2.9 2.4-4.7 1.5" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M12.9 16.9c-.6-2.5 1-4.5 3.1-4.4.5-1.8 2.2-2.8 4-2.5 1.2-1.3 3.8-1.3 5 0 1.8-.3 3.5.7 4 2.5 2.1-.1 3.7 1.9 3.1 4.4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+          <path d="M12.9 16.9c0 4.6 3.1 7.8 7.1 7.8s7.1-3.2 7.1-7.8" stroke-width="1.3"/>
+          <circle cx="16.8" cy="20.2" r="1.05" fill="currentColor" stroke="none"/>
+          <circle cx="23.2" cy="20.2" r="1.05" fill="currentColor" stroke="none"/>
+          <path d="M18.9 23.1c.7.55 1.5.55 2.2 0" stroke-width="1" stroke-linecap="round"/>
+          <circle cx="12.3" cy="18.4" r=".85" stroke-width=".8"/>
+        </svg>
+      </span>
+    </span>
   </div>
 </footer>
 
@@ -134,6 +183,23 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
   onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
 <script>
+(function () {
+  var KEY = 'curiosity-blog-theme';
+  var root = document.documentElement;
+  var btn = document.getElementById('themeToggle');
+  function sync() {
+    if (btn) btn.setAttribute('aria-pressed', root.dataset.theme === 'light' ? 'true' : 'false');
+  }
+  sync();
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var next = root.dataset.theme === 'light' ? 'dark' : 'light';
+    root.dataset.theme = next;
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    sync();
+  });
+})();
+</script><script>
 (function () {
   var hash = window.location.hash;
   if (hash !== '#references' && hash.indexOf('#ref-') !== 0) return;

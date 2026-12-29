@@ -1,19 +1,15 @@
 <script>
 (function () {
-  var buttons = document.querySelectorAll('.filter');
-  var grid = document.querySelector('.block-grid');
-  var items = document.querySelectorAll('.block-grid > li');
-  var counter = document.getElementById('block-count');
+  var buttons = document.querySelectorAll('.filters .filter');
+  var list = document.querySelector('.blk-list');
+  var items = document.querySelectorAll('.blk-list > .blk');
 
   function apply(value) {
-    var shown = 0;
-
-    Array.prototype.forEach.call(items, function (li) {
-      if (value === 'all' || li.getAttribute('data-cat') === value) {
-        li.removeAttribute('hidden');
-        shown += 1;
+    Array.prototype.forEach.call(items, function (item) {
+      if (value === 'all' || item.getAttribute('data-cat') === value) {
+        item.removeAttribute('hidden');
       } else {
-        li.setAttribute('hidden', '');
+        item.setAttribute('hidden', '');
       }
     });
 
@@ -21,9 +17,7 @@
       b.setAttribute('aria-pressed', b.getAttribute('data-filter') === value ? 'true' : 'false');
     });
 
-    if (grid) grid.classList.toggle('is-filtered', value !== 'all');
-
-    if (counter) counter.textContent = shown + '개 보는 중';
+    if (list) list.classList.toggle('is-filtered', value !== 'all');
   }
 
   Array.prototype.forEach.call(buttons, function (b) {

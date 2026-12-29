@@ -47,10 +47,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-SITE = "호기심 공구함"
+SITE = "호기심꽂이"
 SERIES = "호기심꽂이"
 AUTHOR = "김은모"
 BASE_URL = "https://bibi0108.github.io"
+THEME_KEY = "curiosity-blog-theme"
 
 # Home-page tag tabs, in the order they are shown. The class gives each tag the
 # same pastel accent the question-block filters use.
@@ -63,8 +64,8 @@ POST_TAGS = [
     ("신앙", "f-faith"),
 ]
 TAG_CLASS = dict(POST_TAGS)
-# Badge printed on a card that belongs to the 번외 (side-story) series.
-EXTRA_BADGE = "번외"
+# Badge printed on a card that belongs to the appendix series.
+EXTRA_BADGE = "부록"
 # 시 서랍의 시는 명조로 읽는다. 사이트의 고딕 본문과 결을 달리하려고
 # jsDelivr(fontsource)에서 Nanum Myeongjo만 이 페이지에 실어 온다.
 POEM_FONTS = "\n".join(
@@ -103,8 +104,69 @@ def date_label(iso: str) -> str:
 
 
 def episode_label(post: dict) -> str:
-    """How a post is numbered: '12화' normally, or its own ``label`` ('번외 1')."""
-    return post.get("label") or "%d화" % post["id"]
+    """How a post is numbered as a book chapter: '12장', or '부록 1'."""
+    label = post.get("label")
+    if label:
+        if label.startswith("번외"):
+            return "부록" + label[2:]
+        if label.endswith("화"):
+            return label[:-1] + "장"
+        return label
+    return "%d장" % post["id"]
+
+
+def is_extra(post: dict) -> bool:
+    """True for a side-story post (label '번외 1', '번외 2')."""
+    return str(post.get("label") or "").startswith("번외")
+
+
+def chapter_number(post: dict) -> int | None:
+    """The number printed on the chapter stamp ('014'), None for an appendix."""
+    if is_extra(post):
+        return None
+    label = post.get("label") or ""
+    match = re.match(r"\d+", label)
+    return int(match.group(0)) if match else post["id"]
+
+
+def chapter_code(post: dict) -> str:
+    number = chapter_number(post)
+    return "%03d" % number if number is not None else ""
+
+
+def block_episode(label: str) -> str:
+    """A question block's episode label in chapter form ('12화' -> '12장')."""
+    label = (label or "").strip()
+    if label.endswith("화"):
+        return label[:-1] + "장"
+    if label.startswith("번외"):
+        return "부록" + label[2:]
+    return label
+
+
+def mok(text: str) -> str:
+    """Text for the Mokingi display face, which lacks these glyphs.
+
+    The handwriting face has no · — – → ← ✦ 《 》 … or 🧠; swap them for plain
+    look-alikes so nothing renders as a tofu box.
+    """
+    return (
+        (text or "")
+        .replace("·", "-")
+        .replace("—", "-")
+        .replace("–", "-")
+        .replace("→", ">")
+        .replace("←", "<")
+        .replace("✦", "*")
+        .replace("《", "'")
+        .replace("》", "'")
+        .replace("…", "...")
+    )
+
+
+def date_dot(iso: str) -> str:
+    """Chapter list meta: the date with a middle dot ('2026. 12. 24.')."""
+    return date_label(iso)
 
 
 def post_url(slug: str) -> str:
@@ -113,6 +175,36 @@ def post_url(slug: str) -> str:
     Written from the site root, so it reads the same from any depth.
     """
     return "/posts/%s/" % slug
+
+
+def sky_svg(seed: int = 20261229) -> str:
+    """A quiet night sky for the dark theme: tiny stars plus a few pink sparks."""
+    import random
+
+    rng = random.Random(seed)
+    parts = []
+    for _ in range(120):
+        x = round(rng.uniform(4, 1436), 1)
+        y = round(rng.uniform(8, 892), 1)
+        r = rng.choice([0.55, 0.65, 0.75, 0.85, 0.95, 1.1, 1.3])
+        pink = rng.random() < 0.12
+        fill = "#FF5CA8" if pink else "#F1EADB"
+        op = round(rng.uniform(0.18, 0.7) * (0.7 if pink else 1), 2)
+        parts.append('<circle cx="%.1f" cy="%.1f" r="%s" fill="%s" opacity="%s"/>' % (x, y, r, fill, op))
+    for i in range(9):
+        x = round(rng.uniform(40, 1400))
+        y = round(rng.uniform(40, 860))
+        s = round(rng.uniform(4.5, 7.2), 1)
+        op = round(rng.uniform(0.5, 0.85), 2)
+        parts.append(
+            '<path d="M%d %.1f Q%d %d %d %d Q%d %d %d %.1f Q%d %d %d %d Q%d %d %d %.1f Z" fill="#FF5CA8" opacity="%s"/>'
+            % (x, y - s, x, y, x + s, y, x, y, x, y + s, x, y, x - s, y, x, y, x, y - s, op)
+        )
+    svg = (
+        '<div class="sky" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" '
+        'viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">' + "".join(parts) + "</svg></div>\n"
+    )
+    return svg
 
 
 def post_slug(href: str) -> str | None:
@@ -262,6 +354,8 @@ class Site:
         self.index = read_json(root / "content" / "index.json")
         self.poems = read_json(root / "content" / "poems.json")
         self.blocks = read_json(root / "content" / "blocks.json")
+        self.books = read_json(root / "content" / "books.json")
+        self.sky = sky_svg()
 
     # ---------------------------------------------------------------- helpers
     def page_head(
@@ -286,11 +380,42 @@ class Site:
     def nav_links(*links) -> str:
         out = []
         for href, label, current, external in links:
-            attr = ' class="is-current" aria-current="page"' if current else ""
+            attr = ' class="active" aria-current="page"' if current else ""
             if external:
                 attr += ' target="_blank" rel="noopener"'
             out.append('      <a href="%s"%s>%s</a>' % (esc(href), attr, label))
         return "\n".join(out) + "\n"
+
+    def main_nav(self, current: str) -> str:
+        """The five top tabs: 글 · 부록 · 시 · 질문 · 책장."""
+        # deploy.yml stages only posts/, poems/, blocks/ and assets/ from the root,
+        # so the newer 부록 and 책장 pages live inside posts/ to be published.
+        return self.nav_links(
+            ("/posts/", "글", current in ("home", "contents"), False),
+            ("/posts/extras/", "부록", current == "extras", False),
+            ("/poems/", "시", current == "poems", False),
+            ("/blocks/", "질문", current == "blocks", False),
+            ("/posts/books/", "책장", current == "books", False),
+        )
+
+    @staticmethod
+    def qbook_html(question: str) -> str:
+        """The open-book Q. frame used on the home hero and at the top of a post."""
+        if not (question or "").strip():
+            return ""
+        return (
+            '      <div class="qbook">\n'
+            '        <span class="qb-spine" aria-hidden="true"></span>\n'
+            '        <span class="qb-ribbon" aria-hidden="true"></span>\n'
+            '        <div class="qb-left">\n'
+            '          <span class="q-mark mokingi" aria-hidden="true">Q.</span>\n'
+            '          <span class="qb-cap" aria-hidden="true">QUESTION</span>\n'
+            '        </div>\n'
+            '        <div class="qb-right">\n'
+            '          <p class="q-text">%s</p>\n'
+            '        </div>\n'
+            '      </div>\n' % esc(question)
+        )
 
     def reference_html(self, ref_id: str) -> str:
         ref = self.refs[ref_id]
@@ -363,22 +488,30 @@ class Site:
         )
         if prev:
             out.append(
-                '        <a class="prev" href="%s">← %s · %s</a>'
-                % (post_url(prev["slug"]), episode_label(prev), esc(prev["nav_title"]))
+                '        <a class="next-link prev-link" href="%s"><span class="next-arrow" aria-hidden="true">←</span><span class="next-label">이전 장</span><span class="next-title">%s · %s</span></a>'
+                % (post_url(prev["slug"]), esc(episode_label(prev)), esc(prev["nav_title"]))
             )
         if nxt:
             out.append(
-                '        <a class="next" href="%s">%s · %s →</a>'
-                % (post_url(nxt["slug"]), episode_label(nxt), esc(nxt["nav_title"]))
+                '        <a class="next-link go-next" href="%s"><span class="next-label">다음 장</span><span class="next-title">%s · %s</span><span class="next-arrow" aria-hidden="true">→</span></a>'
+                % (post_url(nxt["slug"]), esc(episode_label(nxt)), esc(nxt["nav_title"]))
             )
         return "\n".join(out) + "\n"
 
     # ------------------------------------------------------------------ pages
     def post_page(self, post: dict) -> str:
         title = esc(post["title"]) + " — " + SITE
-        description = "%s %s" % (title, episode_label(post))
+        chapter = episode_label(post)
+        description = "%s %s" % (title, chapter)
+        code = chapter_code(post)
+        if code:
+            eyebrow_night = "NIGHT ESSAY · CH. %s" % code
+            eyebrow_day = "ESSAY · CH. %s" % code
+        else:
+            eyebrow_night = "NIGHT APPENDIX · %s" % chapter
+            eyebrow_day = "APPENDIX · %s" % chapter
         naver = (
-            '<span>·</span><a href="%s" target="_blank" rel="noopener">네이버 블로그 원문 보기 ↗</a>'
+            '        <a class="all-link naver-link" href="%s" target="_blank" rel="noopener">네이버 원문 ↗</a>\n'
             % esc(post["naver_url"])
             if post.get("naver_url")
             else ""
@@ -397,26 +530,19 @@ class Site:
         ctx.update(
             {
                 "brand_href": "/",
-                "nav_links": self.nav_links(
-                    ("/blocks/", "질문 블록", False, False),
-                    ("/poems/", "시 서랍", False, False),
-                    ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
-                ),
-                "footer_extra": "",
-                "ep_label": "%s · %s" % (episode_label(post), post.get("series", SERIES)),
+                "nav_links": self.main_nav("extras" if is_extra(post) else "contents"),
+                "sky": self.sky,
+                "eyebrow_night": esc(eyebrow_night),
+                "eyebrow_day": esc(eyebrow_day),
+                "title_display": esc(mok(post["title"])),
+                # 부록 글은 연구 질문이 없어 Q. 책 프레임을 달지 않는다.
+                "qbook": self.qbook_html(post.get("question") or ""),
                 "date_label": date_label(post["date"]),
-                "title": esc(post["title"]),
-                "question": esc(post.get("question") or ""),
-                # 번외 글은 연구 질문이 없어 Q. 블록을 달지 않는다.
-                "question_block": (
-                    '        <p class="post-question"><span class="q-label">Q.</span> %s</p>'
-                    % esc(post["question"])
-                    if post.get("question")
-                    else ""
-                ),
-                "naver_meta": naver,
+                "chapter_label": esc(chapter),
                 "content": "\n".join(self.body_lines(post)) + "\n",
                 "nav": self.post_nav(post),
+                "index_href": "/posts/",
+                "naver_link": naver,
                 "scripts": KATEX_SCRIPTS if post.get("math", False) else "",
             }
         )
@@ -478,41 +604,98 @@ class Site:
             out.append(self.renderer.render("partials/filter_button.html", ctx).rstrip("\n"))
         return "\n".join(out) + "\n"
 
+    def side_poem_items(self) -> str:
+        rows = []
+        for i, poem in enumerate(self.poems["poems"], 1):
+            rows.append(
+                '            <li><span class="idx">%02d</span><a href="/poems/#%s">%s</a></li>'
+                % (i, esc(poem["slug"]), esc_text(poem["title"]))
+            )
+        return "\n".join(rows)
+
+    def side_question_items(self) -> str:
+        """Three questions for the home sidebar, from the newest posts' blocks."""
+        wanted = [
+            "한국어는 왜 LLM에게 더 어려울까?",
+            "성장통은 정말 키가 크는 통증일까?",
+            "자연을 걸으면 머리가 회복될까?",
+        ]
+        items = self.blocks["items"]
+        picked = []
+        for title in wanted:
+            for item in items:
+                if item["title_html"].strip() == title:
+                    picked.append(item)
+                    break
+        for item in items:
+            if len(picked) >= 3:
+                break
+            if item not in picked:
+                picked.append(item)
+        rows = []
+        for item in picked[:3]:
+            rows.append(
+                '            <li><span class="q-sm">Q.</span><a href="%s">%s</a></li>'
+                % (esc(block_href(item["href"])), esc_text(item["title_html"]))
+            )
+        return "\n".join(rows)
+
+    def side_toc_items(self, posts: list[dict]) -> str:
+        rows = []
+        for i, post in enumerate(posts[:4]):
+            cls = ' class="active"' if i == 0 else ""
+            rows.append(
+                '            <li%s><span class="idx">%02d</span><a href="%s"><span class="toc-title mokingi">%s</span><span class="toc-meta">%s · %s</span></a></li>'
+                % (
+                    cls,
+                    i + 1,
+                    post_url(post["slug"]),
+                    esc(mok(post["title"])),
+                    esc(episode_label(post)),
+                    date_label(post["date"]),
+                )
+            )
+        return "\n".join(rows)
+
     def index_page(self) -> str:
         data = self.index
         home_posts = sorted(
             (p for p in self.posts if p.get("home")),
             key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
         )
+        featured = home_posts[0]
+        by_slug = {p["slug"]: p for p in self.posts}
+        prev_slug = (featured.get("nav") or {}).get("prev") or ""
+        prev = by_slug.get(prev_slug) or (home_posts[1] if len(home_posts) > 1 else None)
+        code = chapter_code(featured)
         ctx = self.page_head(
-            title="%s — %s의 %s" % (SITE, AUTHOR, SERIES),
+            title=SITE,
             description=esc(data["description"]),
-            og_title="%s — %s의 %s" % (SITE, AUTHOR, SERIES),
+            og_title=SITE,
             og_description=esc(data["og_description"]),
             og_type="website",
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
             url="%s/" % BASE_URL,
             css=self.stylesheet,
         )
-        strip = "\n".join("        <p>%s</p>" % para for para in data["strip_paragraphs"])
         ctx.update(
             {
                 "brand_href": "/",
-                "nav_links": self.nav_links(
-                    ("/", "본편", True, False),
-                    ("/poems/", "시 서랍", False, False),
-                    ("/blocks/", "질문 블록", False, False),
-                    ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
-                ),
-                "footer_extra": "",
-                "eyebrow": esc(data["eyebrow"]),
-                "heading": esc(data["heading"]),
-                "subtitle": esc(data["subtitle"]),
-                "post_count": len(home_posts),
-                "tag_filters": self.tag_filters(home_posts),
-                "cards": "\n\n".join(self.card_html(p) for p in home_posts),
-                "strip_label": esc(data["strip_label"]),
-                "strip": strip,
+                "nav_links": self.main_nav("home"),
+                "sky": self.sky,
+                "stamp_num": esc(code or episode_label(featured)),
+                "stamp_label": esc(("CH. " + code) if code else episode_label(featured)),
+                "featured_ch": esc(("CH. " + code) if code else episode_label(featured)),
+                "featured_href": post_url(featured["slug"]),
+                "featured_title": esc(mok(featured["title"])),
+                "featured_date": date_label(featured["date"]),
+                "featured_chapter": esc(episode_label(featured)),
+                "featured_question": esc(featured.get("question") or ""),
+                "prev_href": post_url(prev["slug"]) if prev else "/posts/",
+                "prev_title": esc(prev["title"]) if prev else "",
+                "side_poems": self.side_poem_items(),
+                "side_questions": self.side_question_items(),
+                "side_toc": self.side_toc_items([p for p in home_posts if not is_extra(p)]),
             }
         )
         return self.renderer.render("index.html", ctx)
@@ -567,7 +750,6 @@ class Site:
                 "pressed": "true" if f["filter"] == "all" else "false",
                 "dot": "" if f["filter"] == "all" else '<span class="dot" aria-hidden="true"></span>',
                 "label": esc(f["label"]),
-                "count": counts[f["filter"]],
             }
             out.append(self.renderer.render("partials/filter_button.html", ctx).rstrip("\n"))
         return "\n".join(out) + "\n"
@@ -582,7 +764,7 @@ class Site:
                 "category": item["category"],
                 "category_label": labels[item["category"]],
                 "href": esc(block_href(item["href"])),
-                "episode": esc(item["episode"]),
+                "episode": esc(block_episode(item["episode"])),
                 "state": esc(item["state"]),
                 "title": item["title_html"],
                 "body": item["body_html"],
@@ -610,19 +792,10 @@ class Site:
         ctx.update(
             {
                 "brand_href": "/",
-                "nav_links": self.nav_links(
-                    ("/", "본편", False, False),
-                    ("/poems/", "시 서랍", False, False),
-                    ("/blocks/", "질문 블록", True, False),
-                    ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
-                ),
-                "footer_extra": "    <span>© 2026 김은모 (bibi0108)</span>\n",
-                "eyebrow": esc(data["eyebrow"]),
+                "nav_links": self.main_nav("blocks"),
+                "sky": self.sky,
                 "heading": esc(data["heading"]),
-                "subtitle": esc(self.fill_total(data["subtitle"], total)),
-                "hero_note": esc(data["hero_note"]),
                 "filters": self.filter_buttons(counts),
-                "total": total,
                 "blocks": self.block_cards(),
                 "note": esc(data["note"]),
             }
@@ -660,7 +833,7 @@ class Site:
         ctx = {
             "style": self.note_style(poem),
             "slug": esc(poem["slug"]),
-            "title": esc_text(poem["title"]),
+            "title": esc_text(mok(poem["title"])),
         }
         return self.renderer.render("partials/poem_note.html", ctx).rstrip("\n")
 
@@ -679,7 +852,7 @@ class Site:
         ctx = {
             "slug": esc(poem["slug"]),
             "title_attr": esc(poem["title"]),
-            "title": esc_text(poem["title"]),
+            "title": esc_text(mok(poem["title"])),
             "align": " is-right" if poem.get("align") == "right" else "",
             "body": "\n".join(stanzas),
         }
@@ -697,25 +870,104 @@ class Site:
             og_image="%s/%s" % (BASE_URL, data["og_image"]),
             url="%s/poems/" % BASE_URL,
             css=self.stylesheet,
-            extra_css=POEM_FONTS,
         )
         ctx.update(
             {
                 "brand_href": "/",
-                "nav_links": self.nav_links(
-                    ("/", "본편", False, False),
-                    ("/poems/", "시 서랍", True, False),
-                    ("/blocks/", "질문 블록", False, False),
-                    ("https://blog.naver.com/bibi0108", "네이버 블로그 ↗", False, True),
-                ),
-                "footer_extra": "",
-                "eyebrow": esc(data["eyebrow"]),
+                "nav_links": self.main_nav("poems"),
+                "sky": self.sky,
                 "heading": esc(data["heading"]),
                 "notes": "\n".join(notes),
                 "sheets": "\n".join(self.poem_sheet_html(poem) for poem in data["poems"]),
             }
         )
         return self.renderer.render("poems.html", ctx)
+
+    # ------------------------------------------------------------ books/list
+    def books_page(self) -> str:
+        data = self.books
+        sections = []
+        for cat in data["categories"]:
+            books = [b for b in data["books"] if b.get("cat") == cat]
+            if not books:
+                continue
+            rows = []
+            for book in books:
+                rows.append(
+                    '        <div class="book"><span class="bnum">%02d</span><span class="bt"><span class="btitle">%s</span><span class="bauthor">%s</span></span></div>'
+                    % (book["n"], esc_text(book["title"]), esc_text(book["author"]))
+                )
+            sections.append(
+                '      <section class="book-sec">\n'
+                '        <h2 class="book-sec-head mokingi">%s</h2>\n'
+                '        <div class="book-grid">\n%s\n        </div>\n'
+                '      </section>' % (esc(mok(cat)), "\n".join(rows))
+            )
+        ctx = self.page_head(
+            title="%s — %s" % (data["heading"], SITE),
+            description=esc(data["description"]),
+            og_title="%s — %s" % (data["heading"], SITE),
+            og_description=esc(data["og_description"]),
+            og_type="website",
+            og_image="%s/%s" % (BASE_URL, data["og_image"]),
+            url="%s/posts/books/" % BASE_URL,
+            css=self.stylesheet,
+        )
+        ctx.update(
+            {
+                "brand_href": "/",
+                "nav_links": self.main_nav("books"),
+                "sky": self.sky,
+                "heading": esc(data["heading"]),
+                "sections": "\n".join(sections),
+            }
+        )
+        return self.renderer.render("books.html", ctx)
+
+    def _list_row(self, post: dict) -> str:
+        return (
+            '      <a class="row" href="%s"><span class="idx">%s</span><span class="rtitle mokingi">%s</span><span class="rmeta">%s</span></a>'
+            % (
+                post_url(post["slug"]),
+                esc(episode_label(post)),
+                esc(mok(post["title"])),
+                date_label(post["date"]),
+            )
+        )
+
+    def list_page(self, *, heading: str, eyebrow: str, posts: list[dict], current: str) -> str:
+        ctx = self.page_head(
+            title="%s — %s" % (heading, SITE),
+            description="%s — %s" % (heading, SITE),
+            og_title="%s — %s" % (heading, SITE),
+            og_description="%s — %s" % (heading, SITE),
+            og_type="website",
+            og_image="%s/%s" % (BASE_URL, self.index["og_image"]),
+            url="%s%s" % (BASE_URL, "/posts/" if current == "contents" else "/posts/extras/"),
+            css=self.stylesheet,
+        )
+        ctx.update(
+            {
+                "brand_href": "/",
+                "nav_links": self.main_nav(current),
+                "sky": self.sky,
+                "heading": esc(heading),
+                "eyebrow": esc(eyebrow),
+                "rows": "\n".join(self._list_row(post) for post in posts),
+            }
+        )
+        return self.renderer.render("list.html", ctx)
+
+    def contents_page(self) -> str:
+        home_posts = sorted(
+            (p for p in self.posts if p.get("home") and not is_extra(p)),
+            key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
+        )
+        return self.list_page(heading="목차", eyebrow="CONTENTS", posts=home_posts, current="contents")
+
+    def extras_page(self) -> str:
+        extras = sorted((p for p in self.posts if is_extra(p)), key=lambda p: p["id"])
+        return self.list_page(heading="부록", eyebrow="APPENDIX", posts=extras, current="extras")
 
     # ---------------------------------------------------------------- sitemap
     @staticmethod
@@ -744,10 +996,15 @@ class Site:
 
     def sitemap(self) -> str:
         latest = max(self.post_lastmod(post) for post in self.posts) if self.posts else ""
+        extras = [post for post in self.posts if is_extra(post)]
+        extras_latest = max((self.post_lastmod(p) for p in extras), default=latest)
         entries = [
             (BASE_URL + "/", latest),
+            (BASE_URL + "/posts/", latest),
+            (BASE_URL + "/posts/extras/", extras_latest),
             (BASE_URL + "/poems/", self.poems.get("lastmod") or latest),
             (BASE_URL + "/blocks/", self.blocks_lastmod(latest)),
+            (BASE_URL + "/posts/books/", self.books.get("lastmod") or latest),
         ] + [
             ("%s%s" % (BASE_URL, post_url(post["slug"])), self.post_lastmod(post))
             for post in self.posts
@@ -795,8 +1052,11 @@ class Site:
     def outputs(self) -> dict[str, str]:
         files = {
             "index.html": self.index_page(),
+            "posts/index.html": self.contents_page(),
+            "posts/extras/index.html": self.extras_page(),
             "poems/index.html": self.poems_page(),
             "blocks/index.html": self.blocks_page(),
+            "posts/books/index.html": self.books_page(),
             # Old addresses, kept as redirects so shared links do not rot.
             "poems.html": self.redirect("/poems/", "시 서랍 — %s" % SITE),
             "blocks.html": self.redirect("/blocks/", "질문 블록 — %s" % SITE),

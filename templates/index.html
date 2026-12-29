@@ -15,7 +15,7 @@
           <h1 class="hero-title mokingi"><a href="{{featured_href}}">{{featured_title}}</a></h1>
           <p class="hero-meta">{{featured_date}}<span class="dot">·</span>{{featured_chapter}}</p>
         </div>
-        <div class="qbook">
+        <a class="qbook" href="{{featured_href}}" aria-label="이 장 읽기: {{featured_title}}">
           <span class="qb-spine" aria-hidden="true"></span>
           <span class="qb-ribbon" aria-hidden="true"></span>
           <div class="qb-left">
@@ -25,6 +25,9 @@
           <div class="qb-right">
             <p class="q-text">{{featured_question}}</p>
           </div>
+        </a>
+        <div class="hero-cta">
+          <a class="read-btn" href="{{featured_href}}"><span>이 장 읽기</span> <span class="read-arrow" aria-hidden="true">→</span></a>
         </div>
         <div class="hero-foot">
           <a class="next-link prev-link" href="{{prev_href}}"><span class="next-arrow" aria-hidden="true">←</span><span class="next-label">이전 장</span><span class="next-title">{{prev_title}}</span></a>

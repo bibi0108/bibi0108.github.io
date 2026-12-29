@@ -894,8 +894,8 @@ class Site:
             rows = []
             for book in books:
                 rows.append(
-                    '        <div class="book"><span class="bnum">%02d</span><span class="bt"><span class="btitle">%s</span><span class="bauthor">%s</span></span></div>'
-                    % (book["n"], esc_text(book["title"]), esc_text(book["author"]))
+                    '        <div class="book"><span class="bt"><span class="btitle">%s</span><span class="bauthor">%s</span></span></div>'
+                    % (esc_text(book["title"]), esc_text(book["author"]))
                 )
             sections.append(
                 '      <section class="book-sec">\n'

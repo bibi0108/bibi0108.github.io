@@ -25,7 +25,12 @@
   <div class="sheet-paper">
     <div class="sheet-top">
       <p class="sheet-kicker">{{heading}} <span class="sheet-count" data-count></span></p>
-      <button class="sheet-close" type="button" data-close>닫기</button>
+      <div class="sheet-size" role="group" aria-label="글씨 크기">
+        <button class="size-step" type="button" data-size="sm" aria-label="작은 글씨" aria-pressed="false">가</button>
+        <button class="size-step" type="button" data-size="md" aria-label="기본 글씨" aria-pressed="true">가</button>
+        <button class="size-step" type="button" data-size="lg" aria-label="큰 글씨" aria-pressed="false">가</button>
+      </div>
+      <button class="sheet-close" type="button" data-close autofocus>닫기</button>
     </div>
 {{sheets}}
     <div class="sheet-foot">

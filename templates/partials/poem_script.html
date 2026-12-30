@@ -10,6 +10,9 @@
   var nextBtn = sheet.querySelector('[data-next]');
   var prevTitle = sheet.querySelector('[data-prev-title]');
   var nextTitle = sheet.querySelector('[data-next-title]');
+  var sizeBtns = Array.prototype.slice.call(sheet.querySelectorAll('[data-size]'));
+  var sizeKey = 'poems-font-size';
+  var sizes = ['sm', 'md', 'lg'];
   var current = 0;
   var lastNote = null;
 
@@ -93,6 +96,27 @@
     if (window.location.hash) {
       try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (e) {}
     }
+  });
+
+  // 글씨 크기 — 가 · 가 · 가 세 단계, 고른 값은 브라우저에 기억한다
+  function applySize(size) {
+    if (sizes.indexOf(size) < 0) size = 'md';
+    sheet.setAttribute('data-size', size);
+    Array.prototype.forEach.call(sizeBtns, function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-size') === size ? 'true' : 'false');
+    });
+  }
+
+  var savedSize = 'md';
+  try { savedSize = localStorage.getItem(sizeKey) || 'md'; } catch (e) {}
+  applySize(savedSize);
+
+  Array.prototype.forEach.call(sizeBtns, function (b) {
+    b.addEventListener('click', function () {
+      var size = b.getAttribute('data-size');
+      applySize(size);
+      try { localStorage.setItem(sizeKey, size); } catch (e) {}
+    });
   });
 
   openFromHash();

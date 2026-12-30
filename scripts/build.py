@@ -853,7 +853,7 @@ class Site:
             "slug": esc(poem["slug"]),
             "title_attr": esc(poem["title"]),
             "title": esc_text(mok(poem["title"])),
-            "align": " is-right" if poem.get("align") == "right" else "",
+            "align": {"right": " is-right", "center": " is-center"}.get(poem.get("align"), ""),
             "body": "\n".join(stanzas),
         }
         return self.renderer.render("partials/poem_sheet.html", ctx).rstrip("\n")
@@ -1146,8 +1146,8 @@ class Site:
             name = poem.get("slug") or poem.get("title") or "?"
             if not poem.get("title"):
                 problems.append("poem %r: missing title" % name)
-            if poem.get("align") not in ("left", "right"):
-                problems.append("poem %r: align must be left or right" % name)
+            if poem.get("align") not in ("left", "right", "center"):
+                problems.append("poem %r: align must be left, right or center" % name)
             stanzas = poem.get("stanzas") or []
             if not stanzas:
                 problems.append("poem %r: no stanzas" % name)

@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/style.css?v=ab7e6714">
+<link rel="stylesheet" href="/style.css?v=82a5ef3c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141923'/%3E%3Ccircle cx='15' cy='15' r='7.2' fill='none' stroke='%23FF5CA8' stroke-width='2.1'/%3E%3Cpath d='M19 19l4.2 4.2' stroke='%23FF5CA8' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
 <body class="page-poems">
@@ -103,7 +103,12 @@
   <div class="sheet-paper">
     <div class="sheet-top">
       <p class="sheet-kicker">시 서랍 <span class="sheet-count" data-count></span></p>
-      <button class="sheet-close" type="button" data-close>닫기</button>
+      <div class="sheet-size" role="group" aria-label="글씨 크기">
+        <button class="size-step" type="button" data-size="sm" aria-label="작은 글씨" aria-pressed="false">가</button>
+        <button class="size-step" type="button" data-size="md" aria-label="기본 글씨" aria-pressed="true">가</button>
+        <button class="size-step" type="button" data-size="lg" aria-label="큰 글씨" aria-pressed="false">가</button>
+      </div>
+      <button class="sheet-close" type="button" data-close autofocus>닫기</button>
     </div>
       <article class="poem is-right" data-slug="seoul-2026-winter-line4" data-title="서울, 2026년 겨울, 4호선" hidden>
         <h2 class="poem-title">서울, 2026년 겨울, 4호선</h2>
@@ -142,7 +147,7 @@
           </p>
         </div>
       </article>
-      <article class="poem" data-slug="songgot" data-title="송곳" hidden>
+      <article class="poem is-center" data-slug="songgot" data-title="송곳" hidden>
         <h2 class="poem-title">송곳</h2>
         <div class="poem-body">
           <p class="stanza">
@@ -187,14 +192,15 @@
             <span class="poem-line" style="--i:10">끝내 삶이 엎드러지다</span>
           </p>
           <p class="stanza">
-            <span class="poem-line" style="--i:11">촤르르륵</span>
-            <span class="poem-line" style="--i:12">발에 쏟아지는 무언가</span>
-            <span class="poem-line" style="--i:13">미끄러워 한 손을 붙잡는다</span>
+            <span class="poem-line" style="--i:11">촤</span>
+            <span class="poem-line" style="--i:12">르르륵</span>
+            <span class="poem-line" style="--i:13">발에 쏟아지는 무언가</span>
+            <span class="poem-line" style="--i:14">미끄러워 한 손을 붙잡는다</span>
           </p>
           <p class="stanza">
-            <span class="poem-line" style="--i:14">삶이 일어난다</span>
-            <span class="poem-line" style="--i:15">삶이 생명이 되었다</span>
-            <span class="poem-line" style="--i:16">그 피는 사랑이었다</span>
+            <span class="poem-line" style="--i:15">삶이 일어난다</span>
+            <span class="poem-line" style="--i:16">삶이 생명이 되었다</span>
+            <span class="poem-line" style="--i:17">그 피는 사랑이었다</span>
           </p>
         </div>
       </article>
@@ -234,6 +240,9 @@
   var nextBtn = sheet.querySelector('[data-next]');
   var prevTitle = sheet.querySelector('[data-prev-title]');
   var nextTitle = sheet.querySelector('[data-next-title]');
+  var sizeBtns = Array.prototype.slice.call(sheet.querySelectorAll('[data-size]'));
+  var sizeKey = 'poems-font-size';
+  var sizes = ['sm', 'md', 'lg'];
   var current = 0;
   var lastNote = null;
 
@@ -317,6 +326,27 @@
     if (window.location.hash) {
       try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (e) {}
     }
+  });
+
+  // 글씨 크기 — 가 · 가 · 가 세 단계, 고른 값은 브라우저에 기억한다
+  function applySize(size) {
+    if (sizes.indexOf(size) < 0) size = 'md';
+    sheet.setAttribute('data-size', size);
+    Array.prototype.forEach.call(sizeBtns, function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-size') === size ? 'true' : 'false');
+    });
+  }
+
+  var savedSize = 'md';
+  try { savedSize = localStorage.getItem(sizeKey) || 'md'; } catch (e) {}
+  applySize(savedSize);
+
+  Array.prototype.forEach.call(sizeBtns, function (b) {
+    b.addEventListener('click', function () {
+      var size = b.getAttribute('data-size');
+      applySize(size);
+      try { localStorage.setItem(sizeKey, size); } catch (e) {}
+    });
   });
 
   openFromHash();

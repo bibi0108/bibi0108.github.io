@@ -409,7 +409,6 @@ class Site:
             '        <span class="qb-ribbon" aria-hidden="true"></span>\n'
             '        <div class="qb-left">\n'
             '          <span class="q-mark mokingi" aria-hidden="true">Q.</span>\n'
-            '          <span class="qb-cap" aria-hidden="true">QUESTION</span>\n'
             '        </div>\n'
             '        <div class="qb-right">\n'
             '          <p class="q-text">%s</p>\n'
@@ -504,12 +503,7 @@ class Site:
         chapter = episode_label(post)
         description = "%s %s" % (title, chapter)
         code = chapter_code(post)
-        if code:
-            eyebrow_night = "ESSAY · CH. %s" % code
-            eyebrow_day = "ESSAY · CH. %s" % code
-        else:
-            eyebrow_night = "APPENDIX · %s" % chapter
-            eyebrow_day = "APPENDIX · %s" % chapter
+        eyebrow = "ESSAY" if code else "APPENDIX"
         naver = (
             '        <a class="all-link naver-link" href="%s" target="_blank" rel="noopener">네이버 원문 ↗</a>\n'
             % esc(post["naver_url"])
@@ -532,13 +526,15 @@ class Site:
                 "brand_href": "/",
                 "nav_links": self.main_nav("extras" if is_extra(post) else "contents"),
                 "sky": self.sky,
-                "eyebrow_night": esc(eyebrow_night),
-                "eyebrow_day": esc(eyebrow_day),
+                "eyebrow_night": esc(eyebrow),
+                "eyebrow_day": esc(eyebrow),
                 "title_display": esc(mok(post["title"])),
                 # 부록 글은 연구 질문이 없어 Q. 책 프레임을 달지 않는다.
                 "qbook": self.qbook_html(post.get("question") or ""),
                 "date_label": date_label(post["date"]),
-                "chapter_label": esc(chapter),
+                # 부록 글만 번호(부록 1)를 메타에 남긴다. 본편은 제목 위 ESSAY와
+                # 앞뒤 장 이동이 이미 장 번호를 말해 준다.
+                "chapter_label": esc(chapter) if is_extra(post) else "",
                 "content": "\n".join(self.body_lines(post)) + "\n",
                 "nav": self.post_nav(post),
                 "index_href": "/posts/",
@@ -685,11 +681,9 @@ class Site:
                 "sky": self.sky,
                 "stamp_num": esc(code or episode_label(featured)),
                 "stamp_label": esc(("CH. " + code) if code else episode_label(featured)),
-                "featured_ch": esc(("CH. " + code) if code else episode_label(featured)),
                 "featured_href": post_url(featured["slug"]),
                 "featured_title": esc(mok(featured["title"])),
                 "featured_date": date_label(featured["date"]),
-                "featured_chapter": esc(episode_label(featured)),
                 "featured_question": esc(featured.get("question") or ""),
                 "prev_href": post_url(prev["slug"]) if prev else "/posts/",
                 "prev_title": esc(prev["title"]) if prev else "",
@@ -935,7 +929,7 @@ class Site:
             )
         )
 
-    def list_page(self, *, heading: str, eyebrow: str, posts: list[dict], current: str) -> str:
+    def list_page(self, *, heading: str, posts: list[dict], current: str) -> str:
         ctx = self.page_head(
             title="%s — %s" % (heading, SITE),
             description="%s — %s" % (heading, SITE),
@@ -952,7 +946,6 @@ class Site:
                 "nav_links": self.main_nav(current),
                 "sky": self.sky,
                 "heading": esc(heading),
-                "eyebrow": esc(eyebrow),
                 "rows": "\n".join(self._list_row(post) for post in posts),
             }
         )
@@ -963,11 +956,11 @@ class Site:
             (p for p in self.posts if p.get("home") and not is_extra(p)),
             key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
         )
-        return self.list_page(heading="목차", eyebrow="CONTENTS", posts=home_posts, current="contents")
+        return self.list_page(heading="목차", posts=home_posts, current="contents")
 
     def extras_page(self) -> str:
         extras = sorted((p for p in self.posts if is_extra(p)), key=lambda p: p["id"])
-        return self.list_page(heading="부록", eyebrow="APPENDIX", posts=extras, current="extras")
+        return self.list_page(heading="부록", posts=extras, current="extras")
 
     # ---------------------------------------------------------------- sitemap
     @staticmethod

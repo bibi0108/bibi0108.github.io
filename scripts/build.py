@@ -505,10 +505,10 @@ class Site:
         description = "%s %s" % (title, chapter)
         code = chapter_code(post)
         if code:
-            eyebrow_night = "NIGHT ESSAY · CH. %s" % code
+            eyebrow_night = "ESSAY · CH. %s" % code
             eyebrow_day = "ESSAY · CH. %s" % code
         else:
-            eyebrow_night = "NIGHT APPENDIX · %s" % chapter
+            eyebrow_night = "APPENDIX · %s" % chapter
             eyebrow_day = "APPENDIX · %s" % chapter
         naver = (
             '        <a class="all-link naver-link" href="%s" target="_blank" rel="noopener">네이버 원문 ↗</a>\n'

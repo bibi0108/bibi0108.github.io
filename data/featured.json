@@ -1,0 +1,35 @@
+{
+  "source": "naver-popular",
+  "source_url": "https://m.blog.naver.com/api/blogs/bibi0108/popular-post-list",
+  "updated_at": "2027-01-02T11:53:00+09:00",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "12-restless-legs",
+      "naver_log_no": "224524303678",
+      "naver_title": "잠 못 잔 날, 다리가 시큰거리는 이유",
+      "view_count": 21
+    },
+    {
+      "rank": 2,
+      "slug": "02-brain-ram",
+      "naver_log_no": "224501653426",
+      "naver_title": "내 뇌는 램 4칸짜리 컴퓨터다 (인간 기억과 자료구조)",
+      "view_count": 3
+    },
+    {
+      "rank": 3,
+      "slug": "04-language-dialect",
+      "naver_log_no": "224505139386",
+      "naver_title": "사투리는 지름길로 향한다 (모국어·외국어·방언의 뇌과학)",
+      "view_count": 3
+    },
+    {
+      "rank": 4,
+      "slug": "07-meaning-of-life",
+      "naver_log_no": "224509136093",
+      "naver_title": "삶의 의미를 찾는 두 종류의 사람",
+      "view_count": 3
+    }
+  ]
+}

@@ -23,7 +23,13 @@
     "order": 10,
     "image": "assets/img/07-sheep-meaning.png",
     "alt": "0퍼센트 배터리를 띄운 채 자일리톨 자루 옆에서 눈물이 맺힌 양과, 목자 지팡이를 깎는 양이 나란히 그려진 두 컷 그림",
-    "style": null
+    "style": null,
+    "cover": {
+      "image": "assets/img/07-sheep-capybara-talk.png",
+      "bg": "#FFFFFF",
+      "fit": "contain",
+      "pos": "50% 50%"
+    }
   },
   "content": [
     {

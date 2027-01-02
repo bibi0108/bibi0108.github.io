@@ -22,7 +22,12 @@
     "order": 15,
     "image": "assets/img/02-timetable.jpg",
     "alt": "생리학·신경생물학·디지털시스템·감각및지각심리학·계산이론을 한 학기에 몰아 들은 시간표 사진",
-    "style": null
+    "style": null,
+    "cover": {
+      "bg": "#26211E",
+      "fit": "cover",
+      "pos": "50% 0%"
+    }
   },
   "content": [
     {

@@ -26,6 +26,7 @@ Sources
     content/poems.json     poem-drawer page copy and the poems themselves
     content/blocks.json    question-block page copy and blocks
     data/references.json   the shared reference database, keyed by id
+    data/featured.json     the four posts on the cover, in popular-post order
     templates/             page shells and partials
 
 Templates use ``{{name}}`` for a value and ``{{> partial}}`` to include
@@ -356,6 +357,8 @@ class Site:
         self.blocks = read_json(root / "content" / "blocks.json")
         self.books = read_json(root / "content" / "books.json")
         self.sky = sky_svg()
+        self.featured_path = root / "data" / "featured.json"
+        self.featured_items, self.featured_posts = self.load_featured()
 
     # ---------------------------------------------------------------- helpers
     def page_head(
@@ -636,34 +639,81 @@ class Site:
             )
         return "\n".join(rows)
 
-    def side_toc_items(self, posts: list[dict]) -> str:
-        rows = []
-        for i, post in enumerate(posts[:4]):
-            cls = ' class="active"' if i == 0 else ""
-            rows.append(
-                '            <li%s><span class="idx">%02d</span><a href="%s"><span class="toc-title mokingi">%s</span><span class="toc-meta">%s · %s</span></a></li>'
-                % (
-                    cls,
-                    i + 1,
-                    post_url(post["slug"]),
-                    esc(mok(post["title"])),
-                    esc(episode_label(post)),
-                    date_label(post["date"]),
-                )
+    def load_featured(self) -> tuple[list[dict], list[dict]]:
+        """The four posts on the cover, in the order data/featured.json lists.
+
+        That file holds only the order and where it came from (Naver's public
+        popular-post list); a post's title, artwork and colours stay with the
+        post. Without the file, the newest posts by home.order stand in.
+        """
+        by_slug = {post["slug"]: post for post in self.posts}
+        items: list[dict] = []
+        if self.featured_path.exists():
+            items = read_json(self.featured_path).get("items") or []
+        if not items:
+            home_posts = sorted(
+                (p for p in self.posts if p.get("home")),
+                key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
             )
-        return "\n".join(rows)
+            items = [{"rank": i, "slug": p["slug"]} for i, p in enumerate(home_posts[:4], 1)]
+        posts = [by_slug[item["slug"]] for item in items if item.get("slug") in by_slug]
+        return items, posts
+
+    @staticmethod
+    def cover_label(post: dict) -> str:
+        """'CH. 12' for a chapter, 'EX. 01' for an appendix."""
+        number = chapter_number(post)
+        if number is not None:
+            return "CH. %02d" % number
+        match = re.search(r"\d+", post.get("label") or "")
+        return "EX. %02d" % int(match.group(0)) if match else (post.get("label") or "EX.")
+
+    @staticmethod
+    def cover_of(post: dict) -> dict:
+        """How a post's picture sits in the rolled left side of its cover card.
+
+        A post may set home.cover {image, bg, fit, pos}. Without it the home
+        image is shown whole when square and cropped when wide or tall.
+        """
+        home = post.get("home") or {}
+        cover = home.get("cover") or {}
+        image = cover.get("image") or home.get("image") or post.get("og_image") or ""
+        if not image:
+            return {"image": "", "bg": "#F1EADB", "fit": "cover", "pos": "50% 50%"}
+        fit = cover.get("fit") or ("cover" if thumb_fit(image) else "contain")
+        return {
+            "image": image if image.startswith(("/", "http")) else "/" + image,
+            "bg": cover.get("bg") or "#FFFFFF",
+            "fit": fit,
+            "pos": cover.get("pos") or "50% 50%",
+        }
+
+    def cover_cards(self) -> str:
+        cards = []
+        for rank, post in enumerate(self.featured_posts[:4], 1):
+            cover = self.cover_of(post)
+            title = post.get("nav_title") or post["title"]
+            ctx = {
+                "href": post_url(post["slug"]),
+                "rank": rank,
+                "label": esc(title),
+                "no": esc(self.cover_label(post)),
+                "title": esc(mok(title)),
+                "image": esc(cover["image"]),
+                "bg": esc(cover["bg"]),
+                "fit": esc(cover["fit"]),
+                "pos": esc(cover["pos"]),
+            }
+            cards.append(self.renderer.render("partials/cover_card.html", ctx).rstrip("\n"))
+        return "\n".join(cards)
+
+    def latest_post(self) -> dict:
+        """The most recently dated post, for the row under the cover."""
+        return max(self.posts, key=lambda post: (post["date"], post["id"]))
 
     def index_page(self) -> str:
         data = self.index
-        home_posts = sorted(
-            (p for p in self.posts if p.get("home")),
-            key=lambda post: (post["home"].get("order", 10 ** 6), post["date"]),
-        )
-        featured = home_posts[0]
-        by_slug = {p["slug"]: p for p in self.posts}
-        prev_slug = (featured.get("nav") or {}).get("prev") or ""
-        prev = by_slug.get(prev_slug) or (home_posts[1] if len(home_posts) > 1 else None)
-        code = chapter_code(featured)
+        latest = self.latest_post()
         ctx = self.page_head(
             title=SITE,
             description=esc(data["description"]),
@@ -679,17 +729,11 @@ class Site:
                 "brand_href": "/",
                 "nav_links": self.main_nav("home"),
                 "sky": self.sky,
-                "stamp_num": esc(code or episode_label(featured)),
-                "stamp_label": esc(("CH. " + code) if code else episode_label(featured)),
-                "featured_href": post_url(featured["slug"]),
-                "featured_title": esc(mok(featured["title"])),
-                "featured_date": date_label(featured["date"]),
-                "featured_question": esc(featured.get("question") or ""),
-                "prev_href": post_url(prev["slug"]) if prev else "/posts/",
-                "prev_title": esc(prev["title"]) if prev else "",
+                "featured_cards": self.cover_cards(),
+                "latest_href": post_url(latest["slug"]),
+                "latest_title": esc(mok(latest.get("nav_title") or latest["title"])),
                 "side_poems": self.side_poem_items(),
                 "side_questions": self.side_question_items(),
-                "side_toc": self.side_toc_items([p for p in home_posts if not is_extra(p)]),
             }
         )
         return self.renderer.render("index.html", ctx)
@@ -1107,6 +1151,31 @@ class Site:
                     problems.append("%s: unknown tag %r" % (post["slug"], tag))
         by_href = {"posts/%s.html" % post["slug"]: post for post in self.posts}
         by_slug = {post["slug"]: post for post in self.posts}
+        if not self.featured_path.exists():
+            problems.append("data/featured.json is missing")
+        else:
+            slugs = [item.get("slug") for item in self.featured_items]
+            if len(slugs) != 4:
+                problems.append("data/featured.json must list 4 posts (has %d)" % len(slugs))
+            if len(set(slugs)) != len(slugs):
+                problems.append("data/featured.json repeats a slug: %s" % slugs)
+            for item in self.featured_items:
+                slug = item.get("slug")
+                post = by_slug.get(slug)
+                if post is None:
+                    problems.append("data/featured.json: unknown post slug %r" % slug)
+                    continue
+                cover = (post.get("home") or {}).get("cover") or {}
+                cover_image = cover.get("image")
+                if cover_image and not (self.root / cover_image).exists():
+                    problems.append("%s: missing cover image %s" % (slug, cover_image))
+                log = str(item.get("naver_log_no") or "")
+                link = re.search(r"blog\.naver\.com/[^/]+/(\d+)", post.get("naver_url") or "")
+                if log and link and log != link.group(1):
+                    problems.append(
+                        "data/featured.json: %s lists log %s but the post links %s"
+                        % (slug, log, link.group(1))
+                    )
         filters = {f["filter"] for f in self.blocks["filters"]}
         for item in self.blocks["items"]:
             title = item.get("title_html", "?")
